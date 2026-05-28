@@ -1,0 +1,274 @@
+<!-- sidenav-right start from here -->
+<div class="sidenav-right">
+  <div class="sidenav-right-inner">
+    <div class="sidenav-right-header">
+      <div class="row justify-content-between align-items-center">
+        <div class="col-md-3">
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-label>{{ 'report.formLabel.label1' | translate }}</mat-label>
+            <mat-select
+              placeholder="{{ 'report.formLabel.label1' | translate }}"
+              (selectionChange)="changeReportType($event.value)"
+              [(ngModel)]="activeParent"
+            >
+              <mat-option *ngFor="let report of parentRoutes" [value]="report.routeUrl">
+                {{ report.name }}
+              </mat-option>
+            </mat-select>
+          </mat-form-field>
+        </div>
+        <div class="col-auto">
+          <ul class="nav vs-nav">
+            <li class="nav-item" *ngFor="let childreport of childRoutes">
+              <ng-container *ngIf="utilityService.compareValues(activeChild, childreport.routeUrl)">
+                <a class="nav-link child-tab w-150 active">
+                  <span class="vs-nav-name mb-auto">{{ childreport?.name }}</span>
+                </a>
+              </ng-container>
+              <ng-container *ngIf="!utilityService.compareValues(activeChild, childreport.routeUrl)">
+                <a class="nav-link" (click)="redirectToReport(childreport)">
+                  <span class="vs-nav-name mb-auto">{{ childreport?.name }}</span>
+                </a>
+              </ng-container>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <form
+      *ngIf="activeChild"
+      [formGroup]="customFilter"
+      class="row align-items-center p-15 no-gutters mat-label-white"
+      (ngSubmit)="submitFilter()" (click)="$event.stopPropagation()"
+      autocomplete="off"
+    >
+      <div class="col">
+        <div class="row no-gutters">
+          <div class="col-auto mr-5 mb-5" *ngIf="checkPermission(AppConstants.reportFilter[0])">
+            <app-daterange-wrapper [formGrp]="customFilter" controlName="dateShared"
+              >{{ 'report.formLabel.label2' | translate }}
+            </app-daterange-wrapper>
+          </div>
+          <div class="col-auto mr-5 mb-5" *ngIf="checkPermission(AppConstants.reportFilter[1])">
+            <mat-form-field appearance="outline" class="w-100 max-w-85">
+              <mat-label>{{ 'report.formLabel.label3' | translate }}</mat-label>
+              <mat-select formControlName="pageCount" placeholder="{{ 'report.formLabel.label3' | translate }}">
+                <mat-option *ngFor="let limit of AppConstants['filterLimit']" [value]="limit.value">
+                  {{ limit.viewValue }}
+                </mat-option>
+              </mat-select>
+            </mat-form-field>
+          </div>
+          <div class="col-auto mr-5 mb-5" *ngIf="checkPermission(AppConstants.reportFilter[2]) || checkPermission(AppConstants.reportFilter[9])">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>{{ 'report.formLabel.label8' | translate }}</mat-label>
+              <input matInput formControlName="webRefNo" maxlength="22" />
+            </mat-form-field>
+            <span class="errorMessage c-brand-error" *ngIf="customFilter.controls['webRefNo']?.errors?.pattern">
+              {{ 'report.messages.errorMessages.message1' | translate }}
+            </span>
+          </div>
+          <div class="col-auto mr-5 mb-5" *ngIf="checkPermission(AppConstants.reportFilter[3]) || checkPermission(AppConstants.reportFilter[10])">
+            <app-filter-dropdown [list]="nationality" [formGrp]="customFilter" controlName="nationalityId">
+              {{ 'report.formLabel.label4' | translate }}
+            </app-filter-dropdown>
+          </div>
+          <!--Added date here-->
+          <div class="row no-gutters" *ngIf="isShow">
+            <div class="col-auto mr-5 mb-5">
+              <mat-form-field appearance="outline">
+                <input matInput type="date" formControlName="fromDate" />
+              </mat-form-field>
+            </div>
+            <div class="col-auto mr-5 mb-5">
+              <mat-form-field appearance="outline">
+                <input matInput type="date" formControlName="toDate" />
+              </mat-form-field>
+            </div>
+
+            <!--Added visa status and pos-->
+            <div class="col-auto mr-5 mb-5" *ngIf="isShow">
+              <app-filter-dropdown [list]="visaCategory" [formGrp]="customFilter" controlName="visaCategoryId">
+                {{ 'report.formLabel.label11' | translate }}
+              </app-filter-dropdown>
+            </div>
+            <div class="col-auto mr-5 mb-5" *ngIf="isShow">
+              <app-filter-dropdown [list]="residency" [formGrp]="customFilter" controlName="POS">
+                {{ 'report.formLabel.label5' | translate }}
+              </app-filter-dropdown>
+            </div>
+          </div>
+          <!--Added submit button-->
+          <div class="col-auto mr-8 mb-5" *ngIf="isShow">
+            <button title="{{ 'boCommonSections.buttons.button1' | translate }}" mat-stroked-button type="button"
+              (click)="viewReports();$event.stopPropagation()" class="btn-brand-orange text-uppercase mr-5 w-30 custom-line-height">
+              View Report
+            </button>
+            <button title="{{ 'boCommonSections.buttons.button1' | translate }}" mat-stroked-button type="button"
+              (click)="downloadXslsFile('xlsx')" class="btn-brand-orange text-uppercase mr-5 w-30 text-center">
+              <i class="fa fa-file-excel-o" aria-hidden="true"></i>
+            </button>
+            <button title="{{ 'boCommonSections.buttons.button1' | translate }}" mat-stroked-button type="button"
+              (click)="clearForm(); $event.stopPropagation()" class="btn-brand-orange text-uppercase mr-5 w-30">
+              Clear
+            </button>
+          </div>
+
+          <div class="col-auto mr-5 mb-5" *ngIf="checkPermission(AppConstants.reportFilter[4])">
+            <app-filter-dropdown [list]="residency" [formGrp]="customFilter" controlName="POS">
+              {{ 'report.formLabel.label5' | translate }}
+            </app-filter-dropdown>
+          </div>
+          <div class="col-auto mr-5 mb-5" *ngIf="checkPermission(AppConstants.reportFilter[5])">
+            <app-filter-dropdown [list]="visaType" [formGrp]="customFilter" controlName="visaTypeId">
+              {{ 'report.formLabel.label6' | translate }}
+            </app-filter-dropdown>
+          </div>
+          <div class="col-auto mr-5 mb-5" *ngIf="checkPermission(AppConstants.reportFilter[6])">
+            <app-filter-dropdown [list]="visaCategory" [formGrp]="customFilter" controlName="visaCategoryId">
+              {{ 'report.formLabel.label7' | translate }}
+            </app-filter-dropdown>
+          </div>
+          <div class="col-auto mr-5 mb-5" *ngIf="checkPermission(AppConstants.reportFilter[7])">
+            <app-filter-dropdown [list]="status" [formGrp]="customFilter" controlName="statusId">
+              {{ 'report.formLabel.label9' | translate }}
+            </app-filter-dropdown>
+          </div>
+          <div class="col-auto mr-5 mb-5" *ngIf="checkPermission(AppConstants.reportFilter[8])">
+            <app-filter-dropdown [list]="appraisalList" [formGrp]="customFilter" controlName="appraisalId">
+              {{ 'report.formLabel.label10' | translate }}
+            </app-filter-dropdown>
+          </div>
+        </div>
+      </div>
+      <div class="col-auto">
+        <div class="row no-gutters align-items-center">
+          <div class="col-auto mr-5 mb-5" *ngIf="!isShow">
+            <button
+              title="{{ 'boCommonSections.buttons.button1' | translate }}"
+              mat-stroked-button
+              type="submit"
+              class="btn btn-block btn-brand-blue text-uppercase mr-5"
+            >
+              {{ 'boCommonSections.buttons.button1' | translate }}
+            </button>
+          </div>
+          <div class="col-auto mr-5 mb-5" *ngIf="!isShow">
+            <button type="submit" mat-raised-button (click)="initCustomFilter()" class="btn btn-block btn-brand-blue text-uppercase mr-5">
+              {{ 'boCommonSections.buttons.button2' | translate }}
+            </button>
+          </div>
+          <div class="col-auto mb-5" *ngIf="displayedColumns?.length > 0 && !isShow">
+            <i
+              class="fa fa-2x fa-file-pdf-o mx-8 cursor-pointer"
+              [title]="'report.buttons.button1' | translate"
+              (click)="downloadFile('pdf')"
+              *ngIf="!permissionObj?.others?.hideDownloadPDF"
+            ></i>
+            <i
+              class="fa fa-file-excel-o fa-2x cursor-pointer"
+              [title]="'report.buttons.button2' | translate"
+              (click)="downloadFile('xlsx')"
+            ></i>
+          </div>
+        </div>
+      </div>
+    </form>
+    <div class="container-fluid" *ngIf="!isShow || isDataShow">
+      <div *ngIf="!activeChild" class="p-10 bg-light c-black text-center rounded-5">
+        {{ 'boCommonSections.messages.infoMessages.message1' | translate }}
+      </div>
+      <infinite-scroll
+        *ngIf="tabledata?.length"
+        class="table-responsive"
+        style="max-height: calc(100vh - 215px)"
+        [scrollWindow]="false"
+        (scrolled)="lastFetchedRecords >= AppConstants['DEFAULT_DATA_COUNT'] ? onScroll() : ''"
+      >
+        <table
+          *ngIf="displayedColumns?.length"
+          [style.width]="displayedColumns.length < 7 ? '100%' : '165%'"
+          mat-table
+          matSort
+          [dataSource]="tabledata"
+          multiTemplateDataRows
+          (matSortChange)="sortData($event)"
+        >
+          <ng-container matColumnDef="{{ column }}" *ngFor="let column of displayedColumns; let ind = index">
+            <ng-container *ngIf="utilityService.compareValues(column, 'Download Time')">
+              <td class="left-sticky" *matCellDef="let element">
+                {{ utilityService.ifDate(element[column]) ? (element[column] | date: 'hh:mm a') : element[column] }}
+              </td>
+            </ng-container>
+
+            <ng-container *ngIf="column=='VFSReceipt' ">
+              <td *matCellDef="let element">
+                <div class="min-w-160">
+                 <a> <button
+                  (click)="downloadReceipt(element,column)"
+                    mat-flat-button
+                    class="btn btn-brand-white lh-30"
+                    title="{{ 'boCommonSections.buttons.button8' | translate }}"
+                  >
+                    <i class="fa fa-cloud-download"></i>
+                  </button></a>
+                  </div>
+              </td>
+            </ng-container>
+            
+
+           <!-- EG Preview Download in finance report -->
+           <ng-container *ngIf="column=='Preview' ">
+            <td *matCellDef="let element">
+              <div class="min-w-160">
+               <a> <button
+                (click)="previewReceipt(element)"
+                  mat-flat-button
+                  class="btn btn-brand-white lh-30"
+                  title="{{ 'boCommonSections.buttons.button8' | translate }}"
+                >
+                  <i class="fa fa-eye"></i>
+                </button></a>
+                </div>
+            </td>
+          </ng-container>
+          <ng-container *ngIf="column=='Download' ">
+            <td *matCellDef="let element">
+             <div class="min-w-160">
+              <a> <button (click)="downloadReceipt(element,column)"
+                 mat-flat-button
+                 class="btn btn-brand-white lh-30"
+                 title="{{ 'boCommonSections.buttons.button10' | translate }}"
+               >
+                 <i class="fa fa-cloud-download"></i>
+               </button></a>
+               </div>
+           </td>
+         </ng-container>
+            <ng-container>
+              <th class="left-sticky bg-light" mat-sort-header="{{ column }}" mat-header-cell *matHeaderCellDef>
+                {{ column | uppercase }}
+              </th>
+              <td class="left-sticky" *matCellDef="let element; let inn = index">
+                {{ utilityService.ifDate(element[column]) ? (element[column] | date: 'dd/MM/yyyy') : element[column] }}
+              </td>
+            </ng-container>
+          </ng-container>
+          <tr mat-header-row *matHeaderRowDef="displayedColumns; sticky: true"></tr>
+          <tr
+            mat-row
+            *matRowDef="let row; let odd = odd; columns: displayedColumns"
+            [ngClass]="{ '': odd }"
+            class="example-element-row"
+          ></tr>
+        </table>
+      </infinite-scroll>
+      <!-- <div  infiniteScroll [infiniteScrollDistance]="0.5" [infiniteScrollThrottle]="150" (scrolled)="lastFetchedRecords >= AppConstants['DEFAULT_DATA_COUNT'] ? onScroll() : ''">
+            
+         </div> -->
+      <div class="p-10 bg-light c-black text-center rounded-5" *ngIf="!tabledata?.length && requestComplete">
+        {{ 'boCommonSections.messages.successMessages.message2' | translate }}
+      </div>
+    </div>
+  </div>
+</div>

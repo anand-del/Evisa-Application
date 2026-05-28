@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Reports</title>
+  <meta name="viewport" content="width=device-width, initial scale=1.0" />
+  <meta http-equiv="Content-Type" content="text/html;">
+  <style type="text/css">
+    body {
+      margin: 0px;
+      padding: 20px;
+      position: relative;
+      font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    div {
+      width: 300px;
+    }
+
+    div span {
+      width: 150px;
+      float: right;
+      text-align: left;
+    }
+    .table {
+      width: 100%;
+      max-width: 100%;
+      border-spacing: 0;
+      border-collapse: collapse;
+    }
+
+    .table-bordered>thead>tr>th {
+      background-color: #ffff00;
+      vertical-align: top;
+    }
+
+    .table-bordered>thead>tr>th,
+    .table-bordered>tbody>tr>td {
+      border: 1px solid #cacaca;
+      padding: 10px;
+    }
+
+    .table-bordered>thead>tr>th:first-child,
+    .table-bordered>tbody>tr>td:first-child {
+      text-align: center;
+      padding: 10px 10px 10px 30px;
+    }
+
+    .table-bordered>tbody>tr>th:last-child,
+    .table-bordered>tbody>tr>td:last-child {
+      text-align: center;
+      padding: 10px 10px 10px 10px;
+    }
+  </style>
+</head>
+
+<body align="center"
+  style="background-color:#fff; color: #000; font-size: 12px; line-height: 16px; margin: 0; padding: 20;">
+  <h3>{{reportName}} </h3>
+    <div align="left">
+      <p><b>Company:</b> <span>VFS (Thailand) Ltd.</span></p>
+      <p><b>Department:</b> <span>E-extension</span></p>
+      <p><b>Date:</b> <span style="background-color: #e7d149">{{tdate}}</span></p>
+      <p><b>Schedule:</b> <span>Reschedule</span></p>
+    </div>
+  <table class="table table-bordered" width="100%" valign="top" cellpadding="0" cellspacing="0" border="0"
+    align="center" style="margin: 0px auto 30px; padding:0px 10px">
+    <thead>
+      <tr>
+        <th>No.</th>
+        {{#each header}}
+        <th>{{this}}</th>
+        {{/each}}
+      </tr>
+    </thead>
+    <tbody>
+      {{#each rows}}
+      <tr>
+        <td>{{@index}}</td>
+        {{#each this}}
+        <td>{{this}}</td>
+        {{/each}}
+      </tr>
+      {{/each}}
+    </tbody>
+  </table>
+</body>
+</html>

@@ -1,0 +1,70 @@
+{
+  "encryption": {
+    "config_salt": "86e8a5f51e12023bd2d9867a55fa61d1",
+    "pii_salt": "86e8a5f51e12023bd2d9867a55fa61d1"
+  },
+  "hmac": {
+    "alogrithm": "sha256",
+    "encoding": "base64",
+    "buffer_encoding": "hex"
+  },
+  "webHook": ["v1.payment.notification"],
+  "exclude_authorization_urls": ["key-flag","get-clock-config","pre-nationality","pre-destination","pre-residency","activate","registration","generate-otp","login","verify-otp", "country-code","language", "check-email-exist","pre-track-status","get-origin-keys", "track-status-EG", "getApprovedStatus"],
+  "jwt_secret_key": "bd5ad1e0441ce0a97a8d5af7dbdc96a45845778a4b06bb34acc67a9e5d08e3263a8b74188a2fd898686de7168300c6375b1a3d1a43d373b064b86a89217573ea0c4de7dc278ec94de7004e7aba7dbac9",
+  "angular": {
+    "root_url": "https://online.mustaqel.qa/{mission}/{languageCode}",
+    "payment_confirmation": "/user/payment-confirmation",
+    "track_status": "/track-status",
+    "login": "/login"
+  },
+  "asset_url": "https://online.mustaqel.qa/assets/images/{mission}",
+  "taiger": {
+    "url": "http://imatch-vfs-preprod.taiger.io/gateway",
+    "user_name": "0ff3ee9b2bb0e8b5983f7e12cc67b4d2",
+    "password": "b7be26da3a2b1957704902ca6dbb9f8c",
+    "country": "SINGAPORE",
+    "language": "English"
+  },
+  "magic_numbers": {
+    "JPG": "ffd8ffe0",
+    "PDF": "25504446",
+    "DOC": "d0cf11e0",
+    "DOCX": "504b0304",
+    "PNG":  "89504e47"
+  },
+  "PGComponent": {
+    "domain" : "https://online.vfsglobal.com",
+    "initiatepayment" : "/PG-Component/API/PGComponent/InitiatePayment",
+    "trackstatus": "/PG-Component/API/PGComponent/TrackPaymentStatus"
+  },
+  "document_include_extensions": ["jpg", "jpeg", "pdf", "doc", "docx","png"],
+  "document_exclude_extensions": ["exe", "bmp", "txt", "msi", "js", "jar"],
+  "included_mime_types": ["jpg", "jpeg", "pdf", "vnd.openxmlformats-officedocument.wordprocessingml.document", "msword", "png"],
+  "imageMimeTypes": ["jpg", "jpeg", "png"],
+  "pdfMimeTypes": ["pdf"],
+  "docMimeTypes": ["vnd.openxmlformats-officedocument.wordprocessingml.document", "msword"],
+  "internalValidationCheckCodes": [3],
+  "newrelic": {
+    "license": "6d33c0c2faa1404e2919e9de0b349dcfdcb1b1fab411a4a24dd303a5800bef65d726b1fccb6a45ca092a6721790a3661"
+  },
+  "allowedOrigin" :["https://check.vfsevisa.com","http://check.vfsevisa.com","check.vfsevisa.com","https://check.vfsglobal.com","http://check.vfsglobal.com","check.vfsglobal.com","https://services.vfsglobal.com","http://services.vfsglobal.com","services.vfsglobal.com","https://uae.vfsevisa.com","uae.vfsevisa.com","https://online.vfsevisa.com", "http://online.vfsevisa.com", "online.vfsevisa.com", "https://www.checkout.com", "www.checkout.com", "https://www.digitsecure.com", "www.digitsecure.com", "https://www.adyen.com", "www.adyen.com", "https://www.2c2p.com", "www.2c2p.com", "https://vietnam.vfsevisa.com", "vietnam.vfsevisa.com", "http://vietnam.vfsevisa.com", "https://azerbaijan.vfsevisa.com", "azerbaijan.vfsevisa.com", "https://thaiextension.vfsevisa.com", "http://thaiextension.vfsevisa.com", "thaiextension.vfsevisa.com","https://nigervisa.vfsglobal.com", "http://nigervisa.vfsglobal.com", "nigervisa.vfsglobal.com", "online.mustaqel.qa", "https://online.mustaqel.qa", "http://online.mustaqel.qa", "https://www.mustaqel.qa", "http://www.mustaqel.qa", "www.mustaqel.qa","mustaqel.qa", "https://online.vfsglobal.com", "http://online.vfsglobal.com", "online.vfsglobal.com", "https://secureacceptance.cybersource.com", "http://secureacceptance.cybersource.com", "secureacceptance.cybersource.com"],
+  "captcha": {
+    "validate_url": "https://www.recaptcha.net/recaptcha/api/siteverify?secret={secretKey}&response={recaptcha}&remoteip={remoteAddress}",
+    "recaptchaV3SiteKey": "6LdFEd4ZAAAAAMPS4af38nfPrgADXd2yyYIEYqsW"
+  },
+  "bookAppointment_url": "http://appointment.default.svc.cluster.local/",
+  "validateEndorsement_url": "https://mustaqeladmin.jusour.qa/",
+  "AWS_FILESTORAGE": {
+    "accessKey": "d43cd9153510c185fced084dd5f1be184bbe72dcd9daf1d74c6983205bdb06b5",
+    "secretKey": "04e79d6040e6749f98197d8fcd9e0791e1dde80046e5f8c128754e677929a67147ae8ba60bc3693bda7545b7a1b8c8c2",
+    "region": "eu-west-2"
+  },
+  "FILE_UPLOAD_BUCKET": {
+    "qat": "qatar-evisa-prod-docs"
+  },
+  "MALTA_API": {
+    "userName": "apiuser",
+    "password": "Asdf123$"
+  },
+  "auth_api_url": ["getApprovedStatus"]
+}

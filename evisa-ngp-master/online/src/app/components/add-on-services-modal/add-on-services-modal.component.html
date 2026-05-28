@@ -1,0 +1,81 @@
+<div class="mat-modal-container">
+  <div class="position-absolute top-10 right-10">
+    <button class="position-relative bg-transparent border-0 p-0 focus-none z-index-999"
+      (click)="removeUserVASselection()">
+      <img class="cursor-pointer" src="{{getGlobalImagePath}}/close-btn.png" alt="close-btn">
+    </button>
+  </div>
+  <h1 class="fs-24 fs-md-42 mb-10 pr-18">
+    <img class="max-w-30 max-md-w-50 mr-12" src="{{getGlobalImagePath}}/services-icon.png" alt="services-icon">
+    <span>{{'reviewAndPayment.headerLabel.label4' | translate}}</span>
+  </h1>
+  <hr class="my-20">
+  <mat-dialog-content>
+    <h2 class="fs-18 fs-sm-24 mb-10">{{'reviewAndPayment.headerLabel.label5' | translate}}</h2>
+    <div class="card mb-40">
+      <div class="card-header">
+        <div class="row c-brand-grey-para">
+          <div class="col-12 col-md-6 col-lg-7">{{'reviewAndPayment.formLabel.label1' | translate}}</div>
+          <div class="col col-md col-lg pl-md-50  d-none d-md-block">
+            <span>{{'reviewAndPayment.formLabel.label3' | translate}}</span>
+          </div>
+        </div>
+      </div>
+      <ul class="list-group list-group-flush">
+        <li *ngFor="let service of applicantService;let i =index; trackBy: trackByFn" class="list-group-item">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-6 col-lg-7 mb-15 mb-md-0">
+              {{service?.serviceName}}<span *ngIf="service?.isMandatory" class="asterisk">*</span></div>
+            <div class="col col-md col-lg c-brand-green">
+              <span class="d-inline-block">{{currency}}</span>
+              <span class="d-inline-block pl-5 min-w-85 text-right">{{utilityService.setComma(service?.adultfees)}}</span>
+            </div>
+            <div class="col-auto col-md-auto col-lg-auto pl-md-50">
+              <i *ngIf="!service?.isMandatory" class="fa fa-delete fs-24 fa-trash c-brand-blue-light cursor-pointer"
+                (click)="removeService(service)"></i>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <h2 *ngIf="allService?.length !== 0" class="fs-18 fs-sm-24 mb-10">
+      {{'reviewAndPayment.headerLabel.label2' | translate}}</h2>
+    <div class="card mb-30" *ngIf="allService?.length !== 0">
+      <div class="card-header">
+        <div class="row c-brand-grey-para">
+          <div class="col-12 col-md-6 col-lg-7">{{'reviewAndPayment.formLabel.label1' | translate}}</div>
+          <div class="col col-md col-lg pl-md-30  d-none d-md-block">
+            <span>{{'reviewAndPayment.formLabel.label4' | translate}}</span>
+          </div>
+        </div>
+      </div>
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item" *ngFor="let service of allService;let i =index; trackBy: trackByFn">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-6 col-lg-7 mb-15 mb-md-0">
+              {{service?.serviceName}}<span *ngIf="service?.isMandatory" class="asterisk">*</span></div>
+            <div class="col col-md col-lg pr-0 pr-sm-15 c-brand-green">
+              <span class="d-inline-block">{{currency}}</span>
+              <span class="d-inline-block pl-5 min-w-85 text-right">{{utilityService.setComma(service?.adultfees)}}</span>
+            </div>
+            <div class="col-auto col-md-auto col-lg-auto pl-md-50">
+              <button mat-raised-button class="btn btn-brand-orange lh-30 min-w-60 min-sm-w-70"
+                (click)="addService(service)">{{'reviewAndPayment.buttons.button2' | translate}}</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <hr class="mb-15">
+    <div class="row">
+      <div class="col">
+        <button mat-stroked-button class="btn mat-btn-lg btn-block btn-outline-brand-orange" data-dismiss="modal"
+          (click)="removeUserVASselection()">{{'commonSections.buttons.button3' | translate}}</button>
+      </div>
+      <div class="col">
+        <button mat-raised-button class="btn mat-btn-lg btn-block btn-brand-orange"
+          (click)="confirmUserVASselection()">{{'commonSections.buttons.button4' | translate}}</button>
+      </div>
+    </div>
+  </mat-dialog-content>
+</div>

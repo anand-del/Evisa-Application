@@ -1,0 +1,304 @@
+@import "prefix/dfmv.less";
+
+/* dropdown-flags */
+.flags {
+    &[title] {
+        & .mat-option-text {
+            padding-left: 45px;
+            line-height: 25px;
+        }
+
+        & .mat-form-field-wrapper,
+        & .mat-option-text {
+            background: url('@{static-img}/flags.png') no-repeat;
+            background-position-x: left;
+        }
+    }
+
+    &[title^="undefined"] .mat-form-field-wrapper,
+    &[title^="null"] .mat-form-field-wrapper {
+        background-image: none;
+    }
+}
+
+.country-position(@country; @postion) {
+    .flags {
+        &[title^="@{country}"] .mat-form-field-wrapper {
+            background-position-x: 12px;
+            background-position-y: @postion + 10px;
+
+            & .mat-input-element {
+                padding-left: 40px;
+                line-height: 17px;
+            }
+        }
+
+        &[title="@{country}"] .mat-option-text {
+            background-position-y: @postion;
+        }
+
+    }
+}
+
+
+div {
+    .country-position(~"AFGHANISTAN", -772px);
+    .country-position(~"ÅLAND ISLANDS", -1156px);
+    .country-position(~"ALBANIA", -868px);
+    .country-position(~"ALGERIA", -2468px);
+    .country-position(~"AMERICAN SAMOA", -7652px);
+    .country-position(~"ANDORRA", -708px);
+    .country-position(~"ANGOLA", -932px);
+    .country-position(~"ANGUILLA", -836px);
+    .country-position(~"ANTARCTICA", -964px);
+    .country-position(~"ANTIGUA AND BARBUDA", -804px);
+    .country-position(~"ARGENTINA", -996px);
+    .country-position(~"ARMENIA", -900px);
+    .country-position(~"ARUBA", -1124px);
+    .country-position(~"AUSTRALIA", -1092px);
+    .country-position(~"AUSTRIA", -1060px);
+    .country-position(~"AZERBAIJAN", -1188px);
+    .country-position(~"BAHAMAS", -1636px);
+    .country-position(~"BAHRAIN", -1412px);
+    .country-position(~"BANGLADESH", -1284px);
+    .country-position(~"BARBADOS", -1252px);
+    .country-position(~"BELARUS", -1732px);
+    .country-position(~"BELGIUM", -1316px);
+    .country-position(~"BELIZE", -1764px);
+    .country-position(~"BENIN", -1476px);
+    .country-position(~"BERMUDA", -1508px);
+    .country-position(~"BHUTAN", -1668px);
+    .country-position(~"BOLIVIA", -1572px);
+    .country-position(~"BOLIVIA (PLURINATIONAL STATE OF)", -1572px);
+    .country-position(~"BONAIRE, SINT EUSTATIUS AND SABA", -5508px);
+    .country-position(~"BOSNIA AND HERZEGOVINA", -1220px);
+    .country-position(~"BOTSWANA", -1700px);
+    .country-position(~"BOUVET ISLAND", -5540px);
+    .country-position(~"BRAZIL", -1604px);
+    .country-position(~"BRITISH INDIAN OCEAN TERRITORY", -7972px);
+    .country-position(~"BRUNEI", -1540px);
+    .country-position(~"BRUNEI DARUSSALAM", -8004px);
+    .country-position(~"BULGARIA", -1380px);
+    .country-position(~"BURKINA FASO", -1348px);
+    .country-position(~"BURUNDI", -1444px);
+    .country-position(~"CAMBODIA", -4068px);
+    .country-position(~"CABO VERDE", -2212px);
+    .country-position(~"CAMEROON", -2052px);
+    .country-position(~"CANADA", -1796px);
+    .country-position(~"CAPE VERDE", -2212px);
+    .country-position(~"CAYMAN ISLANDS", -4292px);
+    .country-position(~"CENTRAL AFRICAN REPUBLIC", -1860px);
+    .country-position(~"CHAD", -6148px);
+    .country-position(~"CHILE", -2020px);
+    .country-position(~"CHINA", -2084px);
+    .country-position(~"CHRISTMAS ISLAND", -8036px);
+    .country-position(~"COCOS (KEELING) ISLANDS", -8068px);
+    .country-position(~"COLOMBIA", -2116px);
+    .country-position(~"COMOROS", -4132px);
+    .country-position(~"CONGO (DEMOCRATIC REPUBLIC OF THE)", -1828px);
+    .country-position(~"CONGO (REPUBLIC OF THE)", -1892px);
+    .country-position(~"COOK ISLANDS", -1988px);
+    .country-position(~"COSTA RICA", -2148px);
+    .country-position(~"CÔTE D'IVOIRE", -1956px);
+    .country-position(~"CROATIA", -3492px);
+    .country-position(~"CUBA", -2180px);
+    .country-position(~"CURAÇAO", -7844px);
+    .country-position(~"CYPRUS", -2244px);
+    .country-position(~"CZECH REPUBLIC", -2276px);
+    .country-position(~"DENMARK", -2372px);
+    .country-position(~"DJIBOUTI", -2340px);
+    .country-position(~"DOMINICA", -2404px);
+    .country-position(~"DOMINICAN REPUBLIC", -2436px);
+    .country-position(~"ECUADOR", -2500px);
+    .country-position(~"EGYPT", -2564px);
+    .country-position(~"EL SALVADOR", -6724px);
+    .country-position(~"EQUATORIAL GUINEA", -3236px);
+    .country-position(~"ERITREA", -2628px);
+    .country-position(~"ESTONIA", -2532px);
+    .country-position(~"ETHIOPIA", -2692px);
+    .country-position(~"FALKLAND ISLANDS (MALVINAS)", -8100px);
+    .country-position(~"FAROE ISLANDS", -2820px);
+    .country-position(~"FIJI", -2756px);
+    .country-position(~"FINLAND", -2724px);
+    .country-position(~"FRANCE", -2852px);
+    .country-position(~"FRENCH GUIANA", -8132px);
+    .country-position(~"FRENCH POLYNESIA", -5764px);
+    .country-position(~"FRENCH SOUTHERN TERRITORIES", -8164px);
+    .country-position(~"GABON", -2884px);
+    .country-position(~"GAMBIA", -3140px);
+    .country-position(~"GEORGIA", -2980px);
+    .country-position(~"GERMANY", -2308px);
+    .country-position(~"GHANA", -3044px);
+    .country-position(~"GIBRALTAR", -3076px);
+    .country-position(~"GREECE", -3268px);
+    .country-position(~"GREENLAND", -3108px);
+    .country-position(~"GRENADA", -2948px);
+    .country-position(~"GUADELOUPE", -8196px);
+    .country-position(~"GUAM", -3332px);
+    .country-position(~"GUATEMALA", -3300px);
+    .country-position(~"GUERNSEY", -3012px);
+    .country-position(~"GUINEA", -3172px);
+    .country-position(~"GUINEA-BISSAU", -3364px);
+    .country-position(~"GUYANA", -3396px);
+    .country-position(~"HAITI", -3524px);
+    .country-position(~"HEARD ISLAND AND MCDONALD ISLANDS", -1092px);
+    .country-position(~"HONDURAS", -3460px);
+    .country-position(~"HONG KONG", -3428px);
+    .country-position(~"HUNGARY", -3556px);
+    .country-position(~"ICELAND", -3812px);
+    .country-position(~"INDIA", -3716px);
+    .country-position(~"INDONESIA", -3620px);
+    .country-position(~"IRAN", -3780px);
+    .country-position(~"IRAQ", -3748px);
+    .country-position(~"IRELAND", -3620px);
+    .country-position(~"ISLE OF MAN", -3684px);
+    .country-position(~"ISRAEL", -3652px);
+    .country-position(~"ITALY", -3844px);
+    .country-position(~"JAMAICA", -3908px);
+    .country-position(~"JAPAN", -3972px);
+    .country-position(~"JERSEY", -3876px);
+    .country-position(~"JORDAN", -3940px);
+    .country-position(~"KAZAKHSTAN", -4324px);
+    .country-position(~"KENYA", -4004px);
+    .country-position(~"KIRIBATI", -4100px);
+    .country-position(~"KOREA (DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA)", -4196px);
+    .country-position(~"KOREA (REPUBLIC OF KOREA)", -4228px);
+    .country-position(~"KOSOVO", -324px);
+    .country-position(~"KUWAIT", -4260px);
+    .country-position(~"KYRGYZSTAN", -4036px);
+    .country-position(~"LAOS", -4356px);
+    .country-position(~"LATVIA", -4644px);
+    .country-position(~"LEBANON", -4388px);
+    .country-position(~"LESOTHO", -4548px);
+    .country-position(~"LIBERIA", -4516px);
+    .country-position(~"LIBYA", -4676px);
+    .country-position(~"LIECHTENSTEIN", -4452px);
+    .country-position(~"LITHUANIA", -4580px);
+    .country-position(~"LUXEMBOURG", -4612px);
+    .country-position(~"MACAO", -4996px);
+    .country-position(~"MACEDONIA (THE FORMER YUGOSLAV REPUBLIC OF)", -4868px);
+    .country-position(~"MADAGASCAR", -4804px);
+    .country-position(~"MALAWI", -5220px);
+    .country-position(~"MALAYSIA", -5284px);
+    .country-position(~"MALDIVES", -5188px);
+    .country-position(~"MALI", -4900px);
+    .country-position(~"MALTA", -5124px);
+    .country-position(~"MARSHALL ISLANDS", -4836px);
+    .country-position(~"MARTINIQUE", -5028px);
+    .country-position(~"MAURITANIA", -5060px);
+    .country-position(~"MAURITIUS", -5156px);
+    .country-position(~"MAYOTTE", -8228px);
+    .country-position(~"MEXICO", -5252px);
+    .country-position(~"MICRONESIA (FEDERATED STATES OF)", -2788px);
+    .country-position(~"MOLDOVA", -708px);
+    .country-position(~"MOLDOVA (REPUBLIC OF)", -708px);
+    .country-position(~"MONACO", -3588px);
+    .country-position(~"MONGOLIA", -4964px);
+    .country-position(~"MONTENEGRO", -4772px);
+    .country-position(~"MONTSERRAT", -5092px);
+    .country-position(~"MOROCCO", -4708px);
+    .country-position(~"MOZAMBIQUE", -5316px);
+    .country-position(~"MYANMAR", -4932px);
+    .country-position(~"NAMIBIA", -5348px);
+    .country-position(~"NAURU", -5604px);
+    .country-position(~"NEPAL", -5572px);
+    .country-position(~"NETHERLANDS", -5508px);
+    .country-position(~"NEW CALEDONIA", -5380px);
+    .country-position(~"NEW ZEALAND", -5632px);
+    .country-position(~"NICARAGUA", -5476px);
+    .country-position(~"NIGER", -5412px);
+    .country-position(~"NIGERIA", -5444px);
+    .country-position(~"NIUE", -7908px);
+    .country-position(~"NORFOLK ISLAND", -8260px);
+    .country-position(~"NORTHERN MARIANA ISLANDS", -8292px);
+    .country-position(~"NORWAY", -5540px);
+    .country-position(~"OMAN", -5668px);
+    .country-position(~"PAKISTAN", -5860px);
+    .country-position(~"PALAU", -6020px);
+    .country-position(~"PALESTINIAN TERRITORIES", -5956px);
+    .country-position(~"PALESTINE, STATE OF", -6372px);
+    .country-position(~"PANAMA", -5700px);
+    .country-position(~"PAPUA NEW GUINEA", -5796px);
+    .country-position(~"PARAGUAY", -6052px);
+    .country-position(~"PEOPLES REPUBLIC OF CHINA", -2084px);
+    .country-position(~"PERU", -5732px);
+    .country-position(~"PHILIPPINES", -5828px);
+    .country-position(~"PITCAIRN", -8324px);
+    .country-position(~"POLAND", -5892px);
+    .country-position(~"PORTUGAL", -5988px);
+    .country-position(~"PUERTO RICO", -5924px);
+    .country-position(~"QATAR", -6084px);
+    .country-position(~"RÉUNION", -6116px);
+    .country-position(~"ROMANIA", -6148px);
+    .country-position(~"RUSSIAN FEDERATION", -6212px);
+    .country-position(~"RWANDA", -6244px);
+    .country-position(~"SAINT BARTHÉLEMY", -8354px);
+    .country-position(~"SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA", -8388px);
+    .country-position(~"SAINT KITTS AND NEVIS", -4164px);
+    .country-position(~"SAINT LUCIA", -4420px);
+    .country-position(~"SAINT MARTIN (FRENCH PART)", -7812px);
+    .country-position(~"SAINT PIERRE AND MIQUELON", -324px);
+    .country-position(~"SAINT VINCENT AND THE GRENADINES", -7460px);
+    .country-position(~"SAMOA", -7652px);
+    .country-position(~"SAN MARINO", -6564px);
+    .country-position(~"SAO TOME AND PRINCIPE", -6692px);
+    .country-position(~"SAUDI ARABIA", -6276px);
+    .country-position(~"SENEGAL", -6596px);
+    .country-position(~"SERBIA", -6180px);
+    .country-position(~"SEYCHELLES", -6340px);
+    .country-position(~"SIERRA LEONE", -6532px);
+    .country-position(~"SINGAPORE", -6436px);
+    .country-position(~"SINT MAARTEN (DUTCH PART)", -7812px);
+    .country-position(~"SLOVAKIA", -6500px);
+    .country-position(~"SLOVENIA", -6468px);
+    .country-position(~"SOLOMON ISLANDS", -6308px);
+    .country-position(~"SOMALIA", -6628px);
+    .country-position(~"SOUTH AFRICA", -7716px);
+    .country-position(~"SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS", -8420px);
+    .country-position(~"SOUTH SUDAN", -7876px);
+    .country-position(~"SPAIN", -2660px);
+    .country-position(~"SRI LANKA", -4484px);
+    .country-position(~"SUDAN", -6372px);
+    .country-position(~"SURINAME", -6660px);
+    .country-position(~"SVALBARD AND JAN MAYEN", -5540px);
+    .country-position(~"SWAZILAND", -6788px);
+    .country-position(~"SWEDEN", -6404px);
+    .country-position(~"SWITZERLAND", -1924px);
+    .country-position(~"SYRIAN ARAB REPUBLIC", -6756px);
+    .country-position(~"TAIWAN", -7204px);
+    .country-position(~"TAJIKISTAN", -6948px);
+    .country-position(~"TANZANIA", -7236px);
+    .country-position(~"TANZANIA, UNITED REPUBLIC OF", -7236px);
+    .country-position(~"THAILAND", -6916px);
+    .country-position(~"TIMOR-LESTE", -6980px);
+    .country-position(~"TOGO", -6884px);
+    .country-position(~"TOKELAU", -8452px);
+    .country-position(~"TONGA", -7076px);
+    .country-position(~"TRINIDAD AND TOBAGO", -7140px);
+    .country-position(~"TUNISIA", -7044px);
+    .country-position(~"TURKEY", -7108px);
+    .country-position(~"TURKMENISTAN", -7012px);
+    .country-position(~"TURKS AND CAICOS ISLANDS", -6820px);
+    .country-position(~"TUVALU", -7172px);
+    .country-position(~"UGANDA", -7300px);
+    .country-position(~"UKRAINE", -7268px);
+    .country-position(~"UNITED ARAB EMIRATES", -740px);
+    .country-position(~"UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND", -2916px);
+    .country-position(~"UNITED STATES MINOR OUTLYING ISLANDS", -8484px);
+    .country-position(~"UNITED STATES OF AMERICA", -7332px);
+    .country-position(~"URUGUAY", -7364px);
+    .country-position(~"UZBEKISTAN", -7396px);
+    .country-position(~"VANUATU", -7620px);
+    .country-position(~"VATICAN CITY", -7428px);
+    .country-position(~"VATICAN CITY STATE", -7428px);
+    .country-position(~"VENEZUELA", -7492px);
+    .country-position(~"VENEZUELA (BOLIVARIAN REPUBLIC OF)", -8548px);
+    .country-position(~"VIETNAM", -7588px);
+    .country-position(~"VIRGIN ISLANDS (BRITISH)", -7524px);
+    .country-position(~"VIRGIN ISLANDS (U.S.)", -8516px);
+    .country-position(~"WALLIS AND FUTUNA", -8580px);
+    .country-position(~"WESTERN SAHARA", -2596px);
+    .country-position(~"YEMEN", -7684px);
+    .country-position(~"ZAMBIA", -7748px);
+    .country-position(~"ZIMBABWE", -7780px);
+}

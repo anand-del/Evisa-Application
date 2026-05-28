@@ -1,0 +1,120 @@
+<div class="sidenav-right">
+  <div class="sidenav-right-inner vh-100">
+    <!-- sidenav-right-header start from here -->
+    <div class="container-fluid">
+      <div class="row mb-10">
+        <div class="col-12 col-md-3">
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-label>{{ 'checkList.formLabel.label1' | translate }}</mat-label>
+            <mat-select (selectionChange)="statusChange($event)" [(ngModel)]="tenantStatus">
+              <mat-option *ngFor="let status of tenantBasedStatusList" [value]="status['id']">
+                {{ status['name'] }}
+              </mat-option>
+            </mat-select>
+          </mat-form-field>
+        </div>
+      </div>
+      <infinite-scroll class="table-responsive" style="max-height: calc(100vh - 145px)">
+        <table mat-table matSort [dataSource]="dataSource" multiTemplateDataRows class="ff-400 w-100" (matSortChange)="sortData($event)">
+          <ng-container matColumnDef="{{ column }}" *ngFor="let column of columnsToDisplay; let ind = index">
+            <ng-container *ngIf="utilityService.compareValues(column, 'description')">
+              <td *matCellDef="let row">
+                <ng-container *ngIf="editableRow != row.checkListMapId">
+                  {{ row['description'] }}
+                </ng-container>
+                <mat-form-field
+                  appearance="outline"
+                  class="w-100"
+                  *ngIf="!editdisabled && utilityService.compareValues(editableRow, row.checkListMapId)"
+                >
+                  <mat-label>{{ 'checkList.formLabel.label2' | translate }}</mat-label>
+                  <textarea
+                    matInput
+                    placeholder="{{ 'checkList.formLabel.label2' | translate }}"
+                    [disabled]="editdisabled || editableRow != row.checkListMapId"
+                    name="description"
+                    [(ngModel)]="row['description']"
+                    (change)="trimDescriptionValue(row)"
+                  ></textarea>
+                </mat-form-field>
+                <mat-error *ngIf="!row.description && saveAttempt">{{
+                  'boCommonSections.messages.requiredMessages.message1' | translate
+                }}</mat-error>
+                <mat-error *ngIf="editableRow == row.checkListMapId && row.description && saveAttempt">
+                  {{ 'boCommonSections.messages.patternMessages.message5' | translate }}
+                </mat-error>
+              </td>
+            </ng-container>
+            <ng-container *ngIf="utilityService.compareValues(column, 'isActive')">
+              <td *matCellDef="let row">
+                <mat-slide-toggle [(ngModel)]="row['isActive']" [disabled]="!row.description || addnewRecord">
+                  {{ row['isActive'] }}</mat-slide-toggle
+                >
+              </td>
+            </ng-container>
+            <ng-container *ngIf="utilityService.compareValues(column, 'Action')">
+              <th class="chk-box-space bg-light" mat-header-cell *matHeaderCellDef>
+                <button
+                  mat-flat-button
+                  class="btn btn-brand-blue mr-10"
+                  (click)="addBlanckCheckList()"
+                  title="{{ 'checkList.buttons.button4' | translate }}"
+                >
+                  <i class="fa fa-plus"></i>
+                </button>
+              </th>
+              <td *matCellDef="let row">
+                <button
+                  mat-flat-button
+                  class="btn btn-brand-blue mr-10"
+                  *ngIf="editableRow != row.checkListMapId"
+                  (click)="editEnable(row.checkListMapId)"
+                  title="{{ 'checkList.buttons.button1' | translate }}"
+                >
+                  <i class="fa fa-pencil"></i>
+                </button>
+                <button
+                  mat-flat-button
+                  class="btn btn-brand-blue mr-5"
+                  *ngIf="!editdisabled && utilityService.compareValues(editableRow, row.checkListMapId)"
+                  (click)="saveButtonClick(row)"
+                  title="{{ 'checkList.buttons.button2' | translate }}"
+                >
+                  {{ 'checkList.buttons.button2' | translate }}
+                </button>
+                <button
+                  mat-flat-button
+                  class="btn btn-brand-blue"
+                  *ngIf="!editdisabled && utilityService.compareValues(editableRow, row.checkListMapId)"
+                  (click)="cancelButtonClick()"
+                  title="{{ 'checkList.buttons.button3' | translate }}"
+                >
+                  {{ 'checkList.buttons.button3' | translate }}
+                </button>
+              </td>
+            </ng-container>
+            <ng-container>
+              <th class="bg-light" mat-sort-header="{{ column }}" mat-header-cell *matHeaderCellDef>
+                {{ column | uppercase }}
+              </th>
+              <td *matCellDef="let element">
+                {{ element[column] }}
+              </td>
+            </ng-container>
+          </ng-container>
+          <tr mat-header-row *matHeaderRowDef="columnsToDisplay; sticky: true"></tr>
+          <tr
+            mat-row
+            *matRowDef="let row; let odd = odd; columns: columnsToDisplay"
+            [ngClass]="{ '': odd }"
+            class="example-element-row cursor-pointer"
+            [id]="row.checkListMapId"
+          ></tr>
+        </table>
+      </infinite-scroll>
+      <div class="p-10 bg-light c-black text-center rounded-5" *ngIf="!checklists?.length">
+        {{ 'boCommonSections.messages.successMessages.message2' | translate }}
+      </div>
+    </div>
+  </div>
+</div>

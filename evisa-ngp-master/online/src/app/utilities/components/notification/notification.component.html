@@ -1,0 +1,7 @@
+<div *ngIf="!!receivedMessage?.message && showMessage"
+  class="border-0 border-brand-blue border-top-4 fade fixed-top pr-35 rounded-0 show z-index-1090"
+  [ngClass]="receivedMessage?.isError ? 'alert alert-danger' : 'alert alert-primary'" role="alert">
+    <span class="c-brand-blue" [innerHTML]="receivedMessage.message | linkify: receivedMessage?.linkPath : receivedMessage?.replaceChr"></span>
+  <i class="c-brand-blue fa fa-times-circle-o fs-25 position-absolute right-8 top-10 cursor-pointer"
+    data-dismiss="alert"></i>
+</div>

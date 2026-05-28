@@ -1,0 +1,70 @@
+{
+    "MOIApprovedSchema":{
+        "id": 1,
+        "displayName": null,
+        "logicalName": null,
+        "routeUrl": null,
+        "displayPosition": 1,
+        "apis": {
+        "online": [],
+        "backoffice": []
+        },
+        "controls": [
+            {
+                "row": 1,
+                "mandatory": true,
+                "fields": [{
+                "displayName": "status.formLabel.label14",
+                "logicalName": "visaNumber",
+                "defaultValueLookup": [],
+                "readOnly": false,
+                "placeholder": "",
+                "fieldType": "textbox",
+                "validations": {
+                    "regex": {
+                    "value": "^[a-zA-Z0-9]+(([ ])?[a-zA-Z0-9\\s,./&()''''-])*$",
+                    "message": "commonSections.messages.patternMessages.message2"
+                    },
+                    "mandatory": {
+                    "message": "commonSections.messages.requiredMessages.message1",
+                    "value": true
+                    },
+                    "maxValue": null,
+                    "minValue": null,
+                    "maxLength": {
+                    "message": "commonSections.messages.patternMessages.message66",
+                    "value": 25
+                    },
+                    "minLength": {
+                    "message": "commonSections.messages.patternMessages.message2",
+                    "value": 1
+                    }
+                },
+                "hidden": false,
+                "defaultValueOptionSet": null,
+                "onChangeEvent": [],
+                "accessibility": {
+                    "domain": {
+                    "value": "ALL"
+                    },
+                    "eligibility": {
+                    "key": "visaCategoryId",
+                    "value": "ALL"
+                    }
+                }
+                }]
+            }
+        ],
+        "formLayoutType": {
+        "online": "type-2",
+        "backoffice": "type-3"
+        },
+        "accessibility": {
+        "domain": {
+            "value": "ALL"
+        }
+        }
+    }
+}
+  
+  

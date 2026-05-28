@@ -1,0 +1,21 @@
+<div class="position-relative">
+    <div class="position-absolute right-n15 top-n17" (click)="dialogRef.close()">
+        <i class="fa fa-close cursor-pointer fs-20"></i>
+    </div>
+    <h4 class="text-center">{{title}}</h4>
+    <div class="container-fluid overflow-y-auto p-0 mt-20" style="max-height: 320px;">
+        <div class="row no-gutters align-items-center justify-content-end border-top py-10" *ngFor="let document of documentList; let ind = index">
+            <div class="col-12 col-sm text-overflow mb-12 mb-sm-0">{{document?.fileName}}</div>
+            <div class="col col-sm-auto pl-sm-7">
+                <button mat-raised-button class="btn btn-block btn-brand-blue custom-file-btn" (click)="actionButtonClicked('replace', document)">
+                    {{ 'applicationDetails.buttons.button2' | translate }}
+                </button>
+            </div>
+            <div class="col col-sm-auto pl-7" >
+                <button mat-raised-button class="btn btn-block btn-brand-blue custom-file-btn" (click)="actionButtonClicked('remove', document)">
+                    {{ 'applicationDetails.buttons.button9' | translate }}
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

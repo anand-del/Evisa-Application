@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Schengen Visa Application Form</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        @font-face {
+            font-family: customFont;
+            src: url(assets/fonts/times-new-roman.ttf)
+        }
+
+        @page {
+            size: 8in 11.50in;
+            margin: 15mm 10mm;
+        }
+
+        @page: first {
+            margin: 0cm;
+        }
+
+        @page: last {
+                   margin: 5cm;
+               }
+
+        @page: left {
+                   margin: 2cm 1.5cm 2cm 2cm;
+               }
+
+        @page: right {
+                   margin: 2cm 2cm 2cm 1.5cm;
+               }
+
+        html {
+            zoom: 0.0;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ccc;
+            margin: 0.5%;
+            color: #031b30;
+            font-family: customFont;
+            font-size: 11px;
+            line-height: 12px;
+        }
+
+        .A4 {
+            position: relative;
+            margin: 0 auto;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            min-height: 99vh;
+            max-width: 750px;
+            background-color: #ffffff;
+        }
+
+        .fw-bold {
+            font-weight: bold !important;
+        }
+
+        .text-left {
+            text-align: left !important;
+        }
+
+        .text-center {
+            text-align: center !important;
+        }
+
+        .text-right {
+            text-align: right !important;
+        }
+
+        .p-0 {
+            padding: 0 !important;
+        }
+
+        .mb-5 {
+            margin-bottom: 5px !important;
+        }
+
+        .mb-10 {
+            margin-bottom: 10px !important;
+        }
+
+        .mb-15 {
+            margin-bottom: 15px !important;
+        }
+
+        .mb-20 {
+            margin-bottom: 20px !important;
+        }
+
+        table {
+            width: 100%;
+            max-width: 100%;
+            border: 0;
+            border-collapse: collapse;
+        }
+
+        table tbody tr>td {
+            vertical-align: top;
+        }
+
+        .table-bordered>tbody tr>td {
+            border: 1px solid #000000;
+            padding: 5px;
+            vertical-align: top;
+        }
+
+        .table-bordered>tbody tr>td>table {
+            margin: -1px -1px -1px -1px;
+            width: calc(100% + 2px);
+            max-width: calc(100% + 2px);
+        }
+
+        .col-w {
+            width: 60px;
+        }
+
+        .num-padding {
+            position: relative;
+            padding-left: 18px !important;
+        }
+
+        .num-padding.num-padding-2 {
+            padding-left: 25px !important;
+        }
+
+        .num-padding.num-padding-3 {
+            padding-left: 30px !important;
+        }
+
+        .num-padding .numbers {
+            position: absolute;
+            left: 6px
+        }
+
+        .list-square {
+            list-style-type: none;
+            padding-left: 16px;
+            margin-top: 0;
+        }
+
+        .list-square li {
+            position: relative;
+        }
+
+        .list-square li:first-child {
+            margin-top: 0;
+        }
+
+        .list-square li::before {
+            content: '';
+            position: absolute;
+            left: -16px;
+            top: 1px;
+            width: 12px;
+            height: 12px;
+            border: 1px solid #000000;
+        }
+
+        .list-square li.active::after {
+            content: '\2713';
+            position: absolute;
+            left: -14px;
+            top: 1px;
+            font-weight: bold;
+        }
+
+        .list-square li {
+            margin: 5px 0;
+        }
+
+        .list-square.list-square-inline li {
+            display: inline-block;
+            margin: 0 25px 5px 0;
+        }
+
+        .test {
+            display: inline-block;
+            margin: 0 25px 5px 0;
+        }
+
+        .brd-bottom-none {
+            border-bottom: none !important;
+        }
+
+        .brd-bottom-1 {
+            border-bottom: 1px solid #000000 !important;
+        }
+
+        .brd-dotted {
+            border-bottom: 1px dotted #000000;
+        }
+
+        .border-none {
+            border: none !important;
+        }
+
+        .vh-100 {
+            height: 100vh;
+        }
+
+        .bottom-line {
+            margin-top: auto;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="A4">
+    <table>
+        <tr>
+            <td>
+                <table class="table-bordered">
+                    <tr>
+                        <td class="p-0">
+                            <table>
+                                <tr>
+                                    <td colspan="2">
+                                        <span class="fw-bold">Jsem si vědom(a), že vízový poplatek se v případě zamítnutí žádosti nevrací. </span><br>
+                                        Я информирован/-а о том, что в случае отказа в получении визы визовый сбор не возвращается.
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2">
+                        <span class="fw-bold">V případě žádosti o udělení víza pro více vstupů: <br>
+                        Jsem si vědom(a) nutnosti uzavřít na dobu svého prvního pobytu i následujících návštěv na území členských států dostatečné cestovní zdravotní pojištění.
+                        </span><br>
+                                        Применяется, если запрашивается виза на многократный въезд:
+                                        Я информирован/а о том, что для первого моего пребывания и последующих посещений территории стран-участников требуется соответствующая медицинская страховка.
+
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2">
+                        <span class="fw-bold">
+                        Jsem si vědom(a) následující skutečnosti a jsem s ní srozuměn(a):<br>
+                        shromažďování údajů požadovaných v tomto formuláři žádosti a pořízení mé fotografie, případně odebrání otisků prstů, jsou povinné pro posouzení žádosti; veškeré moje osobní údaje, které tato žádost obsahuje, jakož i otisky prstů a fotografie budou předány příslušným orgánům členských států a těmito orgány pro účely rozhodnutí o mé žádosti zpracovány. Tyto údaje, jakož i údaje týkající se rozhodnutí o mé žádosti nebo rozhodnutí o prohlášení uděleného víza za neplatné, jeho zrušení nebo prodloužení se vloží do Vízového informačního systému (VIS), kde budou uloženy po dobu nejdéle pěti let, během nichž k nim budou mít přístup vízové orgány a orgány provádějící kontroly víz na vnějších hranicích a v členských státech, azylové a přistěhovalecké orgány v členských státech za účelem ověření, zda jsou splněny podmínky k povolení vstupu a pobytu na území členských států, za účelem odhalení osob, které tyto podmínky nesplňují nebo je přestaly splňovat, posouzení žádostí o azyl a určení, kdo je k takovému posouzení příslušný. Za určitých podmínek budou mít k těmto údajům přístup také určené orgány členských států a Europol za účelem prevence, odhalování a vyšetřování teroristických trestných činů a dalších závažných trestných činů.<br>
+                        Orgán členského státu, který odpovídá za zpracovávání údajů: Ministerstvo zahraničních věcí ČR, Loretánské náměstí 5, 118 00 Praha 1; Ředitelství služby cizinecké policie PČR, Olšanská 2, P.O. BOX 78, 130 51 Praha 3 a Ministerstvo vnitra ČR, Nad Štolou 3, 170 34 Praha 7.
+                    </span><br>
+                                        Я информирован/-а и согласен/-на с тем, что предоставление мною моих личных данных, востребованных в настоящей анкете, фотографирование и, в случае необходимости, снятие отпечатков пальцев являются обязательными для рассмотрения заявления: все личные данные, относящиеся ко мне и представленные в анкете будут переданы компетентным органам государств-участников Шенгенского соглашения и будут ими обработаны для принятия решения по моему заявлению.<br>
+                                        Эти данные, как и данные о решении, принятом по моему заявлению, или о решении аннулировать, отменить или продлить уже выданную визу, будут введены и сохранены в Визовой информационной системе (VIS) на максимальный срок в пять лет и в этот период будут доступны государственным учреждениям или службам, в компетенцию которых входит осуществлять проверку виз на внешних границах и в государствах-участниках Шенгенского соглашения, а также иммиграционным службам и учреждениям по делам беженцев государств-участников Шенгенского соглашения с целью контроля соблюдения условий по законному въезду, пребыванию и проживанию на территории государств-участников Шенгенского соглашения, а также для выявления лиц, которые не соответствуют или перестали соответствовать этим условиям, для рассмотрения прошений о предоставлении убежища и определения ответственных за такое рассмотрение. В определенных случаях данные также будут доступны отдельным службам государств-участников Шенгенского соглашения и Европолу для предотвращения, раскрытия и расследования правонарушений, связанных с терроризмом, и других тяжких преступлений. Государственными учреждениями, ответственными за обработку данных в государстве-участнике Шенгенского соглашения, являются Министерство иностранных дел ЧР (Ministerstvo zahraničních věcí ČR), Loretánské náměstí 5, 118 00 Praha 1; Управление службы полиции по делам иностранцев Полиции ЧР (Ředitelství služby cizinecké policie PČR), Olšanská 2, P.O. BOX 78, 130 51 Praha 3 и Министерство внутренних дел ЧР (Ministerstvo vnitra ČR), Nad Štolou 3, 170 34 Praha 7.
+
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2">
+                        <span class="fw-bold">
+                            Je mi známo, že mám právo v jakémkoli členském státu získat informaci o údajích týkajících se mé osoby, které byly zaznamenány do VIS, a o členském státu, který údaje předal, a právo požadovat, aby údaje, jež se týkají mé osoby a jsou nesprávné, byly opraveny, a aby údaje,  které se mne týkají a které byly zpracovány nezákonně, byly vymazány. Orgán, který moji žádost posuzuje, mne bude na mou výslovnou žádost informovat, jakým způsobem mohu vykonávat své právo na kontrolu osobních údajů, které se mne týkají, a jak je mohu podle právních předpisů dotčeného členského státu nechat opravit nebo vymazat, včetně práva na podání opravných prostředků. Stížnosti ve věci ochrany osobních údajů přijímá vnitrostátní dozorový úřad tohoto členského státu: Úřad pro ochranu osobních údajů, ul. Pplk. Sochora 727/27, 170 00 Praha 7.<br>
+Prohlašuji, že jsem všechny výše uvedené údaje poskytl(a) podle svého nejlepšího vědomí a svědomí a že jsou správné a úplné.<br>
+Jsem si vědom(a) toho, že jakékoli nepravdivé prohlášení povede k zamítnutí mé žádosti nebo prohlášení již uděleného víza za neplatné a může vést také k trestnímu stíhání podle práva členského státu, ve kterém se moje žádost vyřizuje. Zavazuji se, že opustím území členských států předtím, než skončí platnost víza, bylo-li mi uděleno. Byl(a) jsem informován(a) o tom,  že samotné vízum je pouze jedním z předpokladů ke vstupu na evropské území členských států. Udělení víza samo o sobě neznamená, že mám právo na náhradu škody, pokud nesplním příslušná ustanovení čl. 6 odst. 1 nařízení (EU) 2016/399 (Schengenský hraniční kodex), a bude mi z tohoto důvodu odepřen vstup. Splnění podmínek ke vstupu bude znovu posouzeno při vstupu na evropské území členských států.
+                        </span><br>
+                                        Мне известно, что в любом государстве-участнике Шенгенского соглашения имею право получить уведомление о касающихся меня данных, введенных в VIS, и о государстве-участнике Шенгенского соглашения, предоставившим такие данные, а также требовать исправления неверных данных, касающихся меня, и удаления моих личных данных, обработанных противозаконно. По моему особому запросу учреждение, рассматривающее мое заявление, уведомит меня о способе осуществления моего права на проверку касающихся меня личных данных, их исправление или удаление, охватывая связанные с этим средства правовой защиты, предусмотренные национальными нормативными актами соответствующего государства-участника Шенгенского соглашения. Ответственное за надзор учреждение соответствующего государства-участника Шенгенского соглашения (Управление по защите личных данных - Úřad pro ochranu osobních údajů,  ul. Pplk. Sochora 727/27, 170 00 Praha 7)  рассмотрит жалобы по защите личных данных.
+                                        <br> Я заверяю, что все данные, добросовестно указанные мною в анкете, являются правильными и полными. Мне известно, что ложные данные могут стать причиной отказа или аннулирования уже выданной визы, а также повлечь за собой уголовное преследование в соответствии с законодательными актами того государства-участника Шенгенского соглашения, которое рассматривает мое заявление.<br>
+                                        Если виза будет выдана, я обязуюсь покинуть территорию государства-участника Шенгенского соглашения по истечении срока действия визы. Я информирован/-а о том, что наличие визы является лишь одним из условий, необходимых для въезда на европейскую территорию государств-участников Шенгенского соглашения. Сам факт предоставления визы не дает права на получение компенсации в случае невыполнения мною соответствующих требований пункта 1 статьи 6 Регламента (EU) No 2016/399 (Шенгенского кодекса о границах), вследствие чего мне могут отказать во въезде в страну. При въезде на европейскую территорию государств-участников Шенгенского соглашения выполнение необходимых условий проверяется повторно.
+
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="55%">
+                                        <span class="fw-bold">Místo a datum:</span><br>
+                                        Место и дата:
+                                    </td>
+                                    <td>
+                                        <span class="fw-bold">Podpis(podpis rodiče/zákonného zástupce, pokud je třeba):</span><br>  Подпись (при необходимости подпись лица с полномочиями родителей/законного представителя):
+
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <div class="bottom-line">
+        <div class="brd-bottom-1" style="padding: 0;">
+        </div>
+        <div class="text-right">4</div>
+    </div>
+</div>
+</body>
+
+</html>

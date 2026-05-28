@@ -1,0 +1,144 @@
+<div class="container py-15 py-md-30">
+    <mat-card class="form-card">
+      <div class="row">
+        <div class="col-md-8 col-lg-9" *ngIf="!trackStatus">
+          <h1 class="fs-24 fs-sm-32 fs-md-42 mb-20">{{ 'trackApplication.headerLabel.label3' | translate }}</h1>
+          <p class="c-brand-grey-para">{{ 'trackApplication.pageDetails.para1' | translate }}</p>
+          <form [formGroup]="trackstatus" (submit)="onTrackApplicationSubmit(trackstatus);">
+            <div
+              class="form-group"
+              [ngClass]="trackstatus.controls['visaNumber']?.errors && trackstatus.controls['visaNumber']?.touched ? 'form-error' : ''"
+            >
+              <div>{{ 'trackApplication.formLabel.label11' | translate }}<span class="asterisk">*</span></div>
+              <div
+                *ngIf="trackstatus.controls['visaNumber']?.errors && trackstatus.controls['visaNumber']?.touched"
+                class="errorMessage c-brand-error"
+              >
+                <span *ngIf="trackstatus.controls['visaNumber'].errors['required']">
+                  {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+                >
+                <span *ngIf="trackstatus.controls['visaNumber'].errors['pattern']">
+                  {{ 'trackApplication.messages.patternMessages.webrefno' | translate }}</span
+                >
+              </div>
+              <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                <input matInput [formControlName]="'visaNumber'" maxlength="20" minlength="1" autocomplete="off" class="text-uppercase" appUppercase/>
+              </mat-form-field>
+            </div>
+  
+            <div
+              class="form-group"
+              [ngClass]="trackstatus.controls['passportNo']?.errors && trackstatus.controls['passportNo']?.touched ? 'form-error' : ''"
+            >
+              <div>{{ 'trackApplication.formLabel.label7' | translate }}<span class="asterisk">*</span></div>
+  
+              <div
+                *ngIf="trackstatus.controls['passportNo']?.errors && trackstatus.controls['passportNo']?.touched"
+                class="errorMessage c-brand-error"
+              >
+                <span *ngIf="trackstatus.controls['passportNo'].errors['required']">
+                  {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+                >
+                <span
+                  *ngIf="
+                    trackstatus.controls['passportNo'].errors['pattern'] ||
+                    trackstatus.controls['passportNo'].errors?.minlength ||
+                    trackstatus.controls['passportNo'].errors?.maxlength
+                  "
+                >
+                  {{ 'commonSections.messages.patternMessages.message17' | translate }}</span
+                >
+              </div>
+  
+              <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                <input matInput [formControlName]="'passportNo'" autocomplete="off" class="text-uppercase" appUppercase />
+              </mat-form-field>
+            </div>
+  
+            <div class="form-group">
+              <app-ngb-datepicker [fieldControl]="schema?.dob" [form]="trackstatus" [dynamicControlScope]="thisScope" [parentScope]="scope">
+              </app-ngb-datepicker>
+            </div>
+  
+            <button type="submit" mat-raised-button class="btn mat-btn-lg btn-block btn-brand-orange">
+              {{ 'trackApplication.buttons.button1' | translate }}
+            </button>
+          </form>
+        </div>
+        <div class="col-lg-12" *ngIf="trackStatus"><div>
+          <div style="display:flex;justify-content: space-between;">
+                <h2 class="fs-24 fs-sm-24 fs-md-24 mt-20">{{ 'trackApplication.headerLabel.label2' | translate }}</h2>
+                <button type="submit" mat-raised-button class="btn mat-btn-lg btn-block btn-brand-orange mb-20" style="width:250px;float:right;" (click)="routeToAirlineTracking()">
+                    {{ 'trackApplication.buttons.button2' | translate }}
+                </button>
+              </div>
+            </div>
+          <div class="table-responsive">
+            <table class="table table-bordered">
+              <tbody>
+                <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label9' | translate }}</th>
+                  <td>{{ applicationStatus?.ApplicantName }}</td>
+                  </tr>
+                  <tr>
+                    <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label11' | translate }}</th>
+                    <td>{{ applicationStatus?.visaNumber }}</td>
+                    </tr>
+                    <tr>
+                  <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label7' | translate }}</th>
+                  <td>{{ applicationStatus?.passportNumber }}</td>
+                  </tr>
+                  <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label1' | translate }}</th>
+                  <td>{{ applicationStatus?.webRefNo }}</td>
+                  </tr>
+                  <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label4' | translate }}</th>
+                  <td>{{ applicationStatus?.visaCategory }}</td>
+                  </tr>
+                  <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label5' | translate }}</th>
+                  <td>{{ applicationStatus?.visaType }}</td>
+                  </tr>
+                  <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label6' | translate }}</th>
+                  <td [ngClass]='applicationStatus?.color'
+                   style="color: white;">{{ applicationStatus?.statusName }}</td>
+                  </tr>
+                <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label10' | translate }}</th>
+                  <td>{{ applicationStatus?.issueDate }}</td>
+                </tr>
+                <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label12' | translate }}</th>
+                  <td>{{ applicationStatus?.expiryDate | date: 'dd/MM/yyyy'}}</td>
+                </tr>
+                <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label13' | translate }}</th>
+                  <td>{{ applicationStatus?.noOfEntries }}</td>
+                </tr>
+                <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label14' | translate }}</th>
+                  <td>{{ applicationStatus?.entryDate }}</td>
+                </tr>
+                <tr>
+                  <th class="align-top" scope="col">{{ 'trackApplication.formLabel.label15' | translate }}</th>
+                  <td>{{ applicationStatus?.exitDate }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <!-- <div class="col-md col-lg-3 pt-20" *ngIf="!sessionService?.loginStatus">
+          <span class="c-brand-grey-para d-inline-block d-md-block mb-md-15 mr-10 mr-md-0">{{
+            'trackApplication.pageDetails.para2' | translate
+          }}</span>
+          <a class="c-brand-orange text-decoration-underline cursor-pointer" (click)="routeToLogin()">{{
+            'commonSections.buttons.button5' | translate
+          }}</a>
+        </div> -->
+      </div>
+    </mat-card>
+  </div>
+  

@@ -1,0 +1,359 @@
+@import "variables";
+
+// Appearance
+@mixin appearance($appearance) {
+            appearance: $appearance;
+    -webkit-appearance: $appearance;
+       -moz-appearance: $appearance;
+}
+// Animations
+@mixin animation($animation) {
+        animation: $animation;
+    -webkit-animation: $animation;
+}
+@mixin animation-name($name) {
+            animation-name: $name;
+    -webkit-animation-name: $name;
+}
+@mixin animation-duration($duration) {
+            animation-duration: $duration;
+    -webkit-animation-duration: $duration;
+}
+@mixin animation-timing-function($timing-function) {
+            animation-timing-function: $timing-function;
+    -webkit-animation-timing-function: $timing-function;
+}
+@mixin animation-delay($delay) {
+            animation-delay: $delay;
+    -webkit-animation-delay: $delay;
+}
+@mixin animation-iteration-count($iteration-count) {
+            animation-iteration-count: $iteration-count;
+    -webkit-animation-iteration-count: $iteration-count;
+}
+@mixin animation-direction($direction) {
+            animation-direction: $direction;
+    -webkit-animation-direction: $direction;
+}
+  
+// Border Radius
+@mixin border-radius($radius) {
+            border-radius: $radius;
+        -ms-border-radius: $radius;
+         -o-border-radius: $radius; 
+       -moz-border-radius: $radius;
+    -webkit-border-radius: $radius;
+}
+  
+// Single Side Border-Radius
+@mixin border-top-radius($radius) {
+     border-top-left-radius: $radius;
+    border-top-right-radius: $radius;   
+}
+@mixin border-right-radius($radius) {
+       border-top-right-radius: $radius;
+    border-bottom-right-radius: $radius;     
+}
+@mixin border-bottom-radius($radius) {
+    border-bottom-right-radius: $radius;
+     border-bottom-left-radius: $radius;
+}
+@mixin border-left-radius($radius) {
+    border-bottom-left-radius: $radius;
+       border-top-left-radius: $radius;
+}
+  
+// Drop Shadows
+@mixin box-shadow($shadow) {
+            box-shadow: $shadow;
+    -webkit-box-shadow: $shadow;
+       -moz-box-shadow: $shadow;
+        -ms-box-shadow: $shadow;
+         -o-box-shadow: $shadow;
+}
+  
+// Box-sizing
+@mixin box-sizing($box-model) {   
+            box-sizing: $box-model;
+    -webkit-box-sizing: $box-model; // Safari <= 5
+       -moz-box-sizing: $box-model; // Firefox <= 19  
+}
+  
+@mixin filter-blur($val) {
+            filter: blur($val);
+    -webkit-filter: blur($val);
+       -moz-filter: blur($val);
+         -o-filter: blur($val);
+        -ms-filter: blur($val);
+}
+  
+// Opacity
+@mixin opacity($opacity, $important: no) {
+        @if $important == isImportant {
+            opacity: $opacity !important;
+     -khtml-opacity: $opacity !important;
+       -moz-opacity: $opacity !important;
+        $opacity-ie: $opacity * 100;
+             filter: alpha(opacity=$opacity-ie / 10) !important; //IE8
+        }
+        @else {
+            opacity: $opacity;
+     -khtml-opacity: $opacity;
+       -moz-opacity: $opacity;
+        $opacity-ie: $opacity * 100;
+             filter: alpha(opacity=$opacity-ie / 10);//IE8
+        }
+}
+  
+// Placeholder 
+@mixin placeholder($color: $c-grey) {
+    &::-moz-placeholder           { color: $color; } // Firefox
+    &:-ms-input-placeholder       { color: $color; } // Internet Explorer 10+
+    &::-webkit-input-placeholder  { color: $color; } // Safari and Chrome
+}
+@mixin placeholder($color, $fontSize, $lineHeight) {
+    &::-moz-placeholder { color: $color; font-size: $fontSize; line-height: $lineHeight; } // Firefox
+    &:-ms-input-placeholder { color: $color;  font-size: $fontSize;line-height: $lineHeight; } // Internet Explorer 10+
+    &::-webkit-input-placeholder { color: $color; font-size: $fontSize; line-height: $lineHeight; } // Safari and Chrome
+}
+
+@mixin perspective($perspective) {
+            perspective: $perspective;
+    -webkit-perspective: $perspective;
+       -moz-perspective: $perspective;
+}
+@mixin perspective-origin($perspective) {
+            perspective-origin: $perspective;
+    -webkit-perspective-origin: $perspective;
+       -moz-perspective-origin: $perspective;
+}
+@mixin transform($transform) {
+        -webkit-transform: $transform;
+            -ms-transform: $transform; // IE9 only
+                transform: $transform;
+}
+@mixin rotate($degrees) {
+            transform: rotate($degrees);
+    -webkit-transform: rotate($degrees);
+        -ms-transform: rotate($degrees); // IE9 only
+}
+@mixin rotateX($degrees) {
+            transform: rotateX($degrees);
+    -webkit-transform: rotateX($degrees);
+        -ms-transform: rotateX($degrees); // IE9 only
+}
+@mixin rotateY($degrees) {
+            transform: rotateY($degrees);
+    -webkit-transform: rotateY($degrees);
+        -ms-transform: rotateY($degrees); // IE9 only
+}
+@mixin scale($ratio) {
+            transform: scale($ratio);
+    -webkit-transform: scale($ratio);
+        -ms-transform: scale($ratio); // IE9 only
+}
+@mixin scaleX($ratio-x) {
+        -webkit-transform: scale($ratio-x);
+            -ms-transform: scale($ratio-x); // IE9 only
+                transform: scale($ratio-x);
+}
+@mixin scaleY($ratio-y) {
+        -webkit-transform: scale($ratio-y);
+            -ms-transform: scale($ratio-y); // IE9 only
+                transform: scale($ratio-y);
+}
+@mixin skew($x, $y) {
+            transform: skew($x, $y);
+    -webkit-transform: skew($x, $y);
+ -ms-transform: skewX($x) skewY($y); // See https://github.com/twbs/bootstrap/issues/4885; IE9+
+}
+@mixin translateX($x) {
+            transform: translateX($x);
+    -webkit-transform: translateX($x);
+        -ms-transform: translateX($x); // IE9 only
+}
+@mixin translateY($y) {
+            transform: translateY($y);
+    -webkit-transform: translateY($y);
+        -ms-transform: translateY($y); // IE9 only
+}
+@mixin translate($x, $y) {
+            transform: translate($x, $y);
+    -webkit-transform: translate($x, $y);
+        -ms-transform: translate($x, $y); // IE9 only
+}
+@mixin translate3d($x, $y, $z) {
+            transform: translate3d($x, $y, $z);
+    -webkit-transform: translate3d($x, $y, $z);
+}
+@mixin transform-origin($origin) {
+            transform-origin: $origin;
+    -webkit-transform-origin: $origin;
+       -moz-transform-origin: $origin;
+        -ms-transform-origin: $origin; // IE9 only
+}
+  
+// Transition
+@mixin transition($transition) {
+            transition: $transition;
+    -webkit-transition: $transition;
+}
+@mixin transition-property($transition-property) {
+            transition-property: $transition-property;
+    -webkit-transition-property: $transition-property;
+}
+@mixin transition-delay($transition-delay) {
+            transition-delay: $transition-delay;
+    -webkit-transition-delay: $transition-delay;
+}
+@mixin transition-duration($transition-duration) {
+            transition-duration: $transition-duration;
+    -webkit-transition-duration: $transition-duration;
+}
+@mixin transition-timing-function($timing-function) {
+            transition-timing-function: $timing-function;
+    -webkit-transition-timing-function: $timing-function;
+}
+@mixin transition-transform($transition) {
+                    transition: transform $transition;
+    -webkit-transition: -webkit-transform $transition;
+          -moz-transition: -moz-transform $transition;
+              -o-transition: -o-transform $transition;
+}
+
+// Flex  
+@mixin flex($flex-val) {
+            flex: $flex-val;
+    -webkit-flex: $flex-val;
+        -ms-flex: $flex-val;
+}
+
+// Center-align a block level element
+@mixin center-block {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        // @include center-block; for class styling
+}
+      
+// Center-align a box level element
+@mixin center-box($center-box-max-width, $center-box-min-height) {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 100%;
+        max-width: $center-box-max-width;
+        min-height: $center-box-min-height;
+        margin-left: -($center-box-max-width / 2);
+        margin-top:  -($center-box-min-height / 2);
+        // @include center-box(300px, 400px); for class styling
+}
+    
+// Clearfix
+@mixin clearfix {
+        &:before,
+        &:after {
+            content: " "; // 1
+            display: table; // 2
+        }
+        &:after {
+            clear: both;
+        }
+        // @include clearfix; for class styling
+}
+    
+// Focus None input
+@mixin focus-none {
+        &, 
+        &:active:focus, 
+        &:focus {
+            outline: none;
+            @include box-shadow(none);
+        }
+        //@include focus-none; for class styling
+}
+    
+// Img Responsive
+@mixin img-responsive {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        // @include img-responsive; for class styling
+}
+    
+// Placeholder Red
+@mixin placeholder-red {
+        @include placeholder($c-red);
+        // @include placeholder(red); for class styling
+}
+    
+// Position
+$trbl: initial;
+$p: relative;
+$a: absolute;
+$f: fixed;
+$s: static;
+$t: $trbl;
+$r: $trbl;
+$b: $trbl;
+$l: $trbl;
+@mixin position($p:$trbl, $t:$trbl, $r:$trbl, $b:$trbl, $l:$trbl) {
+        position: $p;
+        top: $t;
+        right: $r;
+        bottom: $b;
+        left: $l;
+        // @include position($a, 0, 0, 0, 0); for class styling
+}
+    
+// Resize Anything
+@mixin resizable($direction) {
+        resize: $direction; // Options: horizontal, vertical, both, none
+        overflow: auto;
+        // @include resizable(none); for class styling
+}
+
+// Black Transparent - rgba
+@mixin rgba-black($v) {
+        background-color: rgba(0, 0, 0, $v);
+        // @include rgba-black(0.5); for class styling
+}
+
+// Sizing Shortcuts
+@mixin size($width, $height) {
+        width: $width;
+        height: $height;
+        // @include size(30px, 40px); for class styling
+}
+@mixin square($size) {
+        @include size($size, $size);
+        // @include square(100px); for class styling
+}
+
+// Text Hide
+@mixin text-hide {
+        font: "0/0";
+        color: transparent;
+        text-shadow: none;
+        background-color: transparent;
+        border: 0;
+        // @include text-hide;
+}
+
+// Text Overflow
+@mixin text-overflow {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        // @include text-overflow;
+}
+
+// Vertical Align Middle
+@mixin v-align($va) {
+        display: table;
+        & > .vertical-middle {
+                display: table-cell;
+                vertical-align: $va; // Options: top, middle, bottom etc..
+        }
+        // @include v-align(middle); for class styling
+}

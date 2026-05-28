@@ -1,0 +1,62 @@
+<div [ngClass]="!!dialogDisplay &&  dialogDisplay === 'small'? 'mat-modal-delete-document' : 'mat-modal-container'"
+  class="">
+  <div *ngIf="!!hasCloseButton" class="position-absolute top-10 right-10">
+    <button class="position-relative bg-transparent border-0 p-0 focus-none z-index-999" mat-dialog-close>
+     X
+    </button>
+  </div>
+  <div *ngIf="!!header">
+    <div *ngIf="!!data.translateHeader; then thenBlock else elseBlock"></div>
+    <ng-template #thenBlock>
+      <div class="fs-24 fs-md-42 mb-10 pr-18" [innerHTML]="header | translate">
+      </div>
+    </ng-template>
+    <ng-template #elseBlock>
+      <div class="fs-24 fs-md-42 mb-10 pr-18" [innerHTML]="header">
+      </div>
+    </ng-template>
+    <hr class="my-20">
+  </div>
+
+  <mat-dialog-content>
+    <div *ngIf="data.translateBody; then thenBlock else elseBlock"></div>
+    <ng-template #thenBlock>
+      <div class="c-brand-grey-para py-5" [innerHTML]="body | translate">
+      </div>
+    </ng-template>
+    <ng-template #elseBlock>
+      <div class="c-brand-grey-para py-5" [innerHTML]="body">
+      </div>
+    </ng-template>
+  </mat-dialog-content>
+  <mat-dialog-actions *ngIf="!!leftButton || !!rightButton" class="d-block mt-35">
+    <div class="row">
+      <div *ngIf="!!leftButton" class="col">
+        <button mat-stroked-button class="btn mat-btn-lg btn-block btn-outline-brand-orange" (click)="onClick(false)">
+          <div *ngIf="!!data.translateLeftButton; then thenBlock else elseBlock"></div>
+          <ng-template #thenBlock>
+            <div [innerHTML]="leftButton | translate">
+            </div>
+          </ng-template>
+          <ng-template #elseBlock>
+            <div [innerHTML]="leftButton | translate">
+            </div>
+          </ng-template>
+        </button>
+      </div>
+      <div *ngIf="!!rightButton" class="col">
+        <button mat-raised-button class="btn mat-btn-lg btn-block btn-brand-orange" (click)="onClick(true)">
+          <div *ngIf="!!data.translateRightButton; then thenBlock else elseBlock"></div>
+          <ng-template #thenBlock>
+            <div [innerHTML]="rightButton | translate">
+            </div>
+          </ng-template>
+          <ng-template #elseBlock>
+            <div [innerHTML]="rightButton">
+            </div>
+          </ng-template>
+        </button>
+      </div>
+    </div>
+  </mat-dialog-actions>
+</div>

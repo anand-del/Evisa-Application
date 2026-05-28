@@ -1,0 +1,500 @@
+<!-- doc-compare start from here -->
+<div class="doc-compare" *ngIf="activeTabPermission">
+  <div class="row no-gutters doc-compare-box">
+    <div class="col" *ngIf="allDocuments.length > 0">
+      <div class="card-header rounded-0">
+        <div class="row no-gutters align-items-end">
+          <div class="col">
+            <div class="form-group rounded-5 mb-0">
+              <span *ngIf="activeTabPermission[0]?.others?.isImgrofficer">
+                {{ 'applicationDetails.pageLabel.label2' | translate }}
+              </span>
+              <mat-form-field appearance="outline" class="w-100" *ngIf="!activeTabPermission[0]?.others?.isImgrofficer">
+                <mat-select [(ngModel)]="selectedDocument" (selectionChange)="getDocument(selectedDocument)" #singleSelect>
+                  <mat-option>
+                    <ngx-mat-select-search
+                      placeholderLabel=""
+                      noEntriesFoundLabel=""
+                      [(ngModel)]="searchDocument"
+                      (ngModelChange)="changeDrpValues()"
+                    >
+                      <i class="fa fa-close"></i>
+                    </ngx-mat-select-search>
+                  </mat-option>
+                  <mat-option
+                    *ngFor="let document of filteredDocuments; let i = index"
+                    [value]="document"
+                    title="{{ document?.documentName }}"
+                  >
+                    {{ document?.documentName }}
+                  </mat-option>
+                </mat-select>
+              </mat-form-field>
+            </div>
+          </div>
+          <!-- Start New MOI Approved Document -->
+          <div class="col-auto" *ngIf="isQatar && selectedDocument?.documentListId == 18">
+            <!-- <button 
+              mat-raised-button
+              class="btn btn-brand-blue lh-39 custom-file-btn ml-3 mr-3"
+              (click)="uploadButtonClick()"
+              id="upload"
+              title="{{'applicationDetails.buttons.' + 'button1' | translate}}"
+            >
+              <ng-container *ngIf="selectedDocument?.applicantDocId && selectedDocument?.multiple == true; then btnIcon; else btnText">
+              </ng-container>
+              <ng-template #btnIcon><i class="fa fa-eye"></i></ng-template>
+              <ng-template #btnText
+                ><span>{{'applicationDetails.buttons.button1' | translate}}</span></ng-template
+              >
+              <div class="custom-file">
+                <ng-container [ngTemplateOutlet]="InputFileTemplate"></ng-container>
+                <label class="custom-file-label" for="customFile"></label>
+              </div>
+            </button> -->
+          </div>
+          <!-- End New MOI Approved Document-->
+          <div class="col-auto" *ngIf="showHideDocumentUploadButton()">
+            <button
+              mat-raised-button
+              class="btn btn-brand-blue lh-39 custom-file-btn ml-3 mr-3"
+              (click)="uploadButtonClick()"
+              id="upload"
+              title="{{
+                'applicationDetails.buttons.' +
+                  (!selectedDocument?.applicantDocId ? 'button1' : selectedDocument?.multiple == true ? 'button8' : 'button2') | translate
+              }}"
+            >
+              <ng-container *ngIf="selectedDocument?.applicantDocId && selectedDocument?.multiple == true; then btnIcon; else btnText">
+              </ng-container>
+              <ng-template #btnIcon><i class="fa fa-eye"></i></ng-template>
+              <ng-template #btnText
+                ><span>{{
+                  'applicationDetails.buttons.' +
+                    (!selectedDocument?.applicantDocId ? 'button1' : selectedDocument?.multiple == true ? 'button8' : 'button2') | translate
+                }}</span></ng-template
+              >
+              <div class="custom-file">
+                <ng-container [ngTemplateOutlet]="InputFileTemplate"></ng-container>
+                <label class="custom-file-label" for="customFile"></label>
+              </div>
+            </button>
+            <button
+              mat-raised-button
+              class="btn btn-brand-blue lh-39 custom-file-btn ml-3"
+              (click)="uploadMoreButtonClicked()"
+              *ngIf="selectedDocument?.multiple && selectedDocument?.data?.length > 0"
+              id="more"
+              title="{{ 'applicationDetails.buttons.button7' | translate }}"
+            >
+              <i class="fa fa-cloud-upload"></i>
+              <div class="custom-file">
+                <ng-container [ngTemplateOutlet]="InputFileTemplate"></ng-container>
+                <label class="custom-file-label" for="customFile"></label>
+              </div>
+            </button>
+          </div>
+          <div class="col-auto">
+            <span *ngIf="selectedDocument?.applicantDocId && showHideDocumentUploadButton() && selectedDocument?.multiple == false">
+              <button
+                mat-flat-button
+                class="btn btn-brand-blue lh-39 mr-3"
+                (click)="deleteDocument()"
+                title="{{ 'applicationDetails.buttons.button5' | translate }}"
+              >
+                <i class="fa fa-trash"></i>
+              </button>
+            </span>
+            <button
+              mat-flat-button
+              class="btn btn-brand-blue lh-39 ml-3"
+              (click)="downloadAllDocuments()"
+              title="{{ 'applicationDetails.buttons.button3' | translate }}"
+              *ngIf="!activeTabPermission[0]?.others?.isImgrofficer"
+            >
+              <i class="fa fa-cloud-download"></i>
+            </button>
+            <span
+              *ngIf="
+                activeTabPermission[0]?.others?.downloadEvoa &&
+                constant.STATUS_LIST_TO_SHOW_DOWNLOAD_EVOA_BTN.indexOf(applicationStatus) > -1
+              "
+            >
+              <button
+                mat-flat-button
+                class="btn btn-brand-blue lh-39 ml-3"
+                (click)="downloadevisa()"
+                title="{{ 'applicationDetails.buttons.button4' | translate }}"
+              >
+                <i class="fa fa-download"></i>
+              </button>
+            </span>
+            <span
+              *ngIf="
+                activeTabPermission[0]?.others?.downloadVAF && constant.STATUS_LIST_TO_SHOW_DOWNLOAD_VAF_BTN.indexOf(applicationStatus) > -1
+              "
+            >
+              <button
+                mat-flat-button
+                class="btn btn-brand-blue lh-39 ml-3"
+                (click)="downloadVAF()"
+                title="{{ 'applicationDetails.buttons.button6' | translate }}"
+              >
+                <i class="fa fa-download"></i>
+              </button>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="card-body position-sticky top-n21">
+        <div
+          class="position-relative d-inline-block text-decoration-underline mb-10"
+          *ngIf="!selectedDocument?.applicantDocId && showHideDocumentUploadButton()"
+        >
+          <span>{{ 'applicationDetails.pageLabel.label1' | translate }}</span
+          >&nbsp;<span class="ff-700">{{ selectedDocument?.documentName }}</span>
+        </div>
+        <div id="pdf-viewer-box" class="border">
+          <ngx-extended-pdf-viewer
+            [src]="selectedDocumentData"
+            [useBrowserLocale]="true"
+            [showSidebarButton]="false"
+            [ignoreResponsiveCSS]="false"
+            [showOpenFileButton]="false"
+            [showPrintButton]="false"
+            [showBookmarkButton]="false"
+            [handTool]="false"
+            [zoom]="'auto'"
+            height="500px"
+          >
+          </ngx-extended-pdf-viewer>
+        </div>
+        <div class="row mt-15">
+         
+          <ng-container *ngFor="let document of documentFilteredTypeArray; let i = index; trackBy: trackByFn">
+            <ng-container *ngFor="let docType of document | keyvalue; let i = index; trackBy: trackByFn">
+              <span class="col-12 ff-700 pt-10 mb-3">{{ docType.value[0]?.dockeyName }}</span>
+              <ol class="pl-32 mt-15">
+                <li *ngFor="let doc of docType.value; let i = index; trackBy: trackByFn">
+                  <span
+                    (click)="changeDocument(doc)"
+                    class="cursor-pointer"
+                    [ngClass]="
+                      utilityService.compareValues(selectedDocument.documentName, doc?.documentName)
+                        ? 'c-brand-orange'
+                        : doc?.applicantDocId
+                        ? 'c-brand-green'
+                        : ''
+                    "
+                    >{{ doc.documentName }}</span>
+                  <button *ngIf="
+                  activeTabPermission[0]?.others?.downloadSelectedDocument"
+                  class="btn btn-brand-white lh-30"
+                  (click)="downloadSelectedDocument(doc)"
+                  title="{{ 'applicationDetails.buttons.button12' | translate }}"
+                  >
+                  <i class="fa fa-cloud-download"></i>
+                </button>
+                <ng-container *ngIf="activeTabPermission[0]?.others?.verifyDocument">
+                <ng-container *ngIf="doc.applicantDocId === null; then applicantDocIdtrue else applicantDocId"></ng-container>
+                <ng-template #applicantDocIdtrue></ng-template>
+                <ng-template #applicantDocId>
+                  <span *ngIf="doc.verification === true">
+                    <button
+                      [disabled]="true"
+                      class="verifyBtn">
+                      {{ 'applicationDetails.buttons.button11' | translate }}
+                    </button>  
+                  </span>
+                  <span *ngIf="!doc.verification === true">
+                    <button
+                      (click)="verifyDocument(doc)"
+                      class="verifyBtn">
+                      {{ 'applicationDetails.buttons.button10' | translate }}
+                    </button>  
+                  </span>
+                </ng-template>
+               </ng-container>
+                </li>
+              </ol>
+            </ng-container>
+          </ng-container>
+        </div>
+      </div>
+    </div>
+    <div class="col" [ngClass]="{ disabledDiv: !editable }">
+      <!-- Dynamic form -->
+      <div *ngFor="let currentModule of schemaArray; let i = index">
+        <app-dynamic-form [scope]="scope" [schema]="currentModule" (formGroupCopy)="postPageLoadActivities($event, false, currentModule)">
+        </app-dynamic-form>
+      </div>
+
+      <form [formGroup]="familyMemberForm" *ngIf="isMalta">
+        <div [formArrayName]="'formArrayName'">
+          <div *ngFor="let x of familyMemberData; let i = index">
+            <div [formGroupName]="i">
+              <div class="card-header rounded-0">
+                <h5 class="card-title ff-700 my-7 lh-26 mb-10">Family Member - {{i+1}}</h5>
+              </div>
+      
+              <div class="row align-items-end mb-30 mt-20">
+      
+                <div class="col-12 col-sm-12">
+                  <div class="row align-items-end">
+                    <div class="col-6 col-sm-6 col-md-6 pr-sm-7">
+                      <div class="form-group" [ngClass]="
+                        familyMemberForm.controls['surName']?.errors && familyMemberForm.controls['surName']?.touched
+                            ? 'form-error'
+                            : ''
+                        ">
+                        <div>{{ 'passportDetails.formLabel.label1' | translate }}<span class="asterisk">*</span></div>
+                        <div
+                          *ngIf="familyMemberForm.controls['surName']?.errors && familyMemberForm.controls['surName']?.touched"
+                          class="errorMessage c-brand-error">
+                          <span *ngIf="familyMemberForm.controls['surName'].errors['required']">
+                            {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span>
+                          <span *ngIf="
+                            familyMemberForm.controls['surName'].errors['pattern'] ||
+                            familyMemberForm.controls['surName'].errors?.minlength ||
+                            familyMemberForm.controls['surName'].errors?.maxlength
+                            ">
+                            {{ 'commonSections.messages.patternMessages.message42' | translate }}</span>
+                        </div>
+                        <mat-form-field appearance="outline" class="mat-form-field-outline-brand"
+                          [ngClass]="{ 'mat-form-field-disabled': !editable }">
+                          <input matInput [formControlName]="'surName'" type="text" minlength="1" maxlength="6"
+                            autocomplete="off" placeholder="{{ 'commonSections.placeHolder.label4' | translate }}" />
+                        </mat-form-field>
+                      </div>
+                    </div>
+                    <div class="col-6 col-sm-6 col-md-6 pr-sm-7">
+                      <div class="form-group" [ngClass]="
+                        familyMemberForm.controls['givenName']?.errors && familyMemberForm.controls['givenName']?.touched ? 'form-error' : ''
+                        ">
+                        <div>{{ 'passportDetails.formLabel.label2' | translate }}<span class="asterisk">*</span></div>
+      
+                        <div
+                          *ngIf="familyMemberForm.controls['givenName']?.errors && familyMemberForm.controls['givenName']?.touched"
+                          class="errorMessage c-brand-error">
+                          <span *ngIf="familyMemberForm.controls['givenName'].errors['required']">
+                            {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span>
+                          <span *ngIf="
+                            familyMemberForm.controls['givenName'].errors['pattern'] ||
+                            familyMemberForm.controls['givenName'].errors?.minlength ||
+                            familyMemberForm.controls['givenName'].errors?.maxlength ||
+                            familyMemberForm.controls['givenName'].errors?.min
+                            ">
+                            {{ 'commonSections.messages.patternMessages.message33' | translate }}</span>
+                        </div>
+                        <mat-form-field appearance="outline" class="mat-form-field-outline-brand"
+                          [ngClass]="{ 'mat-form-field-disabled': !editable }">
+                          <input matInput [formControlName]="'givenName'" type="text" minlength="7" maxlength="12"
+                            autocomplete="off" />
+                        </mat-form-field>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-12">
+                  <div class="row align-items-end">
+                    <div class="col-6 col-sm-6 col-md-6 pr-sm-7">
+                      <div class="form-group"
+                        [ngClass]="familyMemberForm.controls['dateOfBirth']?.errors && familyMemberForm.controls['dateOfBirth']?.touched ? 'form-error' : ''">
+                        <div>{{ 'passportDetails.formLabel.label3' | translate }}<span class="asterisk">*</span></div>
+                        <div
+                          *ngIf="familyMemberForm.controls['dateOfBirth']?.errors && familyMemberForm.controls['dateOfBirth']?.touched"
+                          class="errorMessage c-brand-error">
+                          <span *ngIf="familyMemberForm.controls['dateOfBirth'].errors['required']">
+                            {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span>
+                          <span *ngIf="familyMemberForm.controls['dateOfBirth'].errors['pattern']">
+                            {{ 'commonSections.messages.patternMessages.message1' | translate }}</span>
+                        </div>
+                        <mat-form-field appearance="outline" class="mat-form-field-outline-brand"
+                        [ngClass]="{ 'mat-form-field-disabled': !editable }">
+                        <input matInput [formControlName]="'dateOfBirth'" type="text" minlength="7" maxlength="12"
+                          autocomplete="off" />
+                      </mat-form-field>
+                      </div>
+                    </div>
+                    <div class="col-6 col-sm-6 col-md-6 pr-sm-7">
+                      <div class="form-group" [ngClass]="
+                        familyMemberForm.controls['genderId']?.errors && familyMemberForm.controls['genderId']?.touched
+                            ? 'form-error'
+                            : ''
+                        ">
+                        <div>{{ 'passportDetails.formLabel.label4' | translate }}<span class="asterisk">*</span></div>
+                        <div
+                          *ngIf="familyMemberForm.controls['genderId']?.errors && familyMemberForm.controls['genderId']?.touched"
+                          class="errorMessage c-brand-error">
+                          <span *ngIf="familyMemberForm.controls['genderId'].errors['required']">
+                            {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span>
+                          <span *ngIf="
+                            familyMemberForm.controls['genderId'].errors['pattern'] ||
+                            familyMemberForm.controls['genderId'].errors?.minlength ||
+                            familyMemberForm.controls['genderId'].errors?.maxlength
+                            ">
+                            {{ 'commonSections.messages.patternMessages.message42' | translate }}</span>
+                        </div>
+                        <mat-form-field appearance="outline" class="mat-form-field-outline-brand"
+                          [ngClass]="{ 'mat-form-field-disabled': !editable }">
+                          <input matInput [formControlName]="'genderId'" type="text" minlength="1" maxlength="100"
+                        autocomplete="off" />
+                          <!-- <input
+                            matInput
+                            [formControlName]="'genderId'"
+                            type="text"
+                            minlength="1"
+                            maxlength="6"
+                            autocomplete="off"
+                            placeholder="{{ 'commonSections.placeHolder.label4' | translate }}"
+                          /> -->
+                        </mat-form-field>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+      
+                <div class="col-12 col-sm-12">
+                  <div class="row align-items-end">
+                    <div class="col-6 col-sm-6 col-md-6 pr-sm-7">
+                      <div class="form-group" [ngClass]="
+                        familyMemberForm.controls['passportTypeId']?.errors && familyMemberForm.controls['passportTypeId']?.touched ? 'form-error' : ''
+                        ">
+                        <div>{{ 'passportDetails.formLabel.label5' | translate }}<span class="asterisk">*</span></div>
+      
+                        <div
+                          *ngIf="familyMemberForm.controls['passportTypeId']?.errors && familyMemberForm.controls['passportTypeId']?.touched"
+                          class="errorMessage c-brand-error">
+                          <span *ngIf="familyMemberForm.controls['passportTypeId'].errors['required']">
+                            {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span>
+                          <span *ngIf="
+                            familyMemberForm.controls['passportTypeId'].errors['pattern'] ||
+                            familyMemberForm.controls['passportTypeId'].errors?.minlength ||
+                            familyMemberForm.controls['passportTypeId'].errors?.maxlength ||
+                            familyMemberForm.controls['passportTypeId'].errors?.min
+                            ">
+                            {{ 'commonSections.messages.patternMessages.message33' | translate }}</span>
+                        </div>
+                        <mat-form-field appearance="outline" class="mat-form-field-outline-brand"
+                        [ngClass]="{ 'mat-form-field-disabled': !editable }">
+                        <input matInput [formControlName]="'passportTypeId'" type="text" minlength="5" maxlength="100"
+                        autocomplete="off" />
+                        </mat-form-field>
+                      </div>
+                    </div>
+                    <div class="col-6 col-sm-6 col-md-6 pr-sm-7">
+                      <div class="form-group"
+                        [ngClass]="familyMemberForm.controls['passportNumber']?.errors && familyMemberForm.controls['passportNumber']?.touched ? 'form-error' : ''">
+                        <div>{{ 'passportDetails.formLabel.label6' | translate }}<span class="asterisk">*</span></div>
+                        <div
+                          *ngIf="familyMemberForm.controls['passportNumber']?.errors && familyMemberForm.controls['passportNumber']?.touched"
+                          class="errorMessage c-brand-error">
+                          <span *ngIf="familyMemberForm.controls['passportNumber'].errors['required']">
+                            {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span>
+                          <span *ngIf="familyMemberForm.controls['passportNumber'].errors['pattern']">
+                            {{ 'commonSections.messages.patternMessages.message1' | translate }}</span>
+                        </div>
+                        <mat-form-field appearance="outline" class="mat-form-field-outline-brand"
+                          [ngClass]="{ 'mat-form-field-disabled': !editable }">
+                          <input matInput [formControlName]="'passportNumber'" type="email" autocomplete="off" maxlength="120"
+                            class="text-uppercase" appUppercase />
+                        </mat-form-field>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-12">
+                  <div class="row align-items-end">
+                    <div class="col-6 col-sm-6 col-md-6 pr-sm-7">
+                      <div class="form-group" [ngClass]="
+                        familyMemberForm.controls['issueDate']?.errors && familyMemberForm.controls['issueDate']?.touched ? 'form-error' : ''
+                        ">
+                        <div>{{ 'passportDetails.formLabel.label7' | translate }}<span class="asterisk">*</span></div>
+
+                        <div
+                          *ngIf="familyMemberForm.controls['issueDate']?.errors && familyMemberForm.controls['issueDate']?.touched"
+                          class="errorMessage c-brand-error">
+                          <span *ngIf="familyMemberForm.controls['issueDate'].errors['required']">
+                            {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span>
+                          <span *ngIf="
+                            familyMemberForm.controls['issueDate'].errors['pattern'] ||
+                            familyMemberForm.controls['issueDate'].errors?.minlength ||
+                            familyMemberForm.controls['issueDate'].errors?.maxlength ||
+                            familyMemberForm.controls['issueDate'].errors?.min
+                            ">
+                            {{ 'commonSections.messages.patternMessages.message33' | translate }}</span>
+                        </div>
+                        <mat-form-field appearance="outline" class="mat-form-field-outline-brand"
+                          [ngClass]="{ 'mat-form-field-disabled': !editable }">
+                          <input matInput [formControlName]="'issueDate'" type="text" minlength="7" maxlength="12"
+                            autocomplete="off" />
+                        </mat-form-field>
+                      </div>
+                    </div>
+                    <div class="col-6 col-sm-6 col-md-6 pr-sm-7">
+                      <div class="form-group"
+                        [ngClass]="familyMemberForm.controls['expiryDate']?.errors && familyMemberForm.controls['expiryDate']?.touched ? 'form-error' : ''">
+                        <div>{{ 'passportDetails.formLabel.label8' | translate }}<span class="asterisk">*</span></div>
+                        <div
+                          *ngIf="familyMemberForm.controls['expiryDate']?.errors && familyMemberForm.controls['expiryDate']?.touched"
+                          class="errorMessage c-brand-error">
+                          <span *ngIf="familyMemberForm.controls['expiryDate'].errors['required']">
+                            {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span>
+                          <span *ngIf="familyMemberForm.controls['expiryDate'].errors['pattern']">
+                            {{ 'commonSections.messages.patternMessages.message1' | translate }}</span>
+                        </div>
+                        <mat-form-field appearance="outline" class="mat-form-field-outline-brand"
+                          [ngClass]="{ 'mat-form-field-disabled': !editable }">
+                          <input matInput [formControlName]="'expiryDate'" type="email" autocomplete="off" maxlength="120"
+                            class="text-uppercase" appUppercase />
+                        </mat-form-field>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+      
+                <div class="col-12 col-sm-12">
+                  <div class="row align-items-end">
+                   
+                    <div class="col-6 col-sm-6 col-md-6 pr-sm-7">
+                      <div class="form-group"
+                        [ngClass]="familyMemberForm.controls['issuedBy']?.errors && familyMemberForm.controls['issuedBy']?.touched ? 'form-error' : ''">
+                        <div>{{ 'passportDetails.formLabel.label9' | translate }}<span class="asterisk">*</span></div>
+                        <div
+                          *ngIf="familyMemberForm.controls['issuedBy']?.errors && familyMemberForm.controls['issuedBy']?.touched"
+                          class="errorMessage c-brand-error">
+                          <span *ngIf="familyMemberForm.controls['issuedBy'].errors['required']">
+                            {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span>
+                          <span *ngIf="familyMemberForm.controls['issuedBy'].errors['pattern']">
+                            {{ 'commonSections.messages.patternMessages.message1' | translate }}</span>
+                        </div>
+                        <mat-form-field appearance="outline" class="mat-form-field-outline-brand"
+                          [ngClass]="{ 'mat-form-field-disabled': !editable }">
+                          <input matInput [formControlName]="'issuedBy'" type="text" minlength="5" maxlength="100"
+                          autocomplete="off" />
+                        </mat-form-field>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+   
+  </div>
+</div>
+<!-- Common template for file upload-->
+<ng-template #InputFileTemplate>
+  <input
+    class="position-absolute left-0 right-0 top-0 bottom-0 w-100 fs-0 disabled-0 cursor-pointer"
+    type="file"
+    [multiple]="selectedDocument?.multiple"
+    #fileInput1
+    (click)="fileInput1.value = null"
+    (change)="confirmFileSelect($event)"
+  />
+</ng-template>
+<!-- doc-compare end from here-->

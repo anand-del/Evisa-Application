@@ -1,0 +1,427 @@
+@import "dmv";
+
+@mixin css-syntax($class, $media, $classVal, $prop, $propVal) {
+    .#{$class} {
+        &-#{$media}#{$classVal} {
+            #{$prop} : #{$propVal} !important;
+        }
+    }
+}
+
+@mixin postion-default-trbl($media, $classVal, $propVal) {    
+    @each $a in (top, right, bottom, left) {
+        .#{$a}-#{$media}#{$classVal} {
+            #{$a}: #{$propVal} !important;       
+        }
+    }
+}
+
+@mixin postion-trbl($count, $media, $opt) {
+    @for $i from $count through 60 {
+        @each $a in (top, right, bottom, left) {
+            .#{$a}-#{$media}#{$i} {
+                #{$a}: #{$opt}($i + px) !important;       
+            }
+        }
+    }
+}
+
+@mixin mar-pad($count, $class, $media, $property, $opt) {
+    @for $i from $count through 60 {
+        .#{$class} {
+            &#{$media}#{$i} {
+                #{$property}: #{$opt}($i + px) !important;       
+            }
+            
+            &t#{$media}#{$i}, &y#{$media}#{$i} {
+                #{$property}-top: #{$opt}($i + px) !important;       
+            }
+            
+            &r#{$media}#{$i}, &x#{$media}#{$i} {
+                #{$property}-right: #{$opt}($i + px) !important;       
+            }
+            
+            &b#{$media}#{$i}, &y#{$media}#{$i} {
+                #{$property}-bottom: #{$opt}($i + px) !important;       
+            }
+            
+            &l#{$media}#{$i}, &x#{$media}#{$i} {
+                #{$property}-left: #{$opt}($i + px) !important;       
+            }
+        }
+    }
+}
+
+/* font-size 0 to 60px */
+@include css-syntax(fs, null, initial, font-size, initial);
+@include css-syntax(fs, null, inherit, font-size, inherit);
+@for $i from 0 through 60 {
+    @include css-syntax(fs, null, $i, font-size, $i+ px);
+}
+
+/* line-height 0 to 60px */
+@include css-syntax(lh, null, initial, line-height, initial);
+@include css-syntax(lh, null, inherit, line-height, inherit);
+@for $i from 0 through 60 {
+    @include css-syntax(lh, null, $i, line-height, $i+ px);
+}
+
+/* min-width 0 to 300px */
+@include css-syntax(min-w, null, initial, min-width, initial);
+@include css-syntax(min-w, null, inherit, min-width, inherit);
+@for $i from 0 through 60 {
+    @include css-syntax(min-w, null, (5 * $i), min-width, (5 * $i+ px));
+}
+
+/* max-width 0 to 300px */
+@include css-syntax(max-w, null, initial, max-width, initial);
+@include css-syntax(max-w, null, inherit, max-width, inherit);
+@for $i from 0 through 60 {
+    @include css-syntax(max-w, null, (5 * $i), max-width, (5 * $i+ px));
+}
+
+/* margin 0 to 60px */
+@include css-syntax(m, null, initial, margin, initial);
+@include css-syntax(m, null, inherit, margin, inherit);
+@include css-syntax((mt, '.my'), null, initial, margin-top, initial);
+@include css-syntax((mt, '.my'), null, inherit, margin-top, inherit);
+@include css-syntax((mr, '.mx'), null, initial, margin-right, initial);
+@include css-syntax((mr, '.mx'), null, inherit, margin-right, inherit);
+@include css-syntax((mb, '.my'), null, initial, margin-bottom, initial);
+@include css-syntax((mb, '.my'), null, inherit, margin-bottom, inherit);
+@include css-syntax((ml, '.mx'), null, initial, margin-left, initial);
+@include css-syntax((ml, '.mx'), null, inherit, margin-left, inherit);
+@include mar-pad(0, m, '-', margin, '');
+
+/* margin negative -1 to -60px */
+@include mar-pad(1, m, -n, margin, '-');
+
+/* padding 0 to 60px */
+@include css-syntax(p, null, initial, padding, initial);
+@include css-syntax(p, null, inherit, padding, inherit);
+@include css-syntax((pt, '.py'), null, initial, padding-top, initial);
+@include css-syntax((pt, '.py'), null, inherit, padding-top, inherit);
+@include css-syntax((pr, '.px'), null, initial, padding-right, initial);
+@include css-syntax((pr, '.px'), null, inherit, padding-right, inherit);
+@include css-syntax((pb, '.py'), null, initial, padding-bottom, initial);
+@include css-syntax((pb, '.py'), null, inherit, padding-bottom, inherit);
+@include css-syntax((pl, '.px'), null, initial, padding-left, initial);
+@include css-syntax((pl, '.px'), null, inherit, padding-left, inherit);
+@include mar-pad(0, p, '-', padding, '');
+
+/* position */
+@include css-syntax(position, null, initial, position, initial);
+@include css-syntax(position, null, inherit, position, inherit);
+
+/* postion - top, right, bottom, left 0 to 60px */
+@include postion-default-trbl(initial, null, initial);
+@include postion-default-trbl(inherit, null, inherit);
+@include postion-trbl(0, null, null);
+@include postion-trbl(1, n, '-');
+
+/* Small devices (landscape phones, 576px and up) */
+@media ($min-sm) {
+    /* font-size 0 to 60px */
+    @include css-syntax(fs, sm-, initial, font-size, initial);
+    @include css-syntax(fs, sm-, inherit, font-size, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(fs, sm-, $i, font-size, $i+ px);
+    }
+
+    /* line-height 0 to 60px */
+    @include css-syntax(lh, sm-, initial, line-height, initial);
+    @include css-syntax(lh, sm-, inherit, line-height, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(lh, sm-, $i, line-height, $i+ px);
+    }
+
+    /* min-width 0 to 300px */
+    @include css-syntax(min-sm, w-, initial, min-width, initial);
+    @include css-syntax(min-sm, w-, inherit, min-width, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(min-sm, w-, (5 * $i), min-width, (5 * $i+ px));
+    }
+
+    /* max-width 0 to 300px */
+    @include css-syntax(max-sm, w-, initial, max-width, initial);
+    @include css-syntax(max-sm, w-, inherit, max-width, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(max-sm, w-, (5 * $i), max-width, (5 * $i+ px));
+    }
+
+    /* margin 0 to 60px */
+    @include css-syntax(m, sm-, initial, margin, initial);
+    @include css-syntax(m, sm-, inherit, margin, inherit);
+    @include css-syntax((mt, '.my'), sm-, initial, margin-top, initial);
+    @include css-syntax((mt, '.my'), sm-, inherit, margin-top, inherit);
+    @include css-syntax((mr, '.mx'), sm-, initial, margin-right, initial);
+    @include css-syntax((mr, '.mx'), sm-, inherit, margin-right, inherit);
+    @include css-syntax((mb, '.my'), sm-, initial, margin-bottom, initial);
+    @include css-syntax((mb, '.my'), sm-, inherit, margin-bottom, inherit);
+    @include css-syntax((ml, '.mx'), sm-, initial, margin-left, initial);
+    @include css-syntax((ml, '.mx'), sm-, inherit, margin-left, inherit);
+    @include mar-pad(0, m, '-sm-', margin, '');
+
+    /* margin negative -1 to -60px */
+    @include mar-pad(1, m, -sm-n, margin, '-');
+
+    /* padding 0 to 60px */
+    @include css-syntax(p, sm-, initial, padding, initial);
+    @include css-syntax(p, sm-, inherit, padding, inherit);
+    @include css-syntax((pt, '.py'), sm-, initial, padding-top, initial);
+    @include css-syntax((pt, '.py'), sm-, inherit, padding-top, inherit);
+    @include css-syntax((pr, '.px'), sm-, initial, padding-right, initial);
+    @include css-syntax((pr, '.px'), sm-, inherit, padding-right, inherit);
+    @include css-syntax((pb, '.py'), sm-, initial, padding-bottom, initial);
+    @include css-syntax((pb, '.py'), sm-, inherit, padding-bottom, inherit);
+    @include css-syntax((pl, '.px'), sm-, initial, padding-left, initial);
+    @include css-syntax((pl, '.px'), sm-, inherit, padding-left, inherit);
+    @include mar-pad(0, p, '-sm-', padding, '');
+
+    /* position */
+    @include css-syntax(position, sm-, initial, position, initial);
+    @include css-syntax(position, sm-, inherit, position, inherit);
+    @include css-syntax(position, sm-, static, position, static);
+    @include css-syntax(position, sm-, relative, position, relative);
+    @include css-syntax(position, sm-, absolute, position, absolute);
+    @include css-syntax(position, sm-, fixed, position, fixed);
+    @include css-syntax(position, sm-, sticky, position, sticky);
+
+    /* postion - top, right, bottom, left 0 to 60px */
+    @include postion-default-trbl(sm-, initial, initial);
+    @include postion-default-trbl(sm-, inherit, inherit);
+    @include postion-trbl(0, sm-, null);
+    @include postion-trbl(1, sm-n, '-');
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media ($min-md) {
+    /* font-size 0 to 60px */
+    @include css-syntax(fs, md-, initial, font-size, initial);
+    @include css-syntax(fs, md-, inherit, font-size, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(fs, md-, $i, font-size, $i+ px);
+    }
+
+    /* line-height 0 to 60px */
+    @include css-syntax(lh, md-, initial, line-height, initial);
+    @include css-syntax(lh, md-, inherit, line-height, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(lh, md-, $i, line-height, $i+ px);
+    }
+
+    /* min-width 0 to 300px */
+    @include css-syntax(min-md, w-, initial, min-width, initial);
+    @include css-syntax(min-md, w-, inherit, min-width, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(min-md, w-, (5 * $i), min-width, (5 * $i+ px));
+    }
+
+    /* max-width 0 to 300px */
+    @include css-syntax(max-md, w-, initial, max-width, initial);
+    @include css-syntax(max-md, w-, inherit, max-width, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(max-md, w-, (5 * $i), max-width, (5 * $i+ px));
+    }
+
+    /* margin 0 to 60px */
+    @include css-syntax(m, md-, initial, margin, initial);
+    @include css-syntax(m, md-, inherit, margin, inherit);
+    @include css-syntax((mt, '.my'), md-, initial, margin-top, initial);
+    @include css-syntax((mt, '.my'), md-, inherit, margin-top, inherit);
+    @include css-syntax((mr, '.mx'), md-, initial, margin-right, initial);
+    @include css-syntax((mr, '.mx'), md-, inherit, margin-right, inherit);
+    @include css-syntax((mb, '.my'), md-, initial, margin-bottom, initial);
+    @include css-syntax((mb, '.my'), md-, inherit, margin-bottom, inherit);
+    @include css-syntax((ml, '.mx'), md-, initial, margin-left, initial);
+    @include css-syntax((ml, '.mx'), md-, inherit, margin-left, inherit);
+    @include mar-pad(0, m, '-md-', margin, '');
+
+    /* margin negative -1 to -60px */
+    @include mar-pad(1, m, -md-n, margin, '-');
+
+    /* padding 0 to 60px */
+    @include css-syntax(p, md-, initial, padding, initial);
+    @include css-syntax(p, md-, inherit, padding, inherit);
+    @include css-syntax((pt, '.py'), md-, initial, padding-top, initial);
+    @include css-syntax((pt, '.py'), md-, inherit, padding-top, inherit);
+    @include css-syntax((pr, '.px'), md-, initial, padding-right, initial);
+    @include css-syntax((pr, '.px'), md-, inherit, padding-right, inherit);
+    @include css-syntax((pb, '.py'), md-, initial, padding-bottom, initial);
+    @include css-syntax((pb, '.py'), md-, inherit, padding-bottom, inherit);
+    @include css-syntax((pl, '.px'), md-, initial, padding-left, initial);
+    @include css-syntax((pl, '.px'), md-, inherit, padding-left, inherit);
+    @include mar-pad(0, p, '-md-', padding, '');
+
+    /* position */
+    @include css-syntax(position, md-, initial, position, initial);
+    @include css-syntax(position, md-, inherit, position, inherit);
+    @include css-syntax(position, md-, static, position, static);
+    @include css-syntax(position, md-, relative, position, relative);
+    @include css-syntax(position, md-, absolute, position, absolute);
+    @include css-syntax(position, md-, fixed, position, fixed);
+    @include css-syntax(position, md-, sticky, position, sticky);
+
+    /* postion - top, right, bottom, left 0 to 60px */
+    @include postion-default-trbl(md-, initial, initial);
+    @include postion-default-trbl(md-, inherit, inherit);
+    @include postion-trbl(0, md-, null);
+    @include postion-trbl(1, md-n, '-');
+}
+
+/* Large devices (desktops, 992px and up) */
+@media ($min-lg) {
+    /* font-size 0 to 60px */
+    @include css-syntax(fs, lg-, initial, font-size, initial);
+    @include css-syntax(fs, lg-, inherit, font-size, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(fs, lg-, $i, font-size, $i+ px);
+    }
+
+    /* line-height 0 to 60px */
+    @include css-syntax(lh, lg-, initial, line-height, initial);
+    @include css-syntax(lh, lg-, inherit, line-height, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(lh, lg-, $i, line-height, $i+ px);
+    }
+
+    /* min-width 0 to 300px */
+    @include css-syntax(min-lg, w-, initial, min-width, initial);
+    @include css-syntax(min-lg, w-, inherit, min-width, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(min-lg, w-, (5 * $i), min-width, (5 * $i+ px));
+    }
+
+    /* max-width 0 to 300px */
+    @include css-syntax(max-lg, w-, initial, max-width, initial);
+    @include css-syntax(max-lg, w-, inherit, max-width, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(max-lg, w-, (5 * $i), max-width, (5 * $i+ px));
+    }
+
+    /* margin 0 to 60px */
+    @include css-syntax(m, lg-, initial, margin, initial);
+    @include css-syntax(m, lg-, inherit, margin, inherit);
+    @include css-syntax((mt, '.my'), lg-, initial, margin-top, initial);
+    @include css-syntax((mt, '.my'), lg-, inherit, margin-top, inherit);
+    @include css-syntax((mr, '.mx'), lg-, initial, margin-right, initial);
+    @include css-syntax((mr, '.mx'), lg-, inherit, margin-right, inherit);
+    @include css-syntax((mb, '.my'), lg-, initial, margin-bottom, initial);
+    @include css-syntax((mb, '.my'), lg-, inherit, margin-bottom, inherit);
+    @include css-syntax((ml, '.mx'), lg-, initial, margin-left, initial);
+    @include css-syntax((ml, '.mx'), lg-, inherit, margin-left, inherit);
+    @include mar-pad(0, m, '-lg-', margin, '');
+
+    /* margin negative -1 to -60px */
+    @include mar-pad(1, m, -lg-n, margin, '-');
+
+    /* padding 0 to 60px */
+    @include css-syntax(p, lg-, initial, padding, initial);
+    @include css-syntax(p, lg-, inherit, padding, inherit);
+    @include css-syntax((pt, '.py'), lg-, initial, padding-top, initial);
+    @include css-syntax((pt, '.py'), lg-, inherit, padding-top, inherit);
+    @include css-syntax((pr, '.px'), lg-, initial, padding-right, initial);
+    @include css-syntax((pr, '.px'), lg-, inherit, padding-right, inherit);
+    @include css-syntax((pb, '.py'), lg-, initial, padding-bottom, initial);
+    @include css-syntax((pb, '.py'), lg-, inherit, padding-bottom, inherit);
+    @include css-syntax((pl, '.px'), lg-, initial, padding-left, initial);
+    @include css-syntax((pl, '.px'), lg-, inherit, padding-left, inherit);
+    @include mar-pad(0, p, '-lg-', padding, '');
+
+    /* position */
+    @include css-syntax(position, lg-, initial, position, initial);
+    @include css-syntax(position, lg-, inherit, position, inherit);
+    @include css-syntax(position, lg-, static, position, static);
+    @include css-syntax(position, lg-, relative, position, relative);
+    @include css-syntax(position, lg-, absolute, position, absolute);
+    @include css-syntax(position, lg-, fixed, position, fixed);
+    @include css-syntax(position, lg-, sticky, position, sticky);
+
+    /* postion - top, right, bottom, left 0 to 60px */
+    @include postion-default-trbl(lg-, initial, initial);
+    @include postion-default-trbl(lg-, inherit, inherit);
+    @include postion-trbl(0, lg-, null);
+    @include postion-trbl(1, lg-n, '-');
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media ($min-xl) {
+    /* font-size 0 to 60px */
+    @include css-syntax(fs, xl-, initial, font-size, initial);
+    @include css-syntax(fs, xl-, inherit, font-size, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(fs, xl-, $i, font-size, $i+ px);
+    }
+
+    /* line-height 0 to 60px */
+    @include css-syntax(lh, xl-, initial, line-height, initial);
+    @include css-syntax(lh, xl-, inherit, line-height, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(lh, xl-, $i, line-height, $i+ px);
+    }
+
+    /* min-width 0 to 300px */
+    @include css-syntax(min-xl, w-, initial, min-width, initial);
+    @include css-syntax(min-xl, w-, inherit, min-width, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(min-xl, w-, (5 * $i), min-width, (5 * $i+ px));
+    }
+
+    /* max-width 0 to 300px */
+    @include css-syntax(max-xl, w-, initial, max-width, initial);
+    @include css-syntax(max-xl, w-, inherit, max-width, inherit);
+    @for $i from 0 through 60 {
+        @include css-syntax(max-xl, w-, (5 * $i), max-width, (5 * $i+ px));
+    }
+
+    /* margin 0 to 60px */
+    @include css-syntax(m, xl-, initial, margin, initial);
+    @include css-syntax(m, xl-, inherit, margin, inherit);
+    @include css-syntax((mt, '.my'), xl-, initial, margin-top, initial);
+    @include css-syntax((mt, '.my'), xl-, inherit, margin-top, inherit);
+    @include css-syntax((mr, '.mx'), xl-, initial, margin-right, initial);
+    @include css-syntax((mr, '.mx'), xl-, inherit, margin-right, inherit);
+    @include css-syntax((mb, '.my'), xl-, initial, margin-bottom, initial);
+    @include css-syntax((mb, '.my'), xl-, inherit, margin-bottom, inherit);
+    @include css-syntax((ml, '.mx'), xl-, initial, margin-left, initial);
+    @include css-syntax((ml, '.mx'), xl-, inherit, margin-left, inherit);
+    @include mar-pad(0, m, '-xl-', margin, '');
+
+    /* margin negative -1 to -60px */
+    @include mar-pad(1, m, -xl-n, margin, '-');
+
+    /* padding 0 to 60px */
+    @include css-syntax(p, xl-, initial, padding, initial);
+    @include css-syntax(p, xl-, inherit, padding, inherit);
+    @include css-syntax((pt, '.py'), xl-, initial, padding-top, initial);
+    @include css-syntax((pt, '.py'), xl-, inherit, padding-top, inherit);
+    @include css-syntax((pr, '.px'), xl-, initial, padding-right, initial);
+    @include css-syntax((pr, '.px'), xl-, inherit, padding-right, inherit);
+    @include css-syntax((pb, '.py'), xl-, initial, padding-bottom, initial);
+    @include css-syntax((pb, '.py'), xl-, inherit, padding-bottom, inherit);
+    @include css-syntax((pl, '.px'), xl-, initial, padding-left, initial);
+    @include css-syntax((pl, '.px'), xl-, inherit, padding-left, inherit);
+    @include mar-pad(0, p, '-xl-', padding, '');
+
+    /* position */
+    @include css-syntax(position, xl-, initial, position, initial);
+    @include css-syntax(position, xl-, inherit, position, inherit);
+    @include css-syntax(position, xl-, static, position, static);
+    @include css-syntax(position, xl-, relative, position, relative);
+    @include css-syntax(position, xl-, absolute, position, absolute);
+    @include css-syntax(position, xl-, fixed, position, fixed);
+    @include css-syntax(position, xl-, sticky, position, sticky);
+
+    /* postion - top, right, bottom, left 0 to 60px */
+    @include postion-default-trbl(xl-, initial, initial);
+    @include postion-default-trbl(xl-, inherit, inherit);
+    @include postion-trbl(0, xl-, null);
+    @include postion-trbl(1, xl-n, '-');
+}
+
+
+
+
+
+
+

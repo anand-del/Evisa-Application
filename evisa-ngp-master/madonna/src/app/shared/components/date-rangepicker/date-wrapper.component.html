@@ -1,0 +1,4 @@
+<mat-form-field appearance="outline" class="w-100">
+    <mat-label><ng-content></ng-content></mat-label>
+    <input  [formControlName]="controlName" id="date-range" matInput name="daterangeInput" daterangepicker [options]="options" (applyDaterangepicker)="calendarApplied($event)" readonly>
+  </mat-form-field>

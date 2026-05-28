@@ -1,0 +1,362 @@
+<!-- Dashboard -->
+<section class="container py-15 py-md-30">
+  <div class="card-accordion mx-auto">
+    <div class="row mb-10 mb-md-25">
+      <div class="col-12 col-sm">
+        <h1 class="fs-20 fs-sm-23 fs-md-26 fs-lg-36 mb-15 mb-sm-0">{{ dashboardTitle | translate }}</h1>
+      </div>
+      <div *ngIf="getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)" class="col-12 col-sm-auto d-lg-none">
+        <button *ngIf="!tenentQat" mat-raised-button class="btn mat-btn-lg btn-block btn-brand-orange" (click)="applyNow()">
+          {{ 'dashboard.buttons.button2' | translate }}
+        </button>
+        <button *ngIf="tenentQat" mat-raised-button class="btn mat-btn-lg btn-block btn-brand-orange btn-apply" (click)="applyNow()" [disabled]="startBtn">
+          {{ 'dashboard.buttons.button2' | translate }}
+        </button>
+      </div>
+    </div>
+    <div class="position-relative">
+      <button *ngIf="!tenentQat && getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)" mat-raised-button class="btn mat-btn-lg btn-brand-orange d-none d-lg-inline-block position-absolute top-n3 right-0 z-index-999" (click)="applyNow()">
+        {{ 'dashboard.buttons.button2' | translate }}
+      </button>
+      <button *ngIf="tenentQat && getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)" mat-raised-button class="btn mat-btn-lg btn-brand-orange d-none d-lg-inline-block position-absolute top-n3 right-0 z-index-999 btn-apply" (click)="applyNow()" [disabled]="startBtn">
+        {{ 'dashboard.buttons.button2' | translate }}
+      </button>
+      <mat-tab-group
+        class="mat-tab-group-brand"
+        animationDuration="0ms"
+        [selectedIndex]="selected?.value"
+        (selectedIndexChange)="selected?.setValue($event)"
+        (selectedTabChange)="tabChanged($event)"
+      >
+        <!-- TODO: Check if all tabs data can be assigned to same array and create single loop in UI. Will require common structure -->
+        <!-- TAB-1 -->
+
+        <mat-tab label="{{ 'dashboard.headerLabel.label2' | translate }}">
+          <div class="card mb-15" *ngFor="let applicationGroup of currentApplications; trackBy: trackByFn">
+            <div class="card-header border-bottom-0 p-0 p-md-15">
+              <mat-accordion>
+                <mat-expansion-panel [expanded]="true">
+                  <mat-expansion-panel-header [@.disabled]="true">
+                    <div class="ff-700">
+                      {{
+                        getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)
+                          ? ('login.formLabel.label1' | translate)
+                          : ('eligibilityCriteria.formLabel.label6' | translate)
+                      }}
+                      :
+                      {{
+                        getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)
+                          ? sessionService.getStorageValue(storageData.primaryEmailId)
+                          : applicationGroup?.groupMFAKey
+                      }}
+                    </div>
+                  </mat-expansion-panel-header>
+
+                  <div *ngFor="let applicant of applicationGroup?.applicantsList; let i = index; trackBy: trackByFn">
+                    <div class="row no-gutters">
+                      <div class="col-12 col-sm c-brand-blue-light w-wrap-break-all mb-10 mb-sm-0">
+                        {{ !!applicant?.applicantName ? applicant?.applicantName : ('dashboard.formLabel.label6' | translate) }}
+                        {{ !!applicant?.applicantName ? ' ' : i + 1 }}
+                      </div>
+                      <div class="col-12 col-sm-auto text-sm-right">
+                        <div class="row justify-content-between">
+                          <div class="col-auto">
+                            <span class="badge badge-pill fw-normal p-8 px-14 text-white fs-14 bg-brand-grey-para"
+                              >{{ applicant?.displayName }}
+                            </span>
+                          </div>
+                          <div
+                            class="pl-sm-0 col-auto"
+                            *ngIf="getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)"
+                          >
+                            <i class="fa fa-trash cursor-pointer fs-24" (click)="openDialog(applicant)"></i>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-12 mt-15 p-15 pl-55 mat-warning">
+                        <!-- *ngIf="applicationGroup?.applicantsList?.length == i + 1" ---
+                        Use this condition if continue need to be shown on for the latest applicant -->
+                        <img
+                          class="position-absolute left-15 top-12"
+                          src="{{ getGlobalImagePath }}/warning-alert.png"
+                          alt="warning-alert"
+                        />
+                        <span class="c-brand-blue-light mr-10">
+                          {{
+                            'dashboard.formLabel.label5'
+                              | translate
+                                : {
+                                    findStatusIndex: findStatusIndex(applicant.statusName, applicant.flowSequence),
+                                    totalModules: applicant?.flowSequence?.length
+                                  }
+                          }}
+                        </span>
+                        <span
+                          class="text-decoration-underline cursor-pointer"
+                          (click)="
+                            redirect(
+                              applicant,
+                              applicant.statusName,
+                              applicant.applicantGroupAlphId,
+                              applicant.applicationAlphId,
+                              applicant.visaCategoryId,
+                              applicant.visaTypeId,
+                              applicant.routeId
+                            )
+                          "
+                          >{{ 'commonSections.buttons.button19' | translate }} →</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </mat-expansion-panel>
+              </mat-accordion>
+            </div>
+          </div>
+          <div *ngIf="currentApplications?.length == 0">
+            {{ 'dashboard.messages.infoMessages.message1' | translate }}
+          </div>
+        </mat-tab>
+
+        <!-- TAB-2 -->
+
+        <mat-tab label="{{ 'dashboard.headerLabel.label3' | translate }}">
+          <div class="card mb-15" *ngFor="let activeApplication of currentApplications; let i = index; trackBy: trackByFn">
+            <div class="card-header border-bottom-0 p-0 p-md-15">
+              <mat-accordion>
+                <mat-expansion-panel [expanded]="true">
+                  <mat-expansion-panel-header [@.disabled]="true">
+                    <div class="ff-700">
+                      {{ 'dashboard.formLabel.label9' | translate }} :
+                      {{ activeApplication?.webRefNo }}
+                    </div>
+                  </mat-expansion-panel-header>
+                  <div
+                    class="row no-gutters"
+                    *ngFor="let applicant of activeApplication?.applicantsList; let ind = index; trackBy: trackByFn"
+                  >
+                    <div class="col-12 col-sm c-brand-blue-light w-wrap-break-all mb-10 mb-lg-0">
+                      {{ !!applicant?.applicantName ? applicant?.applicantName : ('dashboard.formLabel.label6' | translate) }}
+                      {{ !!applicant?.applicantName ? ' ' : ind + 1 }}
+                    </div>
+                    <div class="col-auto position-relative text-right">
+                      <div
+                        *ngIf="
+                          utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.EVOAapproved) ||
+                            utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.EVOASent);
+                          then templateEvoa;
+                          else templatePayment
+                        "
+                      ></div>
+                      <ng-template #templatePayment>
+                        <div class="col-12 col-sm-auto text-sm-right">
+                          <div class="row justify-content-between">
+                            <div class="col-auto">
+                              <span
+                                class="badge badge-pill fw-normal p-8 px-14 text-white fs-14"
+                                [ngClass]="
+                                  utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.EVOANONapproved) ||
+                                  utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.VFSHold) ||
+                                  utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.MOIRejected) ||
+                                  utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.NONApprovedEmailSent)
+                                    ? 'bg-brand-error'
+                                    : 'bg-brand-grey-para'
+                                "
+                                >{{ applicant?.displayName }}</span
+                              >
+                            </div>
+                        <ng-container *ngIf="tenent">
+                            <button *ngIf="applicant.ScheduleCount > 0"
+                            class="badge badge-pill fw-normal p-2 px-14 text-black fs-14" id="disableButton"
+                            (click)="redirectToBookAppoinment(applicant?.applicantGroupAlphId, applicant?.applicationAlphId, applicant?.visaCategoryId,
+                            applicant?.visaTypeId)" disabled>
+                            {{ 'dashboard.buttons.button3' | translate }}
+                            </button>
+                            <button *ngIf="applicant.ScheduleCount == 0"
+                              class="badge badge-pill fw-normal p-2 px-14 text-black fs-14" id="disableButton"
+                              (click)="redirectToBookAppoinment(applicant?.applicantGroupAlphId, applicant?.applicationAlphId, applicant?.visaCategoryId,
+                              applicant?.visaTypeId)">
+                              {{ 'dashboard.buttons.button3' | translate }}
+                            </button>
+                            </ng-container>
+                            <div
+                              class="pl-sm-0 col-auto"
+                              *ngIf="getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.showDeleteButtonSubmittedApplication)"
+                            >
+                              <i class="fa fa-trash cursor-pointer fs-24" (click)="openDialog(applicant)"></i>
+                            </div>
+                          </div>
+                        </div>
+                      </ng-template>
+                      <ng-template #templateEvoa>
+                        <span class="bg-brand-green badge badge-pill fw-normal p-8 px-14 text-white fs-14">{{
+                          applicant?.displayName
+                        }}</span>
+                        <div class="mt-15" *ngIf="getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.allowEvisaFormDownload) && !nertenent">
+                          <span class="mr-5">{{ 'dashboard.pageDetails.para8' | translate }}</span>
+                          <i
+                            class="fa fa-download right-0 top-3 c-brand-orange cursor-pointer"
+                            (click)="downloadEVOA(applicant?.applicantGroupAlphId, applicant?.applicationAlphId, applicant?.applicantName)"
+                          ></i>
+                        </div>
+                        <div class="mt-15" *ngIf="getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.allowVafFormDownload) && !nertenent">
+                          <span class="mr-5">{{ 'dashboard.pageDetails.para11' | translate }}</span>
+                          <i
+                            class="fa fa-download right-0 top-3 c-brand-orange cursor-pointer"
+                            (click)="downloadVAF(applicant?.applicantName, applicant?.applicationAlphId)"
+                            title="{{ 'dashboard.pageDetails.para11' | translate }}"
+                          ></i>
+                        </div>
+                        <div class="mt-15" *ngIf="!nertenent">
+                          <span class="mr-5">{{ 'dashboard.pageDetails.para10' | translate }}</span>
+                          <i
+                            class="fa fa-download right-0 top-3 c-brand-orange cursor-pointer"
+                            (click)="
+                              downloadDocuments(applicant?.applicantGroupAlphId, applicant?.applicationAlphId, applicant?.applicantName)
+                            "
+                          ></i>
+                        </div>
+                      </ng-template>
+                    </div>
+                    <div
+                      *ngIf="utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.VFSHold)"
+                      class="col-12 pt-15 text-sm-right"
+                    >
+                      <a
+                        class="cursor-pointer c-brand-orange text-decoration-underline"
+                        (click)="redirectToAdditionalDocument(applicant?.applicantGroupAlphId, applicant?.applicationAlphId)"
+                      >
+                        {{ 'commonSections.buttons.button25' | translate }}</a
+                      >
+                    </div>
+                    <div
+                    *ngIf="utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.AdditionalDocuments)"
+                    class="col-12 pt-15 text-sm-right"
+                  >
+                    <a
+                      class="cursor-pointer c-brand-orange text-decoration-underline"
+                      (click)="redirectToAdditionalDocument(applicant?.applicantGroupAlphId, applicant?.applicationAlphId)"
+                    >
+                      {{ 'commonSections.buttons.button25' | translate }}</a
+                    >
+                  </div>
+                    <div
+                      *ngIf="tenentQat && utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.MissingDocuments)"
+                      class="col-12 pt-15 text-sm-right"
+                    >
+                      <a
+                        class="cursor-pointer c-brand-orange text-decoration-underline"
+                        (click)="redirectToAdditionalDocument(applicant?.applicantGroupAlphId, applicant?.applicationAlphId)"
+                      >
+                        {{ 'commonSections.buttons.button25' | translate }}</a
+                      >
+                    </div>
+                  </div>
+                </mat-expansion-panel>
+              </mat-accordion>
+            </div>
+          </div>
+          <div *ngIf="currentApplications?.length == 0">
+            {{ 'dashboard.messages.infoMessages.message1' | translate }}
+          </div>
+        </mat-tab>
+        <!-- INFO: Remaining Tabs Commented Below -->
+        <mat-tab label="{{ 'dashboard.headerLabel.label4' | translate }}">
+          <div class="card mb-15" *ngFor="let prevApplication of currentApplications; let i = index; trackBy: trackByFn">
+            <div class="card-header border-bottom-0 p-0 p-md-15">
+              <mat-accordion>
+                <mat-expansion-panel [expanded]="true">
+                  <mat-expansion-panel-header [@.disabled]="true">
+                    <div class="ff-700">
+                      {{ 'dashboard.formLabel.label9' | translate }} :
+                      {{ prevApplication?.webRefNo }}
+                    </div>
+                  </mat-expansion-panel-header>
+                  <div
+                    class="row no-gutters"
+                    *ngFor="let applicant of prevApplication?.applicantsList; let ind = index; trackBy: trackByFn"
+                  >
+                    <div class="col-12 col-sm c-brand-blue-light w-wrap-break-all mb-10 mb-sm-0">
+                      {{ !!applicant?.applicantName ? applicant?.applicantName : ('dashboard.formLabel.label6' | translate) }}
+                      {{ !!applicant?.applicantName ? ' ' : ind + 1 }}
+                    </div>
+                    <div class="col-12 col-sm-auto text-right">
+                      <div
+                        *ngIf="
+                          utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.EVOASent) ||
+                            utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.Recommended);
+                          then templateEvoa;
+                          else templatePayment
+                        "
+                      ></div>
+                      <ng-template #templatePayment>
+                        <span
+                          class="badge badge-pill fw-normal p-8 px-14 text-white fs-14"
+                          [ngClass]="
+                            utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.EVOANONapproved) ||
+                            utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.MOIRejected) ||
+                            utilityService.strictCompare(applicant?.statusName, CONSTANTS.status.NONApprovedEmailSent)
+                              ? 'bg-brand-error'
+                              : 'bg-brand-green'
+                          "
+                          >{{ applicant?.displayName }}</span
+                        >
+                      </ng-template>
+                      <ng-container *ngIf="tenent">
+                        <button *ngIf="applicant.ScheduleCount > 0"
+                        class="badge badge-pill fw-normal p-2 px-14 text-black fs-14" id="disableButton"
+                        (click)="redirectToBookAppoinment(applicant?.applicantGroupAlphId, applicant?.applicationAlphId, applicant?.visaCategoryId,
+                        applicant?.visaTypeId)" disabled>
+                        {{ 'dashboard.buttons.button3' | translate }}
+                        </button>
+                        <button *ngIf="applicant.ScheduleCount == 0"
+                          class="badge badge-pill fw-normal p-2 px-14 text-black fs-14" id="disableButton"
+                          (click)="redirectToBookAppoinment(applicant?.applicantGroupAlphId, applicant?.applicationAlphId, applicant?.visaCategoryId,
+                          applicant?.visaTypeId)">
+                          {{ 'dashboard.buttons.button3' | translate }}
+                        </button>
+                        </ng-container>
+                      <ng-template #templateEvoa>
+                        <span class="bg-brand-green badge badge-pill fw-normal p-8 px-14 text-white fs-14">{{
+                          applicant?.displayName
+                        }}</span>
+                        <div class="mt-15" *ngIf="getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.allowEvisaFormDownload)">
+                          <span class="mr-5">{{ 'dashboard.pageDetails.para8' | translate }}</span>
+                          <i
+                            class="fa fa-download right-0 top-3 c-brand-orange cursor-pointer"
+                            (click)="downloadEVOA(applicant?.applicantGroupAlphId, applicant?.applicationAlphId, applicant?.applicantName)"
+                            title="{{ 'dashboard.pageDetails.para8' | translate }}"
+                          ></i>
+                        </div>
+                        <div class="mt-15" *ngIf="getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.allowVafFormDownload)">
+                          <span class="mr-5">{{ 'dashboard.pageDetails.para11' | translate }}</span>
+                          <i
+                            class="fa fa-download right-0 top-3 c-brand-orange cursor-pointer"
+                            (click)="downloadVAF(applicant?.applicantName, applicant?.applicationAlphId)"
+                            title="{{ 'dashboard.pageDetails.para11' | translate }}"
+                          ></i>
+                        </div>
+                        <div class="mt-15">
+                          <span class="mr-5">{{ 'dashboard.pageDetails.para10' | translate }}</span>
+                          <i
+                            class="fa fa-download right-0 top-3 c-brand-orange cursor-pointer"
+                            (click)="
+                              downloadDocuments(applicant?.applicantGroupAlphId, applicant?.applicationAlphId, applicant?.applicantName)
+                            "
+                          ></i>
+                        </div>
+                      </ng-template>
+                    </div>
+                  </div>
+                </mat-expansion-panel>
+              </mat-accordion>
+            </div>
+          </div>
+          <div *ngIf="currentApplications?.length == 0">
+            {{ 'dashboard.messages.infoMessages.message1' | translate }}
+          </div>
+        </mat-tab>
+      </mat-tab-group>
+    </div>
+  </div>
+</section>

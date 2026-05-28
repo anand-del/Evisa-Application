@@ -1,0 +1,957 @@
+{
+  "header": {
+    "headerLabel": {
+      "label1": "My Account",
+      "label2": "Dashboard",
+      "label3": "Logout",
+      "label4": "Document Details",
+      "label5": "Passport Details",
+      "label6": "Travel Details",
+      "label7": "Stay Details",
+      "label8": "Additional Details",
+      "label9": "Review",
+      "label10": "Visa Details",
+      "label11": "Personal Details"
+    },
+    "pageDetails": {
+      "pageTitle1": "Precheck | VFS Global"
+    }
+  },
+  "footer": {
+    "pageDetails": {
+      "para2": "Local Time in"
+    }
+  },
+  "login": {
+    "headerLabel": {
+      "label1": "Login"
+    },
+    "formLabel": {
+      "label1": "Email",
+      "label2": "Password"
+    },
+    "pageDetails": {
+      "para1": "Login with your registered Email ID and Password used for Appointment Booking",
+      "para2": "Haven’t signed up yet?",
+      "para3": ""
+    },
+    "buttons": {
+      "button1": "Send OTP",
+      "button2": "Resend OTP",
+      "button3": "Generate OTP",
+      "button4": "Regenerate OTP",
+      "button5": "Forgot Password",
+      "button6": "Track Status"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Please check your internet connection"
+      },
+      "infoMessages": {
+        "message1": "You can login back into your application using your email address and OTP, which will be sent to your registered email address",
+        "message2": "You have exceeded the maximum attempts of OTP. Please wait for next 30 mins and try again."
+      },
+      "apiErrorMessages": {
+        "message1": "You are not registered. Please click ",
+        "message2": "Sign Up",
+        "message3": " to register this email address",
+        "message4": "Please enter an OTP sent on your registered Email Id",
+        "message5": "You are not registered. Please click Sign Up to register this email address",
+        "message6": "Invalid OTP/Password"
+      }
+    }
+  },
+  "onBoarding": {
+    "headerLabel": {
+      "label1": "Sign-up and Start Application",
+      "label2": "Secondary applicant details",
+      "label3": "Additional Applicant Details"
+    },
+    "formLabel": {
+      "label1": "Email address",
+      "label2": "Mobile number",
+      "label3": "Primary Applicant",
+      "label4": "Secondary Applicant",
+      "label5": "First Name",
+      "label6": "Last Name",
+      "label7": "OTP"
+    },
+    "pageDetails": {
+      "para1": "Help us guide you through the visa application process that’s right for you!",
+      "para2": "By clicking sign-up, you agree to VFS Global's <a class='c-brand-orange text-decoration-underline' href='{{href}}/terms-and-conditions.html' target='_self'>Terms & Conditions</a>, <a class='c-brand-orange text-decoration-underline' href='{{href}}/privacy-notice.html' target='_self'>Privacy Policy</a> and <a class='c-brand-orange text-decoration-underline' href='{{href}}/cookie-policy.html' target='_self'>Cookie Policy</a>",
+      "para3": "Already have an account?"
+    },
+    "buttons": {
+      "button1": "Send OTP",
+      "button2": "Resend OTP",
+      "button3": "Generate OTP",
+      "button4": "Regenerate OTP",
+      "button5": "Forgot Password",
+      "button6": "Track Status"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Email already exists",
+        "message2": "User already exists"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "User already exists. Please log in through your registered email Id",
+        "message2": "You can login into your application at anytime in future through an OTP which will be sent on your registered Email Id"
+      }
+    }
+  },
+  "trackApplication": {
+    "headerLabel": {
+      "label1": "Track Application"
+    },
+    "formLabel": {
+      "label1": "PreCheck Application Number",
+      "label2": "Order ID",
+      "label3": "Group Id",
+      "label4": "Visa Category",
+      "label5": "Visa Type",
+      "label6": "Status",
+      "label7": "Passport Number",
+      "label8": "Date Of Birth"
+    },
+    "pageDetails": {
+      "para1": "Please enter below details to track your application.",
+      "para2": "To view your Application"
+    },
+    "buttons": {
+      "button1": "Submit"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "patternMessages": {
+        "webrefno": "Please enter a valid Order Reference No"
+      }
+    }
+  },
+  "eligibilityCriteria": {
+    "headerLabel": {
+      "label1": "Visa Details"
+    },
+    "formLabel": {
+      "label1": "Nationality",
+      "label2": "Visa Type",
+      "label3": "Visa Category",
+      "label4": "Country of Application",
+      "label5": "Country of Destination",
+      "label6": "Unique Reference Number",
+      "label7": "Current Nationality"
+    },
+    "pageDetails": {
+      "para1": "",
+      "para2": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "documentUpload": {
+    "headerLabel": {
+      "label1": "Upload Document",
+      "label2": "Delete Document",
+      "label3": "Replace Document",
+      "label4": "Preview",
+      "label5": "Preview Document"
+    },
+    "formLabel": {
+      "label1": "Passport Bio Page",
+      "label2": "Passport Cover",
+      "label3": "Photo",
+      "label4": "Arrival Flight",
+      "label5": "Departure Flight",
+      "label6": "Accommodation",
+      "label7": "Copy information from"
+    },
+    "pageDetails": {
+      "para1": "Please upload the required documents",
+      "para2": "{{fileTypes}} files upto {{allowedMaxFileSize}} MB",
+      "para3": "PDF files upto {{filesize}} MB",
+      "para4": "If your arrival and departure tickets are in the same file, please tick the checkbox.",
+      "para5": "Click to see the sample file",
+      "para6": "Are you sure you want to delete document?",
+      "para7": "Are you sure you want to replace document?",
+      "para8": "Are you sure you want to upload a different departure document",
+      "para9": "Are you sure you want to upload a different arrival document",
+      "para10": "<span>I have read the </span><span class=''c-brand-orange text-decoration-underline cursor-pointer''>instructions</span> specific to each\n        application type."
+    },
+    "buttons": {
+      "button1": "Choose file",
+      "button2": "Replace file",
+      "button3": "Add More Files"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Document Uploaded Successfully."
+      },
+      "errorMessages": {
+        "message1": "Please select document of {{fileTypes}} type and of size upto {{allowedMaxFileSize}} MB",
+        "message2": "Please choose only 1 file.",
+        "message3": "Document already uploaded. Please delete existing document first.",
+        "message4": "Invalid file name",
+        "message5": "Please upload the document before proceeding",
+        "message6": "Please select only one document to upload"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "Unable to process document"
+      }
+    }
+  },
+  "communicationDetails": {
+    "headerLabel": {
+      "label1": "Communication Details"
+    },
+    "formLabel": {
+      "label1": "Email Id",
+      "label2": "Phone No"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "passportDetails": {
+    "headerLabel": {
+      "label1": "Passport Details"
+    },
+    "formLabel": {
+      "label1": "First Name",
+      "label2": "Surname",
+      "label3": "Sex",
+      "label4": "Date of Birth",
+      "label5": "Country of Birth",
+      "label6": "Nationality at Birth",
+      "label7": "Current Nationality",
+      "label8": "Type of Passport",
+      "label9": "Passport Number",
+      "label10": "Valid Until",
+      "label11": "Issued By (Country)",
+      "label12": "Home Address (Permanent Address)",
+      "label13": "Surname At Birth",
+      "label14": "Place of Birth",
+      "label15": "Type of Travel Document",
+      "label16": "Travel Document Number",
+      "label17": "Date of Issue",
+      "label18": "Other Travel Document (Please Specify)"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "travelDetails": {
+    "headerLabel": {
+      "label1": "Travel Details",
+      "label2": "Express Visa Service"
+    },
+    "formLabel": {
+      "label1": "Purpose(s) of the Journey",
+      "label2": "Additional information on purpose of stay",
+      "label3": "Other (Please Specify)",
+      "label4": "Member State(s) of Main Destination",
+      "label5": "Member State of First Entry",
+      "label6": "Number of Entries Requested",
+      "label7": "Intended Date of Arrival",
+      "label8": "Intended Date of Departure",
+      "label9": "Fingerprints Collected Previously for a Schengen Visa",
+      "label10": "Date of Collection",
+      "label11": "Visa Sticker Number",
+      "label12": "Entry permit for the final country of destination, if applicable (Issued By)",
+      "label13": "Entry permit for the final country of destination, where applicable (Valid From)",
+      "label14": "Entry permit for the final country of destination, where applicable (Valid Until)"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Intended Date of Arrival should be before Intended Date of Departure",
+        "message2": "Intended Date of Departure should be after Intended Date of Arrival and the current date",
+        "message3": "Valid From Date should be before Valid Until",
+        "message4": "Valid Until Date should be after Valid From",
+        "message5": "Intended Date of Arrival should be after the current date",
+        "message6": "Date of Collection should be before the current date"
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "accommodationDetails": {
+    "headerLabel": {
+      "label1": "Stay Details"
+    },
+    "formLabel": {
+      "label1": "Accommodation",
+      "label2": "Accommodation Name",
+      "label3": "City/Province",
+      "label4": "District",
+      "label5": "Sub District",
+      "label6": "Street Address",
+      "label7": "Postcode/Zip Code",
+      "label8": "Full Name of the inviting person/Name of hotel or temporary accommodation",
+      "label9": "Telephone Number of inviting person/hotel/temporary accommodation",
+      "label10": "Address of inviting person/hotel/temporary accommodation",
+      "label11": "E-Mail Address of inviting person/hotel/temporary accommodation",
+      "label12": "Telephone Number of inviting company/organisation",
+      "label13": "Name and Address of inviting company/organisation",
+      "label14": "Email Address of Hotel/ temporary accommodation in Member states",
+      "label15": "Address of Hotel/temporary accommodation in Member states",
+      "label16": "First Name of contact person in company/organisation",
+      "label17": "Surname of contact person in company/organisation",
+      "label18": "Address of contact person in company/organisation",
+      "label19": "E-Mail Address of contact person in company/organisation",
+      "label20": "Telephone Number of contact person in company/organisation",
+      "label21": "Means of Support",
+      "label22": "Other (please specify):",
+      "label23": "Cost of travelling and living during the applicant’s stay is covered",
+      "label24": "Please specify the sponsor"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": "Add Applicant"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "reviewAndPayment": {
+    "headerLabel": {
+      "label1": "Review and Payment",
+      "label2": "All available services",
+      "label3": "Application Summary",
+      "label4": "Add-on Services",
+      "label5": "Your services",
+      "label6": "Terms and Conditions"
+    },
+    "formLabel": {
+      "label1": "Services",
+      "label2": "Unit Cost",
+      "label3": "Total",
+      "label4": "Total Cost",
+      "label5": "Express Visa Service",
+      "label6": "SMS Service",
+      "label7": "Applicant-",
+      "label8": "Review my application",
+      "label10": "VFS Service Fee",
+      "label11": "Add-on Services",
+      "label12": "Grand Total",
+      "label13": "Passport No:",
+      "label14": "Departure Date",
+      "label15": "Express Visa Service",
+      "label16": "VAS Details",
+      "label17": "per person",
+      "label18": "SMS Service",
+      "label19": "THB",
+      "label20": "Arrival Date",
+      "label21": "Inclusive of"
+    },
+    "pageDetails": {
+      "para1": "The service provides swifter visa decision - Visa approval within 24 hours",
+      "para2": "The service will update the users on the status of their visa application",
+      "para3": "The details of the services..",
+      "para4": "It has been already added for you; If you want to remove it, please edit it in the Application Summary section",
+      "para5": "Please note you need to add this for all applicants in your group",
+      "para14": "I accept the",
+      "para15": "\"We are constantly improving this service to make it even simpler to use. Currently we are developing a document reading module that will automatically read travel documents in order to reduce mistakes made during submission. To do this we need to train the reading module to understand different type of documents, if you agree, we would like to use the documents that you have submitted to train the reading module. We will not disclose or use your document for any other purpose. Thank you for your assistance\"",
+      "para16": "I agree",
+      "para17": "Please complete mandatory details for all applicants",
+      "para18": "I confirm that all the information provided for pre check application has been checked and is accurate"
+    },
+    "buttons": {
+      "button1": "Remove",
+      "button2": "Add",
+      "button3": "Next",
+      "button4": "Accept",
+      "button5": "Read more",
+      "button6": "Submit Application",
+      "button7": "Edit services"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Please upload all document and click on 'Save and continue' button"
+      },
+      "infoMessages": {
+        "message1": "This includes",
+        "message2": "Express Visa",
+        "message3": "&",
+        "message4": "SMS Services",
+        "message5": "This includes taxes of",
+        "message6": "Includes Express Visa Service",
+        "message7": "Includes SMS Service",
+        "message8": "Includes Express Visa & SMS Service"
+      },
+      "apiErrorMessages": {
+        "message1": "Cut off time for Same Day Visa is over. Please select Next Day Visa or Regular Visa",
+        "message2": "Intended Date of Arrival should be after the current date"
+      }
+    }
+  },
+  "additionalDetails": {
+    "headerLabel": {
+      "label1": "Additional Details"
+    },
+    "formLabel": {
+      "label1": "Country of Application",
+      "label2": "Purpose of Entry",
+      "label3": "Have you ever visited Vietnam",
+      "label4": "Current Occupation/Profession",
+      "label5": "Name and Address of Employer",
+      "label6": "Religion"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": "Save and Add Applicant"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "applicantDetails": {
+    "headerLabel": {
+      "label1": "Personal Details"
+    },
+    "formLabel": {
+      "label1": "Civil Status",
+      "label2": "Nationality",
+      "label3": "Profession",
+      "label4": "Surname at Birth",
+      "label5": "Employer's address / University address",
+      "label6": "Other (Please Specify)",
+      "label7": "National Identity Number",
+      "label8": "Applicant's Home Address",
+      "label9": "Applicant's E‑mail Address",
+      "label10": "Applicant's Telephone Number",
+      "label11": "Residence in a country other than the country of current nationality",
+      "label12": "Residence Permit/Equivalent Number",
+      "label13": "Valid Until",
+      "label14": "Current Occupation",
+      "label15": "Employers/Educational Establishment Name",
+      "label16": "Employers/Educational Establishment Address",
+      "label17": "Employers/Educational Establishment Telephone Number",
+      "label18": "Any family member who is an EU, EEA or CH citizen",
+      "label19": "Surname",
+      "label20": "First Name",
+      "label21": "Date of Birth",
+      "label23": "Nationality",
+      "label24": "Travel Document or ID card Number",
+      "label25": "Family relationship with an EU, EEA or CH citizen",
+      "label26": "Is the Applicant a Minor",
+      "label27": "Surname of Parental Authority/Legal Guardian",
+      "label28": "First Name of Parental Authority/Legal Guardian",
+      "label29": "Address of Parental Authority/Legal Guardian",
+      "label30": "Telephone No of Parental Authority/Legal Guardian",
+      "label31": "E-Mail Address of Parental Authority/Legal Guardian",
+      "label32": "Nationality of Parental Authority/Legal Guardian"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "additionalDocument": {
+    "headerLabel": {
+      "label1": "Additional Document",
+      "label2": "Passport Bio Page"
+    },
+    "formLabel": {
+      "label1": ""
+    },
+    "pageDetails": {
+      "para1": "Please upload the additional documents",
+      "para2": "{{fileType}} files upto {{fileSize}} MB",
+      "para3": "Drop files here"
+    },
+    "buttons": {
+      "button1": "",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Please upload/replace document"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": " You have already uploaded the additional Documents or Link has been Expired. Please attach your documents in an email to query@thailandevoaservice.com."
+      }
+    }
+  },
+  "reviewDetails": {
+    "headerLabel": {
+      "label1": "Applicant Summary",
+      "label2": "Contact Details"
+    },
+    "formLabel": {
+      "label1": ""
+    },
+    "pageDetails": {
+      "para1": "",
+      "para2": ""
+    },
+    "buttons": {
+      "button1": "Edit",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "dashboard": {
+    "headerLabel": {
+      "label1": "Welcome to your Precheck Account",
+      "label2": "Pending Application(s)",
+      "label3": "Submitted Application(s)",
+      "label4": "Completed Application(s)",
+      "label5": "Delete Applicant"
+    },
+    "formLabel": {
+      "label1": "In Progress",
+      "label2": "Reference number",
+      "label3": "Applicants",
+      "label5": "{{findStatusIndex}} of {{totalModules}} steps complete",
+      "label6": "Applicant-",
+      "label7": "Booking No",
+      "label8": "Applicant GroupId",
+      "label9": "PreCheck Application Number"
+    },
+    "pageDetails": {
+      "para1": "Complete",
+      "para2": "EVOA Approved",
+      "para3": "Document Pending",
+      "para5": "Submission Pending",
+      "para6": "Are you sure you want to delete this applicant?",
+      "para7": "Download Payment Reciept",
+      "para8": "Download EVOA",
+      "para9": "Do you want to start a new application?",
+      "para10": "Download Documents",
+      "para11": "Download VAF",
+      "para12": "Please confirm all the details are as per the information shared by you",
+      "para13": "Are you sure you want to delete "
+    },
+    "buttons": {
+      "button1": "Delete",
+      "button2": "Start New Application"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "No Application(s) Found."
+      }
+    }
+  },
+  "paymentConfirmation": {
+    "headerLabel": {
+      "label1": ""
+    },
+    "formLabel": {
+      "label1": "Submission Details",
+      "label2": "Pre Check Application Number:",
+      "label3": "Transaction Id:",
+      "label4": "Total Transaction Amount : "
+    },
+    "pageDetails": {
+      "para1": "Your submission has been successful.",
+      "para2": "Thank you for completing the pre check application process. You will receive a confirmation email shortly.",
+      "para3": "We will email you with the status of your pre check application post the documents check. You can also check the status of application at any time ",
+      "para4": "here",
+      "para5": "If you have any queries or concerns, please",
+      "para6": " Contact Us.",
+      "para7": "Please to",
+      "para8": "Close",
+      "para9": "Click here",
+      "para19": " give us your feedback",
+      "para20": "If you have any queries or concerns, please <a class='c-brand-orange text-decoration-underline' href='{{href}}/contact-us' target='_self'>Contact Us</a>"
+    },
+    "buttons": {
+      "button1": "Please retry",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "We regret to inform you that your online payment transaction could not be completed successfully."
+      }
+    }
+  },
+  "paymentGateway": {
+    "headerLabel": {
+      "label1": "Billing Address",
+      "label2": "Payment"
+    },
+    "formLabel": {
+      "label1": "Contact Number",
+      "label2": "Email Address",
+      "label3": "Street Address",
+      "label4": "Country",
+      "label5": "Postal / Pin Code",
+      "label6": "State",
+      "label7": "City / Town"
+    },
+    "tabLabel": {
+      "label1": "Credit/Debit Card",
+      "label2": "Debit Card",
+      "label3": "Internet Banking",
+      "label4": "Wallets"
+    },
+    "tabFormLabel": {
+      "label1": "Card Number",
+      "label2": "Enter card number",
+      "label3": "Card Expiry",
+      "label4": "MM",
+      "label5": "YY",
+      "label6": "CVV Number",
+      "label7": "Last three digits behind the card",
+      "label8": "Card Holder's Name",
+      "label9": "Enter the name on the card"
+    },
+    "messages": {
+      "errorMessages": {
+        "message1": "Please enter a valid card number",
+        "message2": "Please enter a valid expiry date",
+        "message3": "Please enter a valid cvv code"
+      }
+    }
+  },
+  "commonSections": {
+    "headerLabel": {
+      "label1": "Your Session is About to Expire!",
+      "label2": "Confirmation"
+    },
+    "formLabel": {
+      "label1": "Select",
+      "label2": "Enter value",
+      "label3": "DD/MM/YYYY"
+    },
+    "placeHolder": {
+      "label1": "Enter first name",
+      "label2": "Enter last name",
+      "label3": "Enter email id",
+      "label4": "+91",
+      "label5": "Enter mobile number",
+      "label6": "Nationality",
+      "label7": "Residency country",
+      "label8": "Country of application",
+      "label9": "Visa category",
+      "label10": "Visa type",
+      "label11": "Passport sample",
+      "label12": "Enter first name",
+      "label13": "Enter surname",
+      "label14": "Sex",
+      "label15": "Date of birth",
+      "label16": "Country of birth",
+      "label17": "Nationality at Birth",
+      "label18": "Current Nationality",
+      "label19": "Passport type",
+      "label20": "Enter passport number",
+      "label21": "Valid until",
+      "label22": "Issued By (Country)",
+      "label23": "Enter permanent address",
+      "label24": "Proposed date of entry",
+      "label25": "Enter proposed Length of Stay (in days)",
+      "label26": "Enter proposed temporary address",
+      "label27": "Enter Hosting organization or individual in Vietnam",
+      "label28": "Enter name of hosting organization",
+      "label29": "Enter address of hosting organization/individual",
+      "label30": "Enter hosting individual (Full Name)",
+      "label31": "Enter relationship to the applicant",
+      "label32": "Purpose of entry",
+      "label33": "Have you ever visited",
+      "label34": "Enter name and address of employer",
+      "label35": "Religion",
+      "label38": "Enter current occupation/profession",
+      "label39": "Enter OTP",
+      "label40": "Enter web reference number",
+      "label41": "Please enter the URN carefully as it cannot be edited once value has been entered",
+      "label42": "Country of destination",
+      "label43": "Enter surname at birth",
+      "label44": "Enter place of birth",
+      "label45": "Type of travel document",
+      "label46": "Enter travel document number",
+      "label47": "Date of Issue",
+      "label48": "Country Code (Eg. +91)"
+    },
+    "pageDetails": {
+      "para1": "Your session is expiring soon.",
+      "para2": "Are you sure you want to delete?",
+      "para3": "oops! page not found",
+      "para4": "Copy information from {{applicantName}}",
+      "para5": "Please fill in all the fields in English only"
+    },
+    "buttons": {
+      "button1": "Stay Connected",
+      "button2": "Logout",
+      "button3": "Cancel",
+      "button4": "Confirm",
+      "button5": "Login",
+      "button6": "Sign In",
+      "button7": "Sign Up",
+      "button8": "Go Back",
+      "button9": "Save and Continue",
+      "button10": "Save and continue later",
+      "button11": "Save and Add Applicant",
+      "button12": "Save as Draft",
+      "button13": "Save Application as Draft",
+      "button14": "Yes",
+      "button15": "No",
+      "button16": "Save",
+      "button17": "View",
+      "button18": "Replace",
+      "button19": "Continue",
+      "button20": "Preview",
+      "button21": "Apply Now",
+      "button22": "Proceed to pay",
+      "button23": "Please retry",
+      "button24": "Ok",
+      "button25": "Click here to upload pending documents",
+      "button27": "Let's get started",
+      "button28": "Submit"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Application saved as Draft successfully"
+      },
+      "errorMessages": {
+        "message1": "Passport issue date should be less than Passport expiry date",
+        "message2": "E-VOA can be applied for stay upto 15 days",
+        "message3": "Departure time should be after Arrival time",
+        "message4": "Please complete mandatory details for all applicants",
+        "message5": "OTP length must be 6 digits",
+        "message6": "OTP must be a number",
+        "message7": "Arrival datetime of all applicants must be equal or greater than current datetime",
+        "message8": "Arrival time must be equal or after current time",
+        "message9": "Passport Expiry Date should be One Month after Arrival Date",
+        "message10": "Date of Birth should be before current date",
+        "message11": "Passport issue date should be after Date Of Birth and before Current Date",
+        "message12": "Date of birth should be before Passport issue date",
+        "message13": "Minor age cannot be more than 18",
+        "message14": "Passport Expiry Date should be after Passport Issue Date",
+        "message15": "Valid Until should be after current date",
+        "message16": "Date of Issue should be before or equal to current date",
+        "message17": "Date Of Birth should be before the current date",
+        "message18": "Please correct the information",
+        "message19": "Please enter a valid Date of Birth",
+        "message20": "Please enter a valid Proposed Date of Entry",
+        "message21": "Please enter a valid Valid Until",
+        "message22": "Please enter a valid Date of Issue"
+      },
+      "infoMessages": {
+        "message1": "",
+        "message2": "Please click on Save and Continue to save the information",
+        "message3": "a. Enter the Unique Reference Number generated during Appointment Booking \nb. Please enter the URN carefully as it cannot be edited once value has been entered"
+      },
+      "patternMessages": {
+        "message1": "Please enter a valid Email Id",
+        "message2": "Please enter a valid Home Address",
+        "message3": "Please enter a valid state or city",
+        "message4": "Please enter a valid First Name",
+        "message5": "Please enter a valid name and address",
+        "message6": "Please enter a valid Place of birth",
+        "message7": "Please enter a valid Phone Number",
+        "message8": "Please enter a valid First name",
+        "message9": "Please enter a valid Former first name",
+        "message10": "Please enter a valid middle name",
+        "message11": "Please enter a valid Former middle name",
+        "message12": "Please enter a valid Surname",
+        "message13": "Please enter a valid Former surname",
+        "message14": "Please enter a valid Place of Issue",
+        "message15": "Please enter or select valid Passport issue date",
+        "message16": "Please enter or select valid Passport expiry date",
+        "message17": "Please enter a valid Passport Number",
+        "message18": "Please enter a valid Flight Number",
+        "message19": "Please enter a valid next city",
+        "message20": "Please enter a valid data",
+        "message21": "Please enter a valid Pincode",
+        "message22": "Please enter a valid document name",
+        "message23": "Please enter a valid Civil Status",
+        "message24": "Please enter a Valid Travel Document or ID card Number",
+        "message25": "Please enter a valid Employers/educational establishment address",
+        "message26": "Please enter a valid Employers/educational establishment name",
+        "message27": "Please enter a valid Current Occupation",
+        "message28": "Only numeric values are allowed",
+        "message29": "Please enter a valid Travel Document Number",
+        "message30": "Please enter a valid Surname At Birth",
+        "message31": "Please enter a valid National Identity Number",
+        "message32": "Please enter a Valid Residence Permit/Equivalent Number",
+        "message33": "Please enter valid Phone Number",
+        "message34": "Please enter a valid Name and Address of Employer",
+        "message35": "Please enter a valid Proposed temporary address in Vietnam",
+        "message36": "Please enter a valid Address of Hosting Organization/Individual",
+        "message37": "Please enter a valid Name",
+        "message38": "Please enter a valid Name of Hosting Organization",
+        "message39": "Please enter a valid Relationship",
+        "message40": "Please enter a valid Length of Stay",
+        "message41": "Please enter a valid Current Occupation/Profession",
+        "message42": "Please enter a valid Country Code",
+        "message43": "Please enter a valid Country",
+        "message44": "Please enter a valid State",
+        "message45": "Please enter a valid City / Town",
+        "message46": "Please enter a valid Password",
+        "message47": "Please enter a Valid Unique Reference Number",
+        "message48": "Please enter a valid Address of Parental Authority/Legal Guardian",
+        "message49": "Please enter a valid Additional information on purpose of stay",
+        "message50": "Please enter a valid Purpose of Journey",
+        "message51": "Please enter a valid Member State(s) of Main Destination",
+        "message52": "Please enter a valid Member State of First Entry",
+        "message53": "Please enter a valid Visa Sticker Number",
+        "message54": "Please enter a valid Issued By",
+        "message55": "Please enter a valid Valid From",
+        "message56": "Please enter a valid Valid Until",
+        "message57": "Please enter a valid Intended Date of Arrival",
+        "message58": "Please enter a valid Intended Date of Departure",
+        "message59": "Please enter a valid Date of Collection",
+        "message60": "Please enter a valid Name of Full Name of the inviting person/Name of hotel or temporary accommodation",
+        "message61": "Please enter a valid Address of inviting person/hotel/temporary accommodation",
+        "message62": "Please enter a valid E-Mail Address of inviting person/hotel/temporary accommodation",
+        "message63": "Please enter a valid Name and Address of inviting company/organisation",
+        "message64": "Please enter a valid Address of contact person in company/organisation",
+        "message65": "Please enter a valid Means of Support",
+        "message66": "Please enter a valid Sponsor"
+      },
+      "requiredMessages": {
+        "message1": "Mandatory field cannot be left blank",
+        "message2": "Please select Nationality",
+        "message3": "Please select country of application",
+        "message4": "Please select country of residence",
+        "message5": "Please select purpose of visit",
+        "message6": "Please select occupation",
+        "message7": "Please select yearly income",
+        "message8": "Please select gender",
+        "message9": "Please select date of birth",
+        "message10": "Please select valid Passport issue date",
+        "message11": "Please select valid Passport expiry date",
+        "message12": "Please fill all the mandatory details to proceed"
+      },
+      "apiErrorMessages": {
+        "message1": "Oops! something went wrong, Please try again or contact Administrator.",
+        "message2": "Account has been locked. An email has been sent to your registered Email Id",
+        "message3": "Your account has been activated. Please login",
+        "message4": "Account Already Activated"
+      }
+    }
+  }
+}

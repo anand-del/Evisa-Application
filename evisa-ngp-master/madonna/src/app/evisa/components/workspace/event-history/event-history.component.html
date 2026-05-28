@@ -1,0 +1,36 @@
+<div *ngIf="eventList">
+  <ng-container *ngIf="eventList.length; else noItems">
+    <table mat-table matSort [dataSource]="eventList" multiTemplateDataRows class="ff-400 w-100" (matSortChange)="sortData($event)">
+      <ng-container matColumnDef="{{ column }}" *ngFor="let column of displayedColumns; let ind = index">
+        <ng-container *ngIf="utilityService.compareValues(column, displayedColumns[3])">
+          <th class="bg-light" mat-header-cell *matHeaderCellDef>{{ column | uppercase }}</th>
+          <td *matCellDef="let element">
+            <span>{{ element['comments'] }}</span> <br />
+            <ng-container *ngIf="element['checkList']?.length > 0">
+              <span>{{ 'boCommonSections.formLabel.label2' | translate }}</span>
+              <ul>
+                <li *ngFor="let checkList of element['checkList']">{{ checkList }}</li>
+              </ul>
+            </ng-container>
+          </td>
+        </ng-container>
+        <ng-container>
+          <th class="bg-light" mat-sort-header="{{ column }}" mat-header-cell *matHeaderCellDef>
+            {{ column | uppercase }}
+          </th>
+          <td *matCellDef="let element">
+            {{ utilityService.ifDate(element[column]) ? (element[column] | date: 'dd/MM/yyyy,h:mm a':'UTC') : element[column] }}
+          </td>
+        </ng-container>
+      </ng-container>
+      <tr mat-header-row *matHeaderRowDef="displayedColumns; sticky: true"></tr>
+      <tr
+        mat-row
+        *matRowDef="let row; let odd = odd; columns: displayedColumns"
+        [ngClass]="{ '': odd }"
+        class="example-element-row cursor-pointer"
+      ></tr>
+    </table>
+  </ng-container>
+  <ng-template #noItems>{{ 'errorMessages.noRecordFound' | translate }}</ng-template>
+</div>

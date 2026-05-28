@@ -1,0 +1,26 @@
+<!-- nav-add-user -->
+<ul class="nav nav-pills nav-justified nav-add-user" *ngIf="applications.length > 1 && allowLeftPanel">
+  <li class="nav-item" *ngFor="let applicant of applications; let ind = index; trackBy: trackByFn">
+    <a
+      class="nav-link"
+      [ngClass]="utilityService.strictCompare(selectedApplicantId, applicant.applicationAlphId) ? 'active' : ''"
+      (click)="
+        redirect(
+          applicant.applicantGroupAlphId,
+          applicant.applicationAlphId,
+          applicant.visaCategoryId,
+          applicant.visaTypeId,
+          applicant.routeId
+        )
+      "
+    >
+      {{ !!applicant?.applicantName ? applicant?.applicantName : ('dashboard.formLabel.label6' | translate) }}
+      {{ !!applicant?.applicantName ? '' : ind + 1 }}
+    </a>
+    <i
+      *ngIf="getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)"
+      class="fa fa-trash cursor-pointer fs-20"
+      (click)="openDialog(applicant)"
+    ></i>
+  </li>
+</ul>

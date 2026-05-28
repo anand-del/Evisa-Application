@@ -1,0 +1,176 @@
+<div class="d-flex flex-column min-vh-100 fs-16">
+  <header class="header-main bg-white fixed-top">
+    <div class="navbar">
+      <div class="container navbar-expand">
+        <div class="navbar-brand cursor-pointer">
+          <img class="img-fluid" src="{{ utilityService.getLogoLink }}/customer-logo.svg">
+        </div>
+        <ul class="navbar-nav">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle cursor-pointer c-black" data-toggle="dropdown" *ngIf="currentLanguage">
+              {{ currentLanguage }}
+            </a>
+            <div class="dropdown-menu dropdown-menu-right">
+              <a
+                class="dropdown-item cursor-pointer"
+                *ngFor="let lang of missionLanguage || []; let i = index"
+                (click)="languageSelection(lang.name)"
+              >
+                {{ lang?.description }}
+              </a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <div class="main-container clearfix">
+    <section class="container py-15 py-md-30">
+      <div class="row justify-content-center">
+        <div class="col-12 col-sm-10 col-md-9 col-lg-7 col-xl-6">
+          <div id="flipCard" class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front form-card px-md-50 py-md-40">
+                <h1 class="fs-21 fs-sm-24 mb-30">{{ 'login.headerLabel.label1' | translate }}</h1>
+                <form class="mat-label-white" [formGroup]="loginForm" (ngSubmit)="login()">
+                  <div class="form-group" [ngClass]="{ 'form-error': loginForm.get('employeeName').invalid && loginFormAttempt }">
+                    <div>{{ 'login.formLabel.label1' | translate }}</div>
+                    <mat-error
+                      class="c-brand-error"
+                      *ngIf="utilityService.hasError(loginForm, 'employeeName', loginFormAttempt, 'required')"
+                    >
+                      {{ 'boCommonSections.messages.requiredMessages.message1' | translate }}
+                    </mat-error>
+                    <mat-error
+                      class="c-brand-error"
+                      *ngIf="utilityService.hasError(loginForm, 'employeeName', loginFormAttempt, 'pattern')"
+                    >
+                      {{ 'boCommonSections.messages.patternMessages.message2' | translate }}
+                    </mat-error>
+                    <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                      <input type="text" class="text-uppercase" matInput formControlName="employeeName" autocomplete="off" appUppercase />
+                    </mat-form-field>
+                  </div>
+                  <div class="form-group" [ngClass]="{ 'form-error': loginForm.get('password').invalid && loginFormAttempt }">
+                    <div>{{ 'login.formLabel.label2' | translate }}</div>
+                    <mat-error class="c-brand-error" *ngIf="utilityService.hasError(loginForm, 'password', loginFormAttempt, 'required')">
+                      {{ 'boCommonSections.messages.requiredMessages.message1' | translate }}</mat-error
+                    >
+                    <mat-error class="c-brand-error" *ngIf="utilityService.hasError(loginForm, 'password', loginFormAttempt, 'pattern')">
+                      {{ 'boCommonSections.messages.patternMessages.message3' | translate }}</mat-error
+                    >
+                    <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                      <input [type]="passwordToogle ? 'text' : 'password'" matInput autocomplete="off" formControlName="password" />
+                      <mat-icon matSuffix class="cursor-pointer visibility-icon" (click)="passwordToogle = !passwordToogle">
+                        {{ passwordToogle ? 'visibility_off' : 'visibility' }}</mat-icon
+                      >
+                    </mat-form-field>
+                  </div>
+                  <div class="row align-items-end mb-25">
+                    <div class="col-12 col-sm">
+                      <div
+                        class="form-group mb-10 mb-sm-0"
+                        [ngClass]="{ 'form-error': loginForm.get('captcha').invalid && loginFormAttempt }"
+                      >
+                        <mat-error
+                          class="c-brand-error"
+                          *ngIf="utilityService.hasError(loginForm, 'captcha', loginFormAttempt, 'required')"
+                        >
+                          {{ 'boCommonSections.messages.requiredMessages.message1' | translate }}</mat-error
+                        >
+                        <mat-checkbox
+                          class="mat-checkbox-brand"
+                          [checked]="loginForm?.controls['captcha']?.value"
+                          (change)="captchaTokenGenerate($event, 'login')"
+                        >
+                          {{ 'boCommonSections.formLabel.label1' | translate }}</mat-checkbox
+                        >
+                      </div>
+                    </div>
+                    <div class="col-12 col-sm-auto text-sm-right">
+                      <a *ngIf="!onRequest" class="c-brand-orange cursor-pointer" (click)="flipCard()"
+                        >{{ 'login.buttons.button2' | translate }}?</a
+                      >
+                    </div>
+                  </div>
+                  <button [disabled]="onRequest" type="submit" mat-raised-button class="btn mat-btn-lg btn-block btn-brand-orange">
+                    {{ 'login.buttons.button1' | translate }}
+                    <div *ngIf="onRequest" class="pull-right spinner-border text-info"></div>
+                  </button>
+                </form>
+              </div>
+              <div class="flip-card-back form-card px-md-50 py-md-40">
+                <h1 class="fs-21 fs-sm-24 mb-30">{{ 'forgotPassword.headerLabel.label1' | translate }}</h1>
+                <form class="mat-label-white" [formGroup]="forgotForm" (ngSubmit)="forgot()" autocomplete="off">
+                  <div class="form-group" [ngClass]="{ 'form-error': forgotFormAttempt && forgotForm.get('employeeName').invalid }">
+                    <div>{{ 'forgotPassword.formLabel.label1' | translate }}</div>
+                    <mat-error
+                      class="c-brand-error"
+                      *ngIf="utilityService.hasError(forgotForm, 'employeeName', forgotFormAttempt, 'required')"
+                    >
+                      {{ 'boCommonSections.messages.requiredMessages.message1' | translate }}
+                    </mat-error>
+                    <mat-error
+                      class="c-brand-error"
+                      *ngIf="utilityService.hasError(forgotForm, 'employeeName', forgotFormAttempt, 'pattern')"
+                    >
+                      {{ 'boCommonSections.messages.patternMessages.message2' | translate }}
+                    </mat-error>
+                    <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                      <input type="text" matInput formControlName="employeeName" class="text-uppercase" appUppercase />
+                    </mat-form-field>
+                  </div>
+
+                  <div class="form-group" [ngClass]="{ 'form-error': forgotFormAttempt && forgotForm.get('email').invalid }">
+                    <div>{{ 'forgotPassword.formLabel.label2' | translate }}</div>
+                    <mat-error class="c-brand-error" *ngIf="utilityService.hasError(forgotForm, 'email', forgotFormAttempt, 'required')">
+                      {{ 'boCommonSections.messages.requiredMessages.message1' | translate }}
+                    </mat-error>
+                    <mat-error class="c-brand-error" *ngIf="utilityService.hasError(forgotForm, 'email', forgotFormAttempt, 'pattern')">
+                      {{ 'boCommonSections.messages.patternMessages.message1' | translate }}
+                    </mat-error>
+                    <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                      <input type="text" matInput formControlName="email" />
+                    </mat-form-field>
+                  </div>
+                  <div class="row align-items-end mb-25">
+                    <div class="col-12 col-sm">
+                      <div
+                        class="form-group mb-10 mb-sm-0"
+                        [ngClass]="{ 'form-error': forgotFormAttempt && forgotForm.get('captcha').invalid }"
+                      >
+                        <mat-error
+                          class="c-brand-error"
+                          *ngIf="utilityService.hasError(forgotForm, 'captcha', forgotFormAttempt, 'required')"
+                        >
+                          {{ 'boCommonSections.messages.requiredMessages.message1' | translate }}
+                        </mat-error>
+                        <mat-checkbox
+                          class="mat-checkbox-brand"
+                          [checked]="forgotForm.controls['captcha']?.value"
+                          (change)="captchaTokenGenerate($event, 'forgot')"
+                        >
+                          {{ 'boCommonSections.formLabel.label1' | translate }}
+                        </mat-checkbox>
+                      </div>
+                    </div>
+                    <div class="col-12 col-sm-auto text-sm-right mt-15 mt-sm-0">
+                      <a *ngIf="!onRequest" class="c-brand-orange cursor-pointer" (click)="flipCard()">
+                        {{ 'forgotPassword.buttons.button1' | translate }}
+                      </a>
+                    </div>
+                  </div>
+                  <button [disabled]="onRequest" type="submit" mat-raised-button class="btn mat-btn-lg btn-block btn-brand-orange mb-15">
+                    {{ 'boCommonSections.buttons.button1' | translate }}
+                    <div *ngIf="onRequest" class="pull-right spinner-border text-info"></div>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <footer class="footer-bottom mt-auto"></footer>
+</div>

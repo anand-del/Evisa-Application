@@ -1,0 +1,7 @@
+## RUN TEST CASES USING FOLLOWING COMMAND
+
+//Run test cases for specific mission and for specific role
+npm run test -- {Client} {role}
+ eg - npm run test -- vnm OCSupervisor
+//Simillary for mofa role
+ eg - npm run test -- vnm MOFA

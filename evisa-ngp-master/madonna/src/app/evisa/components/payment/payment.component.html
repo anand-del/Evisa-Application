@@ -1,0 +1,81 @@
+<div class="sidenav-right">
+  <div class="sidenav-right-inner vh-100">
+    <!-- sidenav-right-header start from here -->
+    <div class="sidenav-right-header">
+      <div class="row align-items-center">
+        <div class="col">
+          <h4>{{ dataretrieveAPI['name'] }}</h4>
+        </div>
+        <div class="ml-auto mr-15">
+            <button 
+              class="mat-focus-indicator btn btn-block btn-brand-orange mat-raised-button mat-button-base"
+              (click)="downloadFile('xlsx')" [disabled]="(!dataSource?.length)? true:false">
+                {{ 'report.buttons.button2' | translate}}
+            </button>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <infinite-scroll class="table-responsive">
+        <table mat-table matSort [dataSource]="dataSource" class="ff-400 w-100" [style.width]="'165%'"
+          (matSortChange)="sortData($event)">
+          <ng-container matColumnDef="{{ column }}" *ngFor="let column of columnsToDisplay; let ind = index">
+            <th class="left-sticky bg-light" mat-sort-header="{{ column }}" mat-header-cell *matHeaderCellDef>
+              {{ column | uppercase }}
+            </th>
+            <td class="left-sticky" *matCellDef="let element; let i = index">
+              <span *ngIf="['Payment Date', 'Action', 'Transaction Number'].includes(column); else valuesCell">
+                <button
+                 *ngIf="column == 'Action'; else dateFilter"
+                  class="mat-focus-indicator btn btn-block btn-brand-orange mat-raised-button mat-button-base"
+                  (click)="callPushPayment(element['sessionID'], i)" [disabled]="(element.isCompleted)? true:false">
+                  {{ 'boCommonSections.buttons.button7' | translate }}
+                </button>
+                
+              </span>
+
+              <ng-template #dateFilter>
+                <div *ngIf="column == 'Payment Date'; else inputField">
+                  <mat-form-field
+                    class="mat-form-field-outline-datepicker-brand mat-datepicker-brand-md">
+                    <input matInput [ngxMatDatetimePicker]="picker" (dateChange)="validateFields(i, 'dateValue')"
+                      [(ngModel)]="element.dateValue" [disabled]="(element.isCompleted)? true:false">
+                    <mat-datepicker-toggle matSuffix [for]="$any(picker)"></mat-datepicker-toggle>
+                    <ngx-mat-datetime-picker #picker [showSeconds]="true"></ngx-mat-datetime-picker>                  
+                  </mat-form-field>                
+                  <mat-error class="mt-3" *ngIf="element.invalid.includes('dateValue')">
+                    {{ 'boCommonSections.messages.errorMessages.message12' | translate }}
+                  </mat-error>
+                </div>
+              </ng-template>
+
+              <ng-template #inputField>
+                <mat-form-field 
+                  class="mat-form-field-outline-datepicker-brand mat-datepicker-brand-md">
+                  <input matInput (input)="validateFields(i, 'trnNumberValue', 'alphanumeric')" [(ngModel)]="element.trnNumberValue" maxlength="15" [disabled]="(element.isCompleted)? true:false">
+                </mat-form-field>
+                <mat-error class="mt-3" *ngIf="element.invalid.includes('trnNumberValue')">
+                  {{ 'boCommonSections.messages.errorMessages.message13' | translate }}
+                </mat-error>
+              </ng-template>
+              
+
+              <ng-template #valuesCell>
+                <span>
+                  {{ utilityService.ifDate(element[column]) ? (element[column] | date: 'dd/MM/yyyy,h:mm a':'UTC') :
+                  element[column] }}
+                </span>
+              </ng-template>
+            </td>
+          </ng-container>
+          <tr mat-header-row *matHeaderRowDef="columnsToDisplay; sticky: true"></tr>
+          <tr mat-row *matRowDef="let row; let odd = odd; columns: columnsToDisplay" [ngClass]="{ '': odd }"
+            class="example-element-row cursor-pointer"></tr>
+        </table>
+      </infinite-scroll>
+      <div class="p-10 bg-light c-black text-center rounded-5" *ngIf="!dataSource?.length && !httpReq">
+        {{ 'boCommonSections.messages.successMessages.message2' | translate }}
+      </div>
+    </div>
+  </div>
+</div>

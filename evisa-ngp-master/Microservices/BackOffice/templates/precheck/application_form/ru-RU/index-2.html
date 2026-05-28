@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Schengen Visa Application Form</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @font-face {
+      font-family: customFont;
+      src: url(assets/fonts/times-new-roman.ttf)
+    }
+
+    @page {
+      size: 8in 11.50in;
+      margin: 15mm 10mm;
+    }
+
+    @page: first {
+      margin: 0cm;
+    }
+
+    @page: last {
+             margin: 5cm;
+           }
+
+    @page: left {
+             margin: 2cm 1.5cm 2cm 2cm;
+           }
+
+    @page: right {
+             margin: 2cm 2cm 2cm 1.5cm;
+           }
+
+    html {
+      zoom: 0.0;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #ccc;
+      margin: 0.5%;
+      color: #031b30;
+      font-family: customFont;
+      font-size: 11px;
+      line-height: 12px;
+    }
+
+    .A4 {
+      position: relative;
+      margin: 0 auto;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      min-height: 99vh;
+      max-width: 750px;
+      background-color: #ffffff;
+    }
+
+    .fw-bold {
+      font-weight: bold !important;
+    }
+
+    .text-left {
+      text-align: left !important;
+    }
+
+    .text-center {
+      text-align: center !important;
+    }
+
+    .text-right {
+      text-align: right !important;
+    }
+
+    .p-0 {
+      padding: 0 !important;
+    }
+
+    .mb-5 {
+      margin-bottom: 5px !important;
+    }
+
+    .mb-10 {
+      margin-bottom: 10px !important;
+    }
+
+    .mb-15 {
+      margin-bottom: 15px !important;
+    }
+
+    .mb-20 {
+      margin-bottom: 20px !important;
+    }
+
+    table {
+      width: 100%;
+      max-width: 100%;
+      border: 0;
+      border-collapse: collapse;
+    }
+
+    table tbody tr>td {
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td {
+      border: 1px solid #000000;
+      padding: 5px;
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td>table {
+      margin: -1px -1px -1px -1px;
+      width: calc(100% + 2px);
+      max-width: calc(100% + 2px);
+    }
+
+    .col-w {
+      width: 60px;
+    }
+
+    .num-padding {
+      position: relative;
+      padding-left: 18px !important;
+    }
+
+    .num-padding.num-padding-2 {
+      padding-left: 25px !important;
+    }
+
+    .num-padding.num-padding-3 {
+      padding-left: 30px !important;
+    }
+
+    .num-padding .numbers {
+      position: absolute;
+      left: 6px
+    }
+
+    .list-square {
+      list-style-type: none;
+      padding-left: 16px;
+      margin-top: 0;
+    }
+
+    .list-square li {
+      position: relative;
+    }
+
+    .list-square li:first-child {
+      margin-top: 0;
+    }
+
+    .list-square li::before {
+      content: '';
+      position: absolute;
+      left: -16px;
+      top: 1px;
+      width: 12px;
+      height: 12px;
+      border: 1px solid #000000;
+    }
+
+    .list-square li.active::after {
+      content: '\2713';
+      position: absolute;
+      left: -14px;
+      top: 1px;
+      font-weight: bold;
+    }
+
+    .list-square li {
+      margin: 5px 0;
+    }
+
+    .list-square.list-square-inline li {
+      display: inline-block;
+      margin: 0 25px 5px 0;
+    }
+
+    .test {
+      display: inline-block;
+      margin: 0 25px 5px 0;
+    }
+
+    .brd-bottom-none {
+      border-bottom: none !important;
+    }
+
+    .brd-bottom-1 {
+      border-bottom: 1px solid #000000 !important;
+    }
+
+    .brd-dotted {
+      border-bottom: 1px dotted #000000;
+    }
+
+    .border-none {
+      border: none !important;
+    }
+
+    .vh-100 {
+      height: 100vh;
+    }
+
+    .bottom-line {
+      margin-top: auto;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+<div class="A4">
+  <table>
+    <tr>
+      <td>
+        <table class="table-bordered">
+          <tr>
+            <td class="p-0">
+              <table>
+                <tr>
+                  <td class="num-padding num-padding-2">
+                    <span class="numbers">13.</span><span class="fw-bold">Číslo cestovního dokladu</span><br>Номер проездного документа
+                    <div>{{ passportNumber }}</div>
+                  </td>
+                  <td class="num-padding num-padding-2">
+                    <span class="numbers">14.</span><span class="fw-bold">Datum vydání:</span><br>Дата выдачи:
+                    <div>{{ dateOfIssue }}</div>
+                  </td>
+                  <td class="num-padding num-padding-2">
+                    <span class="numbers">15.</span><span class="fw-bold">Platnost do: </span><br>Действителен до:
+                    <div>{{ validUntil }}</div>
+                  </td>
+                  <td class="num-padding num-padding-2">
+                    <span class="numbers">16.</span><span class="fw-bold">Vydal(a) (země):</span><br>Кем выдан (страна):
+                    <div>{{ issuedByCountry }}</div>
+                  </td>
+                </tr>
+              </table>
+              <table>
+                <tr>
+                  <td class="num-padding num-padding-2">
+                    <span class="numbers">17.</span><span class="fw-bold">V příslušných případech osobní údaje rodinného příslušníka, který je občanem EU, EHP nebo
+                      Švýcarska</span>/Персональные данные члена семьи, являющегося гражданином ЕС, ЕЭЗ или Швейцарии (если такой имеется):
+                  </td>
+                </tr>
+              </table>
+              <table>
+                <tr>
+                  <td>
+                    <span class="fw-bold">Příjmení:</span> Фамилия:<span>{{ familyEUMemberSurName }}</span>
+                  </td>
+                  <td>
+                    <span class="fw-bold">Jméno (jména): </span> Имя/имена:<span>{{ familyEUMemberFirstName }}</span>
+                  </td>
+                </tr>
+              </table>
+              <table>
+                <tr>
+                  <td>
+                    <span class="fw-bold">Datum narození (den-měsíc-rok):</span><br>Дата рождения (день-месяц-год):
+                    <div>{{ familyEUMemberDateOfBirth }}</div>
+                  </td>
+                  <td>
+                    <span class="fw-bold">Státní příslušnost:</span><br>Гражданство:
+                    <div>{{ familyEUMemberNationality }}</div>
+                  </td>
+                  <td>
+                    <span class="fw-bold">Číslo cestovního dokladu nebo průkazu totožnosti</span><br>/ Номер проездного документа или удостоверения личности:
+                    <div>{{ familyEUMemberTravelDocumentNo }}</div>
+                  </td>
+                </tr>
+              </table>
+              <table>
+                <tr>
+                  <td class="num-padding num-padding-2">
+                    <div class="mb-15">
+                      <span class="numbers">18.</span><span class="fw-bold">V příslušných případech příbuzenský vztah k občanu EU, EHP nebo Švýcarska </span> <br> Родстенная связь с гражданином ЕС, ЕЭП или Швейцарии:
+                    </div>
+                    <ol class="list-square list-square-inline" style="margin-bottom: 0;">
+                      {{#ifCond relationshipWithFamilyEUMember 'Spouse' }}<li class="active"><span class="fw-bold">manžel(ka)</span><br>супруг(а)</li>{{else}}<li><span class="fw-bold">manžel(ka)</span><br>супруг(а)</li>{{/ifCond}}
+                      {{#ifCond relationshipWithFamilyEUMember 'Child' }}<li class="active"><span class="fw-bold">dítě</span><br>ребенок(а)</li>{{else}}<li><span class="fw-bold">dítě </span><br>ребенок</li>{{/ifCond}}
+                      {{#ifCond relationshipWithFamilyEUMember 'Grandchild' }}<li class="active"><span class="fw-bold">vnuk/vnučka</span><br>внук(-чка)</li>{{else}}<li><span class="fw-bold">vnuk/vnučka</span><br>внук(-чка)</li>{{/ifCond}}
+                      {{#ifCond relationshipWithFamilyEUMember 'Dependent Ascendant' }}<li class="active"><span class="fw-bold">závislý předek v přímé linii</span><br>экономически зависимый родственник по восходящей линии</li>{{else}}<li><span class="fw-bold">závislý předek v přímé linii</span><br>экономически зависимый родственник по восходящей линии  </li>{{/ifCond}}
+                      {{#ifCond relationshipWithFamilyEUMember 'Registered Partnership' }}<li class="active"><span class="fw-bold">registrovaný partner/registrovaná partnerka</span><br>зарегистрированный партнер</li>{{else}}<li><span class="fw-bold">registrovaný partner/registrovaná partnerka</span><br>зарегистрированный партнер</li>{{/ifCond}}
+                      {{#ifCond relationshipWithFamilyEUMember 'Others' }}<li><span class="fw-bold">jiné</span><br>иное</li>{{else}}<li class="active"><span class="fw-bold">jiné</span><br>иное</li>{{/ifCond}}
+                    </ol>
+                  </td>
+                </tr>
+              </table>
+              <table>
+                <tr>
+                  <td class="num-padding num-padding-2">
+                    <span class="numbers">19.</span><span class="fw-bold">Adresa bydliště a e-mailová adresa žadatele</span><br>Домашний адрес и адрес электронной почты заявителя:
+                    <div>{{ applicantAddress }} {{ email }}</div>
+                  </td>
+                  <td>
+                    <span class="fw-bold">Telefonní číslo:</span><br>Номер телефона:
+                    <div>{{ isdCode }} {{ mobile }}</div>
+                  </td>
+                </tr>
+              </table>
+              <table>
+                <tr>
+                  <td class="num-padding num-padding-2 brd-bottom-none">
+                    <div class="mb-15">
+                      <span class="numbers">20.</span>
+                      <span class="fw-bold">Bydliště v jiné zemi, než je země, jejímž je žadatel vsoučasné době státním příslušníkem:</span>
+                      <div>Страна проживания, если не является страной гражданства:</div>
+                    </div>
+                    <ol class="list-square list-square-inline" style="margin-bottom: 0;">
+                      {{#ifCond otherCountryResidence 'false'}}
+                      <li><span class="fw-bold">Ne </span><br> Нет</li>
+                      {{else}}
+                      <li><span class="fw-bold">Ne </span><br> Нет</li>
+                      {{/ifCond}}
+                      {{#ifCond otherCountryResidence 'true'}}
+                      <li>
+                        <div style="display: inline-block;">
+                          <span class="fw-bold">Ano</span> <br> Да
+                        </div>
+                        <div style="display: inline-block; margin-left: 15px;">
+                          <span class="fw-bold"> Povolení k pobytu nebo jiný odpovídající doklad č.</span><br>
+                          <span>Вид на жительство или равноценный документ №</span>
+                        </div>
+                        <div style="display: inline-block;">
+                          {{#if residencePermitNoValidUntil}}
+                          <span class="brd-dotted">{{ residencePermitNo }}</span><br><br>
+                          {{else}}
+                          <span class="brd-dotted">&nbsp;&nbsp;&nbsp;</span><br><br>
+                          {{/if}}
+                        </div>
+                        <div style="display: inline-block;">
+                          <span class="fw-bold">Platnost do</span><br>
+                          <span>Действителен до</span>
+                        </div>
+                        <div style="display: inline-block;">
+                          <span class="brd-dotted">{{ residencePermitNoValidUntil }}</span><br><br>
+                        </div>
+                      </li>
+                      {{else}}
+                      <li>
+                        <div style="display: inline-block;">
+                          <span class="fw-bold">Ano</span> <br> Да
+                        </div>
+                        <div style="display: inline-block; margin-left: 15px;">
+                          <span class="fw-bold"> Povolení k pobytu nebo jiný odpovídající doklad č.</span><br>
+                          <span>Вид на жительство или равноценный документ №</span>
+                        </div>
+                        <div style="display: inline-block;">
+                          <span class="brd-dotted">&nbsp;&nbsp;&nbsp;</span><br><br>
+                        </div>
+                        <div style="display: inline-block;">
+                          <span class="fw-bold">Platnost do</span><br>
+                          <span>Действителен до</span>
+                        </div>
+                        <div style="display: inline-block;">
+                          <span class="brd-dotted">&nbsp;&nbsp;&nbsp;</span><br><br>
+                        </div>
+                      </li>
+                      {{/ifCond}}
+                    </ol>
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td rowspan="2" class="col-w"></td>
+          </tr>
+          <tr>
+            <td class="p-0">
+              <table>
+                <tbody>
+                <tr>
+                  <td class="num-padding num-padding-3 p-0">
+                    <table>
+                      <tr>
+                        <td class="border-none" style="width: 260px;">
+                          <span class="numbers">*21.</span>
+                          <span class="fw-bold">Současné zaměstnání:</span><br>
+                          <span>Профессиональная деятельность в настоящее время:</span>
+                        </td>
+                        <td class="border-none">{{ currentOccupation }}</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="num-padding num-padding-3">
+                    <span class="numbers">*22.</span><span class="fw-bold">Zaměstnavatel, jeho adresa a telefonní číslo. U studentů název a adresa vzdělávací instituce:
+                      </span><br>Работодатель(-ли): адрес и телефон  работодателя. Для студентов,школьников – название и адрес учебного заведения:<span>{{ employerName }} {{ employerAddress }} {{ employerMobile }}</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="num-padding num-padding-2">
+                    <div class="mb-15">
+                      <span class="numbers">23.</span><span class="fw-bold">Účel(y) cesty:</span> Цель (и) поездки:
+                    </div>
+                    <ol class="list-square list-square-inline" style="margin-bottom: 0; word-break: break-all;">
+                      {{#ifCond purposeOfVisit 'Tourism' }}<li class="active"><span class="fw-bold">turistika</span><br>деловая</li>{{else}}<li><span class="fw-bold">turistika</span><br>деловая</li>{{/ifCond}}
+                      {{#ifCond purposeOfVisit 'Business' }}<li class="active"><span class="fw-bold">obchod</span><br>туризм</li>{{else}}<li><span class="fw-bold">obchod</span><br>туризм</li>{{/ifCond}}
+                      {{#ifCond purposeOfVisit 'Visiting family or friends' }}<li class="active"><span class="fw-bold">návštěva rodiny nebo přátel</span><br>посещение родственников или друзей</li>{{else}}<li><span class="fw-bold">návštěva rodiny nebo přátel</span><br>посещение родственников или друзей</li>{{/ifCond}}
+                      {{#ifCond purposeOfVisit 'Cultural' }}<li class="active"><span class="fw-bold">kultura</span><br>культура</li>{{else}}<li><span class="fw-bold">kultura</span><br>культура</li>{{/ifCond}}
+                      {{#ifCond purposeOfVisit 'Sports' }}<li class="active"><span class="fw-bold">sport</span><br>спорт</li>{{else}}<li><span class="fw-bold">sport</span><br>спорт</li>{{/ifCond}}
+                      {{#ifCond purposeOfVisit 'Official visit' }}<li class="active"><span class="fw-bold">oficiální návštěva</span><br>официальная</li>{{else}}<li><span class="fw-bold">oficiální návštěva</span><br>официальная</li>{{/ifCond}}
+                      {{#ifCond purposeOfVisit 'Medical reasons' }}<li class="active"><span class="fw-bold">zdravotní důvody</span><br>лечение</li>{{else}}<li><span class="fw-bold">zdravotní důvody</span><br>лечение</li>{{/ifCond}}
+                      {{#ifCond purposeOfVisit 'Study' }}<li class="active"><span class="fw-bold">studium</span><br>учеба</li>{{else}}<li><span class="fw-bold">studium</span><br>учеба</li>{{/ifCond}}
+                      {{#ifCond purposeOfVisit 'Airport transit' }}<li class="active"><span class="fw-bold">letištní průjezd</span><br>транзитный перелет</li>{{else}}<li><span class="fw-bold">letištní průjezd</span><br>транзитный перелет</li>{{/ifCond}}
+                      {{#includes purposeOfVisit "%7B%22data%22%3A%5B%22Tourism%22%2C%22Business%22%2C%22Visiting%20family%20or%20friends%22%2C%22Cultural%22%2C%22Sports%22%2C%22Official%20visit%22%2C%22Medical%20reasons%22%2C%22Study%22%2C%22Airport%20transit%22%5D%7D" }}<li><span class="fw-bold">jiné (prosím upřesněte):</span><br>иная (указать):</li>{{else}}<li class="active"><span class="fw-bold">jiné (prosím upřesněte):</span><br>иная (указать): {{ otherPurposeOfVisit }}</li>{{/includes}}
+                    </ol>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="num-padding num-padding-3">
+                    <span class="numbers">*24.</span>
+                    <span class="fw-bold">Další informace týkající se účelu pobytu:</span> &nbsp;&nbsp;
+                    <span>Дополнительные сведения о цели поездки:</span>
+                    <br>
+                    <span>{{ additionalInfoOfStayPurpose }}</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="p-0">
+                    <table>
+                      <tr>
+                        <td class="num-padding num-padding-2" width="50%">
+                          <span class="numbers">25.</span>
+                          <span class="fw-bold">Hlavní cílový členský stát (a případné další cílové členské státy): </span>
+                          <span>Страна оснoвного  пребывания (и иные страны  пребывания, если имеются):</span>
+                          <br>
+                          <span>{{ stateOfDestination }}</span>
+                        </td>
+                        <td class="num-padding num-padding-2">
+                          <span class="numbers">26.</span>
+                          <span class="fw-bold">Členský stát prvního vstupu</span>
+                          <span>/Страна первого въезда</span>
+                          <br>
+                          <span>{{ stateOfFirstEntry }}</span>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="num-padding num-padding-2 brd-bottom-none">
+                    <div class="mb-15">
+                      <span class="numbers">27.</span><span class="fw-bold">Počet požadovaných vstupů:</span>Виза запрашивается для:
+                    </div>
+                    <ol class="list-square list-square-inline">
+                      {{#ifCond noOfEntries 'Single Entry' }}<li class="active"><span class="fw-bold">jeden vstup</span><br>однократного въезда </li>{{else}}<li><span class="fw-bold">jeden vstup</span><br>однократного въезда</li>{{/ifCond}}
+                      {{#ifCond noOfEntries 'Two Entries' }}<li class="active"><span class="fw-bold">dva vstupy</span><br>двукратного въезда </li>{{else}}<li><span class="fw-bold">dva vstupy </span><br>двукратного въезда </li>{{/ifCond}}
+                      {{#ifCond noOfEntries 'Multiple Entries' }}<li class="active"><span class="fw-bold">více vstupů</span><br>многократного въезда</li>{{else}}<li>více vstupů</span><br>многократного въезда</li>{{/ifCond}}
+                    </ol>
+                    <div class="mb-15">
+                      <span class="fw-bold">Předpokládané datum příjezdu do schengenského prostoru při prvním předpokládaném pobytu:</span><br>
+                      <span>Предполагаемая дата въезда во время первой предполагаемой поездки в шенгенскую зону:</span><br>
+                      <span>{{ arrivalDate }}</span>
+                    </div>
+                    <div>
+                      <span class="fw-bold">Předpokládané datum odjezdu ze schengenského prostoru po prvním předpokládaném pobytu: </span><br>
+                      <span>Предполагаемая дата выезда из шенгенской зоны после первой предполагаемой поездки :</span><br>
+                      <span>{{ departureDate }}</span>
+                    </div>
+                  </td>
+                </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <div class="bottom-line">
+    <div class="brd-bottom-1" style="padding: 10px 0;">
+    </div>
+    <div class="text-right">2</div>
+  </div>
+</div>
+</body>
+
+</html>

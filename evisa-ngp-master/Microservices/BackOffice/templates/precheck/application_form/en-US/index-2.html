@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Schengen Visa Application Form</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @font-face {
+      font-family: customFont;
+      src: url(assets/fonts/times-new-roman.ttf)
+    }
+
+    @page {
+        size: 8in 11.50in;
+        margin: 15mm 10mm;
+    }
+
+    @page: first {
+        margin: 0cm;
+    }
+
+    @page: last {
+        margin: 5cm;
+    }
+
+    @page: left {
+        margin: 2cm 1.5cm 2cm 2cm;
+    }
+
+    @page: right {
+        margin: 2cm 2cm 2cm 1.5cm;
+    }
+
+    html {
+      zoom: 0.0;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #ccc;
+      margin: 0.5%;
+      color: #031b30;
+      font-family: customFont;
+      font-size: 12px;
+      line-height: 12px;
+    }
+
+    .A4 {
+      position: relative;
+      margin: 0 auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      min-height: 99vh;
+      max-width: 750px;
+      background-color: #ffffff;
+    }
+
+    .fw-bold {
+      font-weight: bold !important;
+    }
+
+    .text-left {
+      text-align: left !important;
+    }
+
+    .text-center {
+      text-align: center !important;
+    }
+
+    .text-right {
+      text-align: right !important;
+    }
+
+    .p-0 {
+      padding: 0 !important;
+    }
+
+    .mb-5 {
+      margin-bottom: 5px !important;
+    }
+
+    .mb-10 {
+      margin-bottom: 10px !important;
+    }
+
+    .mb-15 {
+      margin-bottom: 15px !important;
+    }
+
+    .mb-20 {
+      margin-bottom: 20px !important;
+    }
+
+    table {
+      width: 100%;
+      max-width: 100%;
+      border: 0;
+      border-collapse: collapse;
+    }
+
+    table tbody tr>td {
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td {
+      border: 1px solid #000000;
+      padding: 8px;
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td>table {
+      margin: -1px -1px -1px -1px;
+      width: calc(100% + 2px);
+      max-width: calc(100% + 2px);
+    }
+
+    .col-w {
+      width: 120px;
+    }
+
+    .num-padding {
+      position: relative;
+      padding-left: 18px !important;
+    }
+
+    .num-padding.num-padding-2 {
+      padding-left: 25px !important;
+    }
+
+    .num-padding.num-padding-3 {
+      padding-left: 30px !important;
+    }
+
+    .num-padding .numbers {
+      position: absolute;
+      left: 6px
+    }
+
+    .list-square {
+      list-style-type: none;
+      padding-left: 16px;
+      margin-top: 0;
+    }
+
+    .list-square li {
+      position: relative;
+    }
+
+    .list-square li:first-child {
+      margin-top: 0;
+    }
+
+    .list-square li::before {
+      content: '';
+      position: absolute;
+      left: -16px;
+      top: 1px;
+      width: 12px;
+      height: 12px;
+      border: 1px solid #000000;
+    }
+
+    .list-square li.active::after {
+      content: '\2713';
+      position: absolute;
+      left: -15px;
+      top: 0px;
+      font-weight: bold;
+    }
+
+    .list-square li {
+      margin: 5px 0;
+    }
+
+    .list-square.list-square-inline li {
+      display: inline-block;
+      margin: 0 25px 5px 0;
+    }
+
+    .brd-bottom-none {
+      border-bottom: none !important;
+    }
+
+    .brd-bottom-1 {
+      border-bottom: 1px solid #000000 !important;
+    }
+
+    .brd-dotted {
+      border-bottom: 1px dotted #000000;
+    }
+
+    .vh-100 {
+      height: 100vh;
+    }
+
+    .bottom-line {
+      margin-top: auto;
+      padding-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="A4">
+    <table>
+      <tr>
+        <td>
+          <table class="table-bordered">
+            <tr>
+              <td class="p-0">
+                <table>
+                  <tr>
+                    <td class="num-padding num-padding-2">
+                      <span class="numbers">13.</span>Number of travel document:
+                      <div>{{ passportNumber }}</div>
+                    </td>
+                    <td class="num-padding num-padding-2">
+                      <span class="numbers">14.</span>Date of issue:
+                      <div>{{ dateOfIssue }}</div>
+                    </td>
+                    <td class="num-padding num-padding-2">
+                      <span class="numbers">15.</span>Valid until:
+                      <div>{{ validUntil }}</div>
+                    </td>
+                    <td class="num-padding num-padding-2">
+                      <span class="numbers">16.</span>Issued by (country):
+                      <div>{{ issuedByCountry }}</div>
+                    </td>
+                  </tr>
+                </table>
+                <table>
+                  <tr>
+                    <td class="num-padding num-padding-2">
+                      <span class="numbers">17.</span>Personal data of the family member who is an EU, EEA or CH citizen if
+                      applicable
+                    </td>
+                  </tr>
+                </table>
+                <table>
+                  <tr>
+                    <td>
+                      Surname (Family name): <span>{{ familyEUMemberSurName }}</span>
+                    </td>
+                    <td>
+                      First name(s) (Given name(s)): <span>{{ familyEUMemberFirstName }}</span>
+                    </td>
+                  </tr>
+                </table>
+                <table>
+                  <tr>
+                    <td>
+                      Date of birth (day-month-year):
+                      <div>{{ familyEUMemberDateOfBirth }}</div>
+                    </td>
+                    <td>
+                      Nationality:
+                      <div>{{ familyEUMemberNationality }}</div>
+                    </td>
+                    <td>
+                      Number of travel document or ID card:
+                      <div>{{ familyEUMemberTravelDocumentNo }}</div>
+                    </td>
+                  </tr>
+                </table>
+                <table>
+                  <tr>
+                    <td class="num-padding num-padding-2">
+                      <div class="mb-15">
+                        <span class="numbers">18.</span>Family relationship with an EU, EEA or CH citizen if applicable:
+                      </div>
+                      <ol class="list-square list-square-inline" style="margin-bottom: 0;">
+                        {{#ifCond relationshipWithFamilyEUMember 'Spouse' }}<li class="active">Spouse</li>{{else}}<li>Spouse</li>{{/ifCond}}
+                        {{#ifCond relationshipWithFamilyEUMember 'Child' }}<li class="active">Child</li>{{else}}<li>Child</li>{{/ifCond}}
+                        {{#ifCond relationshipWithFamilyEUMember 'Grandchild' }}<li class="active">Grandchild</li>{{else}}<li>Grandchild</li>{{/ifCond}}
+                        {{#ifCond relationshipWithFamilyEUMember 'Dependent Ascendant' }}<li class="active">Dependent Ascendant</li>{{else}}<li>Dependent Ascendant</li>{{/ifCond}}
+                        {{#ifCond relationshipWithFamilyEUMember 'Registered Partnership' }}<li class="active">Registered Partnership</li>{{else}}<li>Registered Partnership</li>{{/ifCond}}
+                        {{#ifCond relationshipWithFamilyEUMember 'Others' }}<li>other:</li>{{else}}<li class="active">other:</li>{{/ifCond}}
+                      </ol>
+                    </td>
+                  </tr>
+                </table>
+                <table>
+                  <tr>
+                    <td class="num-padding num-padding-2">
+                      <span class="numbers">19.</span>Applicant's home address and e-mail address:
+                      <div>{{ applicantAddress }} {{ email }}</div>
+                    </td>
+                    <td>
+                      Tel:
+                      <div>{{ isdCode }} {{ mobile }}</div>
+                    </td>
+                  </tr>
+                </table>
+                <table>
+                  <tr>
+                    <td class="num-padding num-padding-2 brd-bottom-none">
+                      <div class="mb-15">
+                        <span class="numbers">20.</span>Residence in a country other than the country of current nationality:
+                      </div>
+                      <ol class="list-square" style="margin-bottom: 0;">
+                        {{#ifCond otherCountryResidence 'false'}}<li class="active">No</li>{{else}}<li>No</li>{{/ifCond}}
+                        {{#ifCond otherCountryResidence 'true'}}
+                        <li class="active">Yes. Residence permit or equivalent <span class="brd-dotted">{{ residencePermitNo }}</span> No.<span
+                          class="brd-dotted">&nbsp;&nbsp;&nbsp;</span> Valid until
+                          {{#if residencePermitNoValidUntil}}
+                          <span class="brd-dotted">{{ residencePermitNoValidUntil }}</span></li>
+                          {{else}}
+                          <span class="brd-dotted">&nbsp;&nbsp;&nbsp;</span></li>
+                          {{/if}}
+                        {{else}}
+                        <li>Yes. Residence permit or equivalent<span class="brd-dotted">&nbsp;&nbsp;&nbsp;</span> No.<span
+                          class="brd-dotted">&nbsp;&nbsp;&nbsp;</span> Valid until <span
+                          class="brd-dotted">&nbsp;&nbsp;&nbsp;</span></li>
+                        {{/ifCond}}
+                      </ol>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+              <td rowspan="2" class="col-w"></td>
+            </tr>
+            <tr>
+              <td class="p-0">
+                <table>
+                  <tbody>
+                    <tr>
+                      <td class="num-padding num-padding-3">
+                        <span class="numbers">*21.</span>Current occupation: <span>{{ currentOccupation }}</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="num-padding num-padding-3">
+                        <span class="numbers">*22.</span>Employer and employer’s address and telephone number. For students,
+                        name and address of educational establishment: <span>{{ employerName }} {{ employerAddress }} {{ employerMobile }}</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="num-padding num-padding-2">
+                        <div class="mb-15">
+                          <span class="numbers">23.</span>Purpose(s) of the journey:
+                        </div>
+                        <ol class="list-square list-square-inline">
+                          {{#ifCond purposeOfVisit 'Tourism' }}<li class="active">Tourism</li>{{else}}<li>Tourism</li>{{/ifCond}}
+                          {{#ifCond purposeOfVisit 'Business' }}<li class="active">Business</li>{{else}}<li>Business</li>{{/ifCond}}
+                          {{#ifCond purposeOfVisit 'Visiting family or friends' }}<li class="active">Visiting family or friends</li>{{else}}<li>Visiting family or friends</li>{{/ifCond}}
+                          {{#ifCond purposeOfVisit 'Cultural' }}<li class="active">Cultural</li>{{else}}<li>Cultural</li>{{/ifCond}}
+                          {{#ifCond purposeOfVisit 'Sports' }}<li class="active">Sports</li>{{else}}<li>Sports</li>{{/ifCond}}
+                          {{#ifCond purposeOfVisit 'Official visit' }}<li class="active">Official visit</li>{{else}}<li>Official visit</li>{{/ifCond}}
+                          {{#ifCond purposeOfVisit 'Medical reasons' }}<li class="active">Medical reasons</li>{{else}}<li>Medical reasons</li>{{/ifCond}}
+                          {{#ifCond purposeOfVisit 'Study' }}<li class="active">Study</li>{{else}}<li>Study</li>{{/ifCond}}
+                          {{#ifCond purposeOfVisit 'Airport transit' }}<li class="active">Airport transit</li>{{else}}<li>Airport transit</li>{{/ifCond}}
+                          {{#includes purposeOfVisit "%7B%22data%22%3A%5B%22Tourism%22%2C%22Business%22%2C%22Visiting%20family%20or%20friends%22%2C%22Cultural%22%2C%22Sports%22%2C%22Official%20visit%22%2C%22Medical%20reasons%22%2C%22Study%22%2C%22Airport%20transit%22%5D%7D" }}<li>Other (please specify):</li>{{else}}<li class="active">Other (please specify): {{ otherPurposeOfVisit }}</li>{{/includes}}
+                        </ol>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="num-padding num-padding-3">
+                        <span class="numbers">*24.</span>Additional information on purpose of stay: <span>{{ additionalInfoOfStayPurpose }}</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="p-0">
+                        <table>
+                          <tr>
+                            <td class="num-padding num-padding-2" width="50%">
+                              <span class="numbers">25.</span>Member State of main destination (and other Member States of
+                              destination, if applicable): <span>{{ stateOfDestination }}</span>
+                            </td>
+                            <td class="num-padding num-padding-2">
+                              <span class="numbers">26.</span>Member State of first entry: <span>{{ stateOfFirstEntry }}</span>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="num-padding num-padding-2 brd-bottom-none">
+                        <div class="mb-15">
+                          <span class="numbers">27.</span>Number of entries requested:
+                        </div>
+                        <ol class="list-square list-square-inline">
+                          {{#ifCond noOfEntries 'Single Entry' }}<li class="active">Single entry</li>{{else}}<li>Single entry</li>{{/ifCond}}
+                          {{#ifCond noOfEntries 'Two Entries' }}<li class="active">Two entries</li>{{else}}<li>Two entries</li>{{/ifCond}}
+                          {{#ifCond noOfEntries 'Multiple Entries' }}<li class="active">Multiple entries</li>{{else}}<li>Multiple entries</li>{{/ifCond}}
+                        </ol>
+                        <div class="mb-15">
+                          Intended date of arrival of the first intended stay in the Schengen area: <span>{{ arrivalDate }}</span>
+                        </div>
+                        <div>
+                          Intended date of departure from the Schengen area after the first intended stay: <span>{{ departureDate }}</span>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <div class="bottom-line">
+      <div class="brd-bottom-1" style="padding: 10px 0;">
+      </div>
+      <div class="text-right">2</div>
+    </div>
+  </div>
+</body>
+
+</html>

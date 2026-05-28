@@ -1,0 +1,1104 @@
+{
+    "header": {
+      "headerLabel": {
+        "label1": "Salpicadero",
+        "label2": "Salpicadero",
+        "label3": "Cerrar sesión",
+        "label4": "Detalles del documento",
+        "label5": "Detalles del pasaporte",
+        "label6": "Detalles del viaje",
+        "label7": "Detalles del empleador",
+        "label8": "Revisión y pago",
+        "label9": "Criterio de elegibilidad",
+        "label10": "Detalles adicionales"
+      },
+      "pageDetails": {
+        "pageTitle1":"Equatorial Guinea | VFS Global | Socio oficial del Gobierno"
+      }
+    },
+    "footer": {
+      "pageDetails": {
+        "para1": "Grupo Global VFS. Todos los derechos reservados."
+      }
+    },
+    "sideBar": {
+      "pageLabels": {
+        "label1": "Cambiar contraseña",
+        "label2": "Cerrar sesión",
+        "label3": "Cambiar tema"
+      }
+    },
+    "login": {
+      "headerLabel": {
+        "label1": "INICIA SESIÓN"
+      },
+      "formLabel": {
+        "label1": "Nombre de usuario",
+        "label2": "Contraseña"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "INICIA SESIÓN",
+        "button2": "Olvidé mi contraseña"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "forgotPassword": {
+      "headerLabel": {
+        "label1": "Olvidé mi contraseña"
+      },
+      "formLabel": {
+        "label1": "Nombre de usuario",
+        "label2": "ID de correo electrónico"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "INICIA SESIÓN"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "resetPassword": {
+      "headerLabel": {
+        "label1": "Restablecer contraseña"
+      },
+      "formLabel": {
+        "label1": "Nueva contraseña",
+        "label2": "Vuelva a escribir la contraseña"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "Regístrese ahora"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "changePassword": {
+      "headerLabel": {
+        "label1": "Cambiar contraseña"
+      },
+      "formLabel": {
+        "label1": "Contraseña actual",
+        "label2": "Nueva contraseña",
+        "label3": "Vuelva a escribir la contraseña"
+      },
+      "pageDetails": {
+        "para1": "Cambie su contraseña regularmente para una mejor seguridad.Su contraseña debe tener al menos 8 caracteres con al menos una letra mayúscula, un carácter especial y un número"
+      },
+      "buttons": {
+        "button1": "Regístrese ahora"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "sessionManagement": {
+      "headerLabel": {
+        "label1": "¡Su sesión está a punto de expirar!"
+      },
+      "formLabel": {},
+      "pageDetails": {
+        "para1": "Su sesión expirará pronto."
+      },
+      "buttons": {
+        "button1": "Manténgase conectado",
+        "button2": "Cerrar sesión"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "report": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "Informe",
+        "label2": "Seleccionar fecha",
+        "label3": "Seleccionar recuento",
+        "label4": "Nacionalidad",
+        "label5": "POS",
+        "label6": "Tipo de visado",
+        "label7": "Categoría de Visa",
+        "label8": "Número de referencia web",
+        "label9": "Etapa",
+        "label10": "Evaluación"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "Descargar PDF",
+        "button2": "Descargar Excel"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "Número de referencia web no válido"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "graph": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "Seleccionar fecha",
+        "label2": "Seleccionar recuento"
+      },
+      "pageDetails": {},
+      "buttons": {},
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "workSpace": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "Oficial de Tasación",
+        "label2": "Seleccionar recuento",
+        "label3": "Seleccionar fecha",
+        "label4": "Número total de registros -",
+        "label5": "País de aplicación",
+        "label6": "Propósito",
+        "label7": "Etapa",
+        "label8": "Categoría de Visa",
+        "label9": "Oficial Adjudicador"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "Asignar",
+        "button2": "Reasignar",
+        "button3": "Cancelar",
+        "button4": "Borrar"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "Seleccione el oficial de evaluación y un mínimo de una solicitud"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {},
+        "confirmMessages": {
+          "message1": "¿Está seguro de que desea eliminar este solicitante? "
+        }
+      }
+    },
+    "detailLayout": {
+      "headerLabel": {},
+      "pageLabel": {
+        "label1": "Número de entrada",
+        "label2": "Nombre del solicitante",
+        "label3": "Número de referencia",
+        "label4": "Detalle",
+        "label5": "Estado",
+        "label6": "Historial de eventos",
+        "label7": "Historia del campo"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "Editar",
+        "button2": "salvar",
+        "button3": "Atrás",
+        "button4": "Actualizar"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {},
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "applicationDetails": {
+      "headerLabel": {},
+      "pageLabel": {
+        "label1": "Por favor, cargue un documento para",
+        "label2": "eVisa PDF"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "Subir",
+        "button2": "Reemplazar",
+        "button3": "Descargar todos los documentos",
+        "button4": "Descargar E-Visa",
+        "button5": "Eliminar documento",
+        "button6": "Descargar VAF",
+        "button7": "Agregar más archivos",
+        "button8": "Ver documentos",
+        "button9": "Borrar",
+        "button10": "Verificar",
+        "button11": "Verificado",      
+        "button12": "Descargar documento"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "Seleccione un documento del tipo {{docType}} y del tamaño hasta {{docSize}} MB"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "status": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "Estado actual :",
+        "label2": "Fecha :",
+        "label3": "Seleccionar estado",
+        "label4": "Comentarios guardados para",
+        "label5": "Comentario",
+        "label6": "Válido desde",
+        "label7": "Fecha de caducidad",
+        "label8": "Condiciones",
+        "label9": "Número de entradas",
+        "label10": "Duración de la estancia",
+        "label12": "Por favor, verifique todos los documentos"
+      },
+      "pageDetails": {},
+      "buttons": {},
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {},
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "master": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "Seleccionar módulo"
+      },
+      "pageDetails": {},
+      "buttons": {},
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {},
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "checkList": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "Seleccionar estado",
+        "label2": "Descripción de la lista de verificación"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "Editar",
+        "button2": "salvar",
+        "button3": "Cancelar",
+        "button4": "Agregar"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {},
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "mstTable": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "Seleccionar tabla",
+        "label2": "Código maestro",
+        "label3": "Descripción",
+        "label4": "Nombre para mostrar",
+        "label5": "Número de secuencia",
+        "label6": "Clave MFA"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "Editar",
+        "button2": "salvar",
+        "button3": "Cancelar",
+        "button4": "Agregar"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "json no válido"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "lstTable": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "Seleccionar tabla",
+        "label2": "Código maestro",
+        "label3": "Descripción",
+        "label4": "Nombre para mostrar",
+        "label5": "Número de secuencia",
+        "label6": "Clave MFA"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "Editar",
+        "button2": "salvar",
+        "button3": "Cancelar",
+        "button4": "Agregar"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "json no válido"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "boCommonSections": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "No soy un robot",
+        "label2": "Descripción"
+      },
+      "pageDetails": {
+        "para1": "Su sesión expirará pronto."
+      },
+      "buttons": {
+        "button1": "Enviar",
+        "button2": "Restablecer",
+        "button3": "Buscar",
+        "button4": "Banderas",
+        "button5": "Cancelar",
+        "button6": "Suba la visa electrónica",
+        "button7": "Empujar",
+        "button8": "Avance",
+        "button9": "Descargar"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": "No se encontraron más datos.",
+          "message2": "No se encontró ningún registro",
+          "message3": "Restablecer el enlace de contraseña enviado correctamente en el correo electrónico."
+        },
+        "errorMessages": {
+          "message1": "Por favor, compruebe su conexión a Internet",
+          "message2": "Discrepancia de contraseña.",
+          "message3": "Debe tener al menos 8 caracteres!",
+          "message4": " Debe contener al menos 1 número!",
+          "message5": "Debe contener al menos 1 en mayúsculas!",
+          "message6": "Debe contener al menos 1 letra en minúsculas!",
+          "message7": "Debe contener al menos 1 carácter especial!",
+          "message8": "Introduzca algunos datos válidos para continuar.",
+          "message9": "El intervalo de fechas debe estar actualizado hasta hoy, no en fecha futura",
+          "message10": "La longitud debe ser inferior a",
+          "message11": "Longitud mayor ser menor que ",
+          "message12": "Fecha no válida/vacía",
+          "message13": "Número de transacción no válido/vacío",
+          "message14": "Introduce una fecha válida superior a 18 años"
+        },
+        "infoMessages": {
+          "message1": "Seleccione el informe que desea ejecutar"
+        },
+        "patternMessages": {
+          "message1": "Introduzca un formato de correo electrónico válido",
+          "message2": "Introduce un nombre de usuario válido",
+          "message3": "Introduce una contraseña válida",
+          "message4": "Introduce una búsqueda válida",
+          "message5": "Introduce una descripción válida",
+          "message6": "Por favor, introduzca un comentario válido"
+        },
+        "requiredMessages": {
+          "message1": "El campo obligatorio no se puede dejar en blanco"
+        },
+        "apiErrorMessages": {
+          "message1": "Error de descarga inténtalo de nuevo más tarde"
+        }
+      },
+      "placeHolder": {
+        "label1": "Filtro",
+        "label2": "Elige una fecha"
+      }
+    },
+    "applicantDetails": {
+      "headerLabel": {
+        "label1": "detalles de Solicitante"
+      },
+      "formLabel": {
+        "label1": "Dirección de residencia",
+        "label2": "Dirección de alojamiento",
+        "label3": "Electrónico",
+        "label4": "Número de teléfono",
+        "label5": "Ocupación",
+        "label6": "Número de teléfono móvil",
+        "label7": "fecha de vencimiento del pasaporte",
+        "label8": "País de nacimiento",
+        "label9": "Lugar de nacimiento"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "accommodationDetails": {
+      "headerLabel": {
+        "label1": "Detalles del alojamiento"
+      },
+      "formLabel": {
+        "label1": "Nombre del anfitrión/hotel donde se alojará en Guinea Ecuatorial?",
+        "label2": "Dirección",
+        "label3": "Número de teléfono"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": "Agregar solicitante"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "errorMessages": {
+      "required": "El campo obligatorio no se puede dejar en blanco",
+      "password": {
+        "pattern": "Introduce una contraseña válida"
+      },
+      "username": {
+        "pattern": "Introduce un nombre de usuario válido"
+      },
+      "salutationId": {
+        "required": "Por favor, seleccione Saludo"
+      },
+      "sex": {
+        "required": "Por favor, seleccione sexo"
+      },
+      "dateOfBirth": {
+        "required": "Por favor, seleccione la fecha de nacimiento"
+      },
+      "nationalityId": {
+        "required": "Por favor, seleccione Nacionalidad"
+      },
+      "maritalStatus": {
+        "required": "Por favor, Seleccione Estado Civil"
+      },
+      "profession": {
+        "required": "Por favor seleccione Profesión"
+      },
+      "resCountryId": {
+        "required": "Por favor, seleccione el país de residencia"
+      },
+      "birthCountryId": {
+        "required": "Por favor, seleccione el país de nacimiento"
+      },
+      "isdCode": {
+        "required": "Por favor, seleccione el código ISD"
+      },
+      "occupationId": {
+        "required": "Por favor, seleccione la ocupación"
+      },
+      "incomeId": {
+        "required": "Por favor, seleccione ingreso anual"
+      },
+      "relationshipId": {
+        "required": "Por favor, seleccione Relación"
+      },
+      "firstName": {
+        "pattern": "Por favor, ingrese un nombre válido"
+      },
+      "middleName": {
+        "pattern": "Ingrese un segundo nombre válido"
+      },
+      "surName": {
+        "pattern": "Por favor, introduzca un apellido válido"
+      },
+      "address": {
+        "pattern": "Introduce una dirección válida"
+      },
+      "stateOrCity": {
+        "pattern": "Ingrese un estado o ciudad válido"
+      },
+      "passportNumber": {
+        "pattern": "Ingrese un número de pasaporte válido"
+      },
+      "nationalIdNumber": {
+        "pattern": "Ingrese un número de identidad nacional válido"
+      },
+      "dateOfIssues": {
+        "pattern": " Introduzca o seleccione una fecha de emisión válida del pasaporte.."
+      },
+      "email": {
+        "pattern": "Introduce un correo electrónico válido"
+      },
+      "mobile": {
+        "pattern": "Introduce un número de móvil válido"
+      },
+      "placeOfIssue": {
+        "pattern": "Introduce un lugar de emisión válido"
+      },
+      "placeOfBirth": {
+        "pattern": "Introduce un lugar de nacimiento válido"
+      },
+      "number": {
+        "pattern": "Solo se permiten valores numéricos"
+      },
+      "webRefNumber": {
+        "pattern": "Introduce un número de referencia web válido"
+      },
+      "inwardNumber": {
+        "pattern": "Introduce un número de entrada válido"
+      },
+      "genericPattern": "Introduzca un valor válido",
+      "noDataFound": "No se han encontrado aplicaciones.",
+      "assignerrorMessage": "Seleccione el oficial de evaluación y un mínimo de una solicitud",
+      "noMoreDataFound": "No se encontraron más datos.",
+      "noRecordFound": "No se encontró ningún registro",
+      "minChar": "Debe tener al menos 8 caracteres!",
+      "minOneNumber": " Debe contener al menos 1 número!",
+      "minOneCapital": "Debe contener al menos 1 en mayúsculas!",
+      "minOneSmallCase": "Debe contener al menos 1 letra en minúsculas!",
+      "minOneSpecialChar": "Debe contener al menos 1 carácter especial!",
+      "PasswordMisMatch": "Discrepancia de contraseña.",
+      "minOneParamMesg": "Introduzca un valor mínimo para la búsqueda.",
+      "internetConnectionMesg": "Por favor, compruebe su conexión a Internet"
+    },
+    "commonSections": {
+      "headerLabel": {
+        "label1": "¡Su sesión está a punto de expirar!",
+        "label2": "Confirmación"
+      },
+      "formLabel": {
+        "label1": "Escoger",
+        "label2": "Introduzca el valor",
+        "label3": "DD/MM/AAAA",
+        "label4": "Seleccione elcódigo de país"
+      },
+      "placeHolder": {
+        "label1": "Introduzca el nombre",
+        "label2": "Introduzca el apellido",
+        "label3": "Ingrese la identificación de correo electrónico",
+        "label4": "+234",
+        "label5": "Introduce el número de móvil",
+        "label6": "Nacionalidad",
+        "label7": "País de residencia",
+        "label8": "País de aplicación",
+        "label9": "Categoría de visado",
+        "label10": "Tipo de visado",
+        "label11": "Muestra de pasaporte",
+        "label12": "Introduzca el nombre de pila",
+        "label13": "Introduzca el apellido",
+        "label14": "Género",
+        "label15": "Fecha de nacimiento",
+        "label16": "País de nacimiento",
+        "label17": "Nacionalidad al nacer",
+        "label18": "Nacionalidad",
+        "label19": "Tipo de pasaporte",
+        "label20": "Introduzca el número de pasaporte",
+        "label21": "Fecha de caducidad del pasaporte",
+        "label22": "Autoridad emisora",
+        "label23": "Introduzca la dirección permanente",
+        "label24": "Fecha propuesta de entrada",
+        "label25": "Introduzca la duración de la estancia propuesta (en días)",
+        "label26": "Introduzca la dirección temporal propuesta",
+        "label27": "",
+        "label28": "Ingrese el nombre de la organización anfitriona",
+        "label29": "Ingrese la dirección de la organización anfitriona/individuo",
+        "label30": "Ingrese el hospedaje individual (Nombre completo)",
+        "label31": "Introducir relación con la solicitante(feminine)",
+        "label32": "Propósito de la entrada",
+        "label33": "Alguna vez has visitado",
+        "label34": "Ingrese el nombre y la dirección del empleador",
+        "label35": "Religión",
+        "label38": "Introduzca la ocupación/profesión actual",
+        "label39": "Entrar en OTP",
+        "label40": "Introduzca el número de referencia del pedido",
+        "label41": "Código de país"
+      },
+      "pageDetails": {
+        "para1": "Su sesión expirará pronto.",
+        "para2": "Está seguro de que desea eliminar?",
+        "para3": "Vaya! Página no encontrada",
+        "para4": "Copiar información de {{applicantName}}",
+        "para5": "Por favor, rellene todos los campos"
+      },
+      "buttons": {
+        "button1": "Manténgase conectado",
+        "button2": "Cerrar sesión",
+        "button3": "Cancelar",
+        "button4": "Confirmación",
+        "button5": "Acceso",
+        "button6": "INICIA SESIÓN",
+        "button7": "Inscribirse",
+        "button8": "Volver",
+        "button9": "Guardar y continuar",
+        "button10": "Guardar y continuar más tarde",
+        "button11": "Guardar y agregar solicitante",
+        "button12": "Guardar como borrador",
+        "button13": "Guardar aplicación como borrador",
+        "button14": "Sí",
+        "button15": "No",
+        "button16": "salvar",
+        "button17": "Vista",
+        "button18": "Reemplazar",
+        "button19": "Continuar",
+        "button20": "Vista previa",
+        "button21": "Aplicar ahora",
+        "button22": "Proceder al pago",
+        "button23": "Vuelva a intentarlo",
+        "button24": "De acuerdo",
+        "button25": " Haga clic aquí para cargar el documento pendiente",
+        "button27": "Comencemos",
+        "button28": "Enviar"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": "Aplicación guardada como Borrador con éxito"
+        },
+        "errorMessages": {
+          "message1": "La fecha de emisión del pasaporte debe ser inferior a la fecha de vencimiento del pasaporte",
+          "message2": "La visa electrónica se puede solicitar para estancias de hasta 15 días",
+          "message3": "La hora de salida debe ser después de la hora de llegada",
+          "message4": "Por favor, complete los detalles obligatorios para todos los solicitantes",
+          "message5": "La longitud de OTP debe ser de 6 dígitos",
+          "message6": "OTP debe ser un número",
+          "message7": "La fecha y hora de llegada de todos los solicitantes debe ser igual o mayor que la fecha y hora actual",
+          "message8": "La hora de llegada debe ser igual o posterior a la hora actual",
+          "message9": "La fecha de vencimiento del pasaporte debe ser un mes después de la fecha de llegada",
+          "message10": "La fecha de nacimiento debe ser anterior a la fecha actual",
+          "message11": "La fecha de emisión del pasaporte debe ser posterior a la fecha de nacimiento y anterior a la fecha actual",
+          "message12": "La fecha de nacimiento debe ser anterior a la fecha de emisión del pasaporte",
+          "message13": "La edad del menor no puede ser mayor de 18 años.",
+          "message14": "La fecha de vencimiento del pasaporte debe ser posterior a la fecha de emisión del pasaporte",
+          "message15": "La fecha de vencimiento del pasaporte debe ser al menos 6 meses después de la fecha actual",
+          "message16": "La fecha de emisión del pasaporte debe ser anterior a la fecha actual",
+          "message17": "La fecha de nacimiento debe ser anterior a la fecha actual",
+          "message18": "Por favor, corrija la información",
+          "message19": "Por favor ingresa una fecha de nacimiento valida",
+          "message20": "Ingrese una Fecha Propuesta de Entrada válida",
+          "message21": "Ingrese una fecha de vencimiento válida del pasaporte",
+          "message22": "La fecha de vencimiento del pasaporte debe ser 6 meses después de la posible fecha de salido",
+          "message23": "Introduce una fecha válida superior a 18 años",
+          "message24": "Introduce un apellido válido",
+          "message25": "Introduce un lugar de nacimiento válido",
+          "message26": "Introduce el nombre de un padre válido",
+          "message27": "Introduce el nombre de una madre válida",
+          "message28": "Por favor, introduzca el nombre de un cónyuge válido",
+          "message29": "Por favor, introduzca un apellido de soltera de cónyuge válido",
+          "message30": "Por favor, introduzca el nombre de un cónyuge válido",
+          "message31": "Por favor, introduzca la fecha de nacimiento de un cónyuge válido",
+          "message32": "Por favor, introduzca el lugar de nacimiento de un cónyuge válido",
+          "message33": "Introduce una dirección válida",
+          "message34": "Introduce un válido emitido por",
+          "message35": "Introduce una ocupación válida",
+          "message36": "Introduce un nombre de empleador válido",
+          "message37": "Introduzca una dirección de empleador válida",
+          "message38": "Introduzca un nombre de permiso válido",
+          "message39": "Introduzca un motivo válido",
+          "message40": "Introduzca un nombre de contacto de emergencia válido - 1",	
+          "message41": "Introduzca un número de contacto de emergencia válido 1",	
+          "message42": "Introduzca un nombre de contacto de emergencia válido - 2",	
+          "message43": "Introduce un número de contacto de emergencia válido 2"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "patternMessages": {
+          "message1": "Ingrese una identificación de correo electrónico válida",
+          "message2": "Ingrese una dirección de casa válida",
+          "message3": "Ingrese un estado o ciudad válido",
+          "message4": "Ingrese un nombre de pila válido",
+          "message5": "Por favor, introduzca un nombre y una dirección válidos",
+          "message6": "Ingrese un lugar de nacimiento válido",
+          "message7": "Introduce un número de móvil válido",
+          "message8": "Ingrese un nombre de madre válido",
+          "message9": "Ingrese un nombre anterior válido",
+          "message10": "Please enter a valid Middle Name",
+          "message11": "Ingrese un segundo nombre válido",
+          "message12": "Por favor ingrese un Apellido válido",
+          "message13": "Ingrese un apellido anterior válido",
+          "message14": "Ingrese un lugar de emisión válido",
+          "message15": "Ingrese o seleccione una fecha de emisión de pasaporte válida",
+          "message16": "Ingrese o seleccione una fecha de vencimiento válida del pasaporte",
+          "message17": "Ingrese un número de pasaporte válido",
+          "message18": "Ingrese una educación válida",
+          "message19": "Ingrese una próxima ciudad válida",
+          "message20": "Por favor ingrese un dato válido",
+          "message21": "Ingrese un código PIN válido",
+          "message22": "El valor ingresado puede tener un máximo de 30 caracteres",
+          "message23": "El valor ingresado debe tener más de 1 carácter",
+          "message24": "El valor ingresado puede tener un máximo de 50 caracteres",
+          "message25": "El valor ingresado puede tener un máximo de 12 números",
+          "message26": "El valor ingresado debe tener más de 4 caracteres",
+          "message27": "El valor ingresado debe tener más de 7 caracteres",
+          "message28": "Solo se permiten valores numéricos",
+          "message29": "Ingrese un lugar de emisión de pasaporte válido",
+          "message30": "El valor ingresado puede tener un máximo de 9 caracteres",
+          "message31": "El valor ingresado puede tener un máximo de 12 números",
+          "message32": "El valor ingresado debe tener más de 7 caracteres",
+          "message33": "Introduce un número de móvil válido",
+          "message34": "Ingrese una dirección válida Detalles",
+          "message35": "Ingrese una dirección temporal propuesta válida en Dubái",
+          "message36": "Ingrese una dirección válida de organización anfitriona/individuo",
+          "message37": "Por favor ingrese un nombre valido",
+          "message38": "Ingrese un nombre válido de la organización anfitriona",
+          "message39": "Ingrese una relación válida",
+          "message40": "Ingrese una duración de estadía válida",
+          "message41": "Ingrese una ocupación/profesión actual válida",
+          "message42": "Ingrese un código de país válido",
+          "message43": "Ingrese un país válido",
+          "message44": "Ingrese un estado válido",
+          "message45": "Ingrese una ciudad / pueblo válido",
+          "message46": "Ingrese una OTP válida",
+          "message47": "Ingrese un nombre de padre válido",
+          "message48": "Ingrese un nombre de esposo válido",
+          "message49": "Ingrese un número de Makani válido.",
+          "message50": "Introduce un punto de referencia válido",
+          "message51": "Ingrese un número de piso/villa válido.",
+          "message52": "Ingrese un piso válido",
+          "message53": "Ingrese un edificio / villa válido",
+          "message54": "Ingrese una dirección de calle válida",
+          "message55": "Por favor introduzca una ciudad válida",
+          "message56": "El valor ingresado puede tener un máximo de 100 caracteres",
+          "message57": "Ingrese un nombre de soltera válido",
+          "message58": "Ingrese un apellido de soltera del cónyuge válido",
+          "message59": "Ingrese una fecha de nacimiento válida del cónyuge",
+          "message60": "Ingrese un nombre de empleador válido",
+          "message61": "Ingrese una dirección de empleador válida",
+          "message62": "Por favor, introduzca un medio de apoyo válido",
+          "message63": "Seleccione el código de país",
+          "message64": "Por favor, introduzca un número de teléfono válido",
+          "message65": "Por favor ingrese detalles válidos"
+        },
+        "requiredMessages": {
+          "message1": "El campo obligatorio no se puede dejar en blanco",
+          "message2": "Por favor, seleccione Nacionalidad",
+          "message3": "Seleccione el país de aplicación",
+          "message4": "Por favor, seleccione el país de residencia",
+          "message5": "Seleccione el proposito de la visita",
+          "message6": "Por favor seleccione ocupación",
+          "message7": "Por favor seleccione ingreso anual",
+          "message8": "Por favor seleccione el género",
+          "message9": "Por favor, seleccione la fecha de nacimiento",
+          "message10": "Seleccione una fecha de emisión válida del pasaporte",
+          "message11": "Seleccione una fecha de caducidad válida del pasaporte",
+          "message12": "Por favor, rellene todos los datos obligatorios para proceder"
+        },
+        "apiErrorMessages": {
+          "message1": "¡Vaya! se ha producido un error, inténtalo de nuevo o ponte en contacto con el administrador.",
+          "message2": "La cuenta ha sido bloqueada. Se ha enviado un correo electrónico a su ID de correo electrónico registrado",
+          "message3": "Su cuenta ha sido activada. Por favor inicie sesión",
+          "message4": "Cuenta ya activada"
+        }
+      }
+    },
+    "passportDetails": {
+      "headerLabel": {
+        "label1": "Detalles del pasaporte"
+      },
+      "formLabel": {
+        "label1": "Apellido",
+        "label2": "Apellido de nacimiento (Apellido anterior)",
+        "label3": "Nombre de pila",
+        "label4": "Fecha de nacimiento",
+        "label5": "Lugar de nacimiento",
+        "label6": "Nacionalidad de nacimiento (si es diferente)",
+        "label7": "Sexo",
+        "label8": "Estado civil",
+        "label9": "Nombre completo del padre",
+        "label10": "Nombre completo de la madre",
+        "label11": "Apellido del cónyuge",
+        "label12": "Apellido de soltera del cónyuge, si corresponde",
+        "label13": "Nombre del cónyuge",
+        "label14": "fecha de nacimiento de la esposa",
+        "label15": "Lugar de nacimiento del cónyuge",
+        "label16": "Domicilio del solicitante",
+        "label17": "Tipo de documento de viaje",
+        "label18": "Número de pasaporte",
+        "label19": "País de nacimiento",
+        "label20": "Fecha de emisión",
+        "label21": "Válido hasta",
+        "label22": "Emitido por", 
+        "label23": "Estado civil otras",
+        "label24": "Otros documentos de Viaje"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "Ingrese la fecha de vencimiento del pasaporte válido",
+          "message2": "La fecha de vencimiento del pasaporte debe ser 6 meses después de la fecha de entrada"
+        },
+        "infoMessages": {
+          "message1": "Pasaporte válido que vence en no menos de 30 días después de la fecha prevista de salida de la República en términos de la regla 9 (1) (a)"
+        }
+      }
+    },
+    "travelDetails": {
+      "headerLabel": {
+        "label1": "Detalles del Vuelo"
+      },
+      "formLabel": {
+        "label1": "Fecha de llegada a Guinea Ecuatorial",
+        "label2": "Fecha de salida de Guinea Ecuatorial",
+        "label3": "Frontera de primera Entrada",
+        "label4": "Frontera de Entrada"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "La fecha de llegada debe ser posterior a la fecha actual",
+          "message2": "La fecha de salido debe ser posterior a la fecha de llegada y no puede ser superior a 90 días a partir de la fecha de llegada",
+          "message8": "Seleccione una fecha válida",
+          "message9": "La fecha de llegada debe ser la misma o anterior a la fecha de salido"     
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "eligibilityCriteria": {
+      "headerLabel": {
+        "label1": "Criterio de elegibilidad"
+      },
+      "formLabel": {
+        "label1": "Nacionalidad actual",
+        "label2": "Topos de Visados",
+        "label3": "Propósito de viaje",
+        "label4": "Residency ID",
+        "label5": "Visa Category ID",
+        "label6": "Tiene alguna otra visa emitida a su nombre en los últimos 3 meses?",
+        "label8": "Correo electrónico",
+        "label9": "número de teléfono móvil"
+  
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+        }
+      }
+    },
+    "additionalDetails": {
+      "headerLabel": {
+        "label1": "Detalles adicionales"
+      },
+      "formLabel": {
+        "label1": "Número de teléfono",
+        "label2": "Lugar de aplicación",
+        "label3": "Si reside en un país diferente a su país de origen, ¿tiene permiso para regresar a ese país?",
+        "label4": "número de permiso de Residencia",
+        "label5": "Destino final en Guinea Ecuatorial",
+        "label6": "Visado para",
+        "label7": "Número de entradas que solicita",
+        "label8": "Duración de la estancia",
+        "label9": "Otros Visados(emitidas durante los últimos dos años) y su validez",
+        "label10": "En el caso de tránsito, ¿tiene permiso de entrada para el país de destino final?",
+        "label11": "Estancia anterior en Guinea Ecuatorial",
+        "label12": "Nombre del anfitrión o empresa en Guinea Ecuatorial y persona de contacto en la empresa anfitriona. Si no aplica, dé el nombre del hotel o dirección temporal en Guinea Ecuatorial.",
+        "label13": "Quién paga su costo de viaje y su costo de vida durante su estadía",
+        "label14": "Indicar quién, cómo y presentar la documentación correspondiente",
+        "label15":"Medios de apoyo durante su estancia",
+        "label16":"Datos personales del ciudadano o residente legal ecuatoguineano del que depende",
+        "label17":"Apellido",
+        "label18":"Primer nombre",
+        "label19":"Fecha de nacimiento",
+        "label20":"Nacionalidad",
+        "label21":"Número de pasaporte",
+        "label22":"Relación con la/s persona/s",
+        "label23":"Número de teléfono",
+        "label24":"Sírvase proporcionar detalles",
+        "label25": "Otros medios de apoyo",
+        "label26": "Nombre del país del permiso de entrada",
+        "label27": "Validez desde",
+        "label28": "Vigencia hasta",
+        "label29": "Validez desde",
+        "label30": "Vigencia hasta",
+        "label31": "Otro Visa País 1",
+        "label32": "Otro destino final",
+        "label33": "Otro Visa País 2",
+        "label34": "Otro Visa País 3",
+        "label35": "Otro Visa País 4",
+        "label36": "Otro Visa País 5",
+        "label37": "Seleccione la cantidad de efectivo (en USD) que llevará (Max $ 6000)",
+        "label38": "Nombre de contacto de emergencia 1",
+        "label39": "Número de contacto de emergencia 1",
+        "label40": "Nombre de contacto de emergencia 2",
+        "label41": "Número de contacto de emergencia 2",
+        "label42": "Cuenta de redes sociales en",
+        "label43": "ID de cuenta de redes sociales"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": "Guardar y agregar solicitante"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "Válido desde debe ser antes de válido hasta la fecha",
+          "message2": "Válido para debe ser válido después de la fecha."
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "employerDetails": {
+      "headerLabel": {
+        "label1": "Detalles del empleador"
+      },
+      "formLabel": {
+        "label1": "Ocupación actual",
+        "label2": "Nombre del empleado",
+        "label3": "Dirección de los empleadores O para los estudiantes nombre y dirección del establecimiento educativo",
+        "label4": "Número de teléfono de los empleadores",
+        "label5": "Código de país",
+        "label6": "Correo electrónico de los empleadores"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    }
+  }
+  

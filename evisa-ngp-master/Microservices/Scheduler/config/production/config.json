@@ -1,0 +1,213 @@
+{
+  "PI_SALT": "86e8a5f51e12023bd2d9867a55fa61d1",
+  "JWTSecretKey": "bd5ad1e0441ce0a97a8d5af7dbdc96a45845778a4b06bb34acc67a9e5d08e3263a8b74188a2fd898686de7168300c6375b1a3d1a43d373b064b86a89217573ea0c4de7dc278ec94de7004e7aba7dbac9",
+  "audience": "da5a27ad",
+  "clients": [
+  {
+      "name": "mt",
+      "databaseConfiguration": {
+        "user": "EvisaMalt",
+        "password": "62f02940a9452025b1fa13f02683a1aa",
+        "server": "evisa-vietnam-production-db.cz5ckoxs6zwl.eu-west-2.rds.amazonaws.com",
+        "database": "EVISA_MALTA",
+        "port": 1433,
+        "options": {
+          "encrypt": false
+        },
+        "connectionTimeout": 180000,
+        "requestTimeout": 180000,
+        "pool": {
+          "max": 1000,
+          "min": 500,
+          "idleTimeoutMillis": 30000,
+          "connectionLimit": 10000
+        }
+      }
+    },
+  {
+      "name": "ner",
+      "databaseConfiguration": {
+        "user": "EvisaNiger",
+        "password": "db23c440e7d65805709dcec3937890d7",
+        "server": "evisa-vietnam-production-db.cz5ckoxs6zwl.eu-west-2.rds.amazonaws.com",
+        "database": "EVISA_NIGER",
+        "port": 1433,
+        "options": {
+          "encrypt": false
+        },
+        "connectionTimeout": 180000,
+        "requestTimeout": 180000,
+        "pool": {
+          "max": 1000,
+          "min": 500,
+          "idleTimeoutMillis": 30000,
+          "connectionLimit": 10000
+        }
+      }
+    },
+    {
+      "name": "vnm",
+      "databaseConfiguration": {
+        "user": "DB_VNM_APPLOGIN",
+        "password": "08255cc21cc1078518ba6d534dda2f4d",
+        "server": "evisa-vietnam-production-db.cz5ckoxs6zwl.eu-west-2.rds.amazonaws.com",
+        "database": "EVISA_VIETNAM",
+        "port": 1433,
+        "options": {
+          "encrypt": false
+        },
+        "connectionTimeout": 180000,
+        "requestTimeout": 180000,
+        "pool": {
+          "max": 1000,
+          "min": 500,
+          "idleTimeoutMillis": 30000,
+          "connectionLimit": 10000
+        }
+      }
+    },
+    {
+      "name": "aze",
+      "databaseConfiguration": {
+        "user": "DB_AZE_APPLOGIN",
+        "password": "462c3173572bb83bcf607b925ede8c53311a125b500fd443d75f81b092773956",
+        "server": "evisa-vietnam-production-db.cz5ckoxs6zwl.eu-west-2.rds.amazonaws.com",
+        "database": "EVISA_AZERBAIJAN",
+        "port": 1433,
+        "options": {
+          "encrypt": false
+        },
+        "connectionTimeout": 180000,
+        "requestTimeout": 180000,
+        "pool": {
+          "max": 1000,
+          "min": 500,
+          "idleTimeoutMillis": 30000,
+          "connectionLimit": 10000
+        }
+      }
+    },
+    {
+      "name": "thai",
+      "databaseConfiguration": {
+        "user": "app_tha_ext",
+        "password": "426dc062fc933a970fdf3541099691cea5c976833f7feb13a9195af84be375dc",
+        "server": "evisa-thailand-e-extension.cz5ckoxs6zwl.eu-west-2.rds.amazonaws.com",
+        "database": "Thai_extension",
+        "port": 1433,
+        "options": {
+          "encrypt": false
+        },
+        "connectionTimeout": 180000,
+        "requestTimeout": 180000,
+        "pool": {
+          "max": 1000,
+          "min": 500,
+          "idleTimeoutMillis": 30000,
+          "connectionLimit": 10000
+        }
+      }
+    },
+    {
+        "name": "bra",
+        "databaseConfiguration": {
+            "user": "EVISA_Brazil_user",
+            "password": "050b7526144030787a7a04f067e69587b7b5ab4ac4bb249aee24cab06d5b723b",
+            "server": "evisa-thailand-e-extension.cz5ckoxs6zwl.eu-west-2.rds.amazonaws.com",
+            "database": "EVISA_Brazil",
+            "port": 1433,   
+            "options": {
+                "encrypt": false
+            },
+            "connectionTimeout": 180000,
+            "requestTimeout": 180000,
+            "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+            }
+        }
+        }
+  ],
+  "schedulars": {
+    "generic": [
+      "reminder", 
+        "vfsHoldToDocMissingStatusChange", 
+        "visaStatusUpdateByMofa", 
+        "PGScheduler", 
+        "dailyThaiEReport", 
+        "dailyThaiAppointmentReport1",
+        "dailyThaiAppointmentReport2",
+        "dailyThaiAppointmentEmail1",
+        "dailyThaiAppointmentEmail2",
+        "postedApplicantToBrizal"
+    ],
+    "status": {
+      "MISSING_DOCUMENT": "MissingDocuments",
+      "RECOMMENDED": "Recommended",
+      "EVOA_APPROVED": "EVOAApproved",
+      "EVOA_NON_APPROVED": "EVOANONapproved",
+      "NON_APPROVED_EMAIL_SENT": "NONApprovedEmailSent",
+      "EVOA_SENT": "EVOASent",
+      "EXT_REVIEWED": "EXTReviewed",
+      "EXT_REVIEWED_SENT": "EXTReviewedSent",
+      "DATA_TRANSMITTED_TO_MOFA": "DataTransmittedToEVOA",
+      "DATA_TRANSMITTED_TO_MOFA_FAILED": "DataTransmissionToEVOAFailed"
+    }
+  },
+  "email": {
+    "emailTemplates": {
+      "OFFLINE_REMINDER_EMAIL": "Schedular_Email_Reminder",
+      "MOFA_REJECTED_EMAIL": "Schedular_Email_MFA_Rejected",
+      "ONLINE_EVISA_EMAIL": "Schedular_Email_Evisa",
+      "OFFLINE_EVISASCHEDULER_JOBSTATUS": "Schedular_Email_Evisa_Schedular_Job_Status",
+      "Daily_Report": "Daily_Report_(E-Extension)" 
+    }
+  },
+  "PGComponent": {
+    "domain" : "https://online.vfsglobal.com",
+    "trackstatus": "/PG-Component/API/PGComponent/TrackPaymentStatus"
+  },
+  "angular": {
+    "rootUrl": "https://online.vfsevisa.com/"
+  },
+  "asset_url": "assets/images/",
+  "enable_logger_for_production": false,
+  "AWS": {
+    "accessKey": "d2a37b6cb890de3e70c4687bbcefc260fb8f505f69c99f6f7516ce83d3bd3706",
+    "secretKey": "1437117923e99f1856a74c733649b2e5cccb8c9d0dcd01bc20533fc9d4f7645c20f7f0a0effbcfbabe664ddc417f697d"
+  },
+  "AWS_FILESTORAGE": {
+    "accessKey": "a44beba837230f6f5e2632f9654669dee68afd3a4407e6929c1b32a2714ee878",
+    "secretKey": "2e84fe9cf8d5ef7f28d78ad08fa21c00620ef24e0edda80711221f5e5ef6827de069b858ac06b22d3ca3d90b5d62bdf6",
+    "region": "af-south-1"
+  },
+  "FILE_UPLOAD_BUCKET": {
+    "thai": "extension-store-files",
+    "gnq": "extension-store-files",
+    "jpn": "extension-store-files"
+  },
+  "ktb": {
+    "UPLD_SERVICE_NAME": "KTB iPay Immigration Bureau",
+    "UPLD_COMP_ID": "VFST206978",
+    "UPLD_USER_NAME": "SYSTEM",
+    "UPLD_NTFD_EMAIL": "ronitpa@vfsglobal.com",
+    "UPLD_NTFD_SMS": "9773869675",
+    "UPLD_ENCRYPT": "N",
+    "KTB_UPLOAD_DIRECTORY_PREFIX":"PRD_Upload_VISA_VFS",        
+    "KTB_DOWNLOAD_DIRECTORY_PREFIX":"PRD_Download_VISA_VFS",
+    "BANK_FILE_SEND_STATUS":"09",
+    "BANKFILE_STANDARD": "EXT_KTB_VFS_",
+    "FTP" : {
+        "host": "202.12.117.224",
+        "port": "22",
+        "username": "vfsxfer",
+        "password": "Vf$@SfTp"
+    }
+  },
+  "key_CDG_API_URL": "http://172.20.1.11:8001/EVOA/EVOAService/dummysendEVOAInfoList",
+  "key_CDG_credentials": "dummyVEhBZVZPQTplVk9BOHRoSU1N",
+  "BASE64_STATIC_STR": "data:image/png;base64, ",
+  "ONLINE_API_URL": "https://api-app.vfsevisa.com/"
+}

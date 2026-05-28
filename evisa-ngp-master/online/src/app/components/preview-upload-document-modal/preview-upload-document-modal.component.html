@@ -1,0 +1,37 @@
+<div class="mat-modal-container">
+  <div class="position-absolute top-10 right-10">
+    <button class="position-relative bg-transparent border-0 p-0 focus-none z-index-999" mat-dialog-close>
+      <img class="cursor-pointer" src="{{ getGlobalImagePath }}/close-btn.png" alt="close-btn" />
+    </button>
+  </div>
+  <h2 class="fs-18 fs-sm-20" *ngIf="data?.category === 'preview'">
+    {{ 'documentUpload.headerLabel.label5' | translate }}
+  </h2>
+  <hr class="my-20 mx-n15 mx-sm-n24" />
+  <mat-dialog-content>
+    <div class="c-brand-grey-para fs-16 text-center fs-sm-18 py-5">
+      <!-- <ng-container>
+                <object id="image" [data]='data?.data' [width]="data?.width" [height]="data?.height"></object>
+            </ng-container> -->
+      <ngx-extended-pdf-viewer
+        [src]="data?.data"
+        [useBrowserLocale]="true"
+        [showSidebarButton]="false"
+        [showOpenFileButton]="false"
+        [showPrintButton]="false"
+        [showBookmarkButton]="false"
+        [handTool]="false"
+        [zoom]="'75%'"
+        height="500px"
+      >
+      </ngx-extended-pdf-viewer>
+
+      <!-- <ng-container *ngIf="data?.type !== 'application/pdf'">
+                <app-image-viewer [images]="[data?.data]" [zoomInButton]="false" [zoomOutButton]="false"
+                    [download]="false" [resetZoom]="false" [idContainer]="'idOnHTML'" [loadOnInit]="true"
+                    [fullscreen]="false" [showOptions]="true" [showPDFOnlyOption]="false" [primaryColor]="'#282828'">
+                </app-image-viewer>
+            </ng-container> -->
+    </div>
+  </mat-dialog-content>
+</div>

@@ -1,0 +1,97 @@
+<div class="navbar">
+  <div class="container navbar-expand-lg">
+    <a class="navbar-brand" [ngClass]="{ 'cursor-pointer': !sessionService.loginStatus }" (click)="routeToStaticWebsite()">
+      <img src="{{ getLogoLink }}" alt="logo" />
+    </a>
+    <button class="navbar-toggler" type="button" *ngIf="!isUserLoggedIn" data-toggle="collapse" data-target="#LanguageToggle" aria-expanded="false"></button>
+    <div class="collapse navbar-collapse" id="LanguageToggle" *ngIf="!isUserLoggedIn">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item dropdown mx-md-10 langdropdown">
+          <a
+            class="nav-link dropdown-toggle cursor-pointer c-black"
+            data-toggle="dropdown"
+            *ngIf="currentLanguage"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            {{ currentLanguage }}
+          </a>
+          <div class="dropdown-menu dropdown-menu-right mb-15 cursor-pointer">
+            <a
+              class="dropdown-item cursor-pointer"
+              *ngFor="let lang of missionLanguages || []; let i = index"
+              (click)="languageSelection(lang?.languageCode)"
+            >
+              {{ lang?.description }}
+            </a>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <button
+      class="navbar-toggler"
+      type="button"
+      *ngIf="showDropDown"
+      data-toggle="collapse"
+      data-target="#navbarToggle"
+      aria-expanded="false"
+    ></button>
+    <div class="collapse navbar-collapse" id="navbarToggle" *ngIf="showDropDown">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item dropdown mx-md-10 langdropdown">
+          <a
+            class="nav-link dropdown-toggle c-brand-orange"
+            href="#"
+            id="navbarDropdown"
+            role="button"
+            data-toggle="dropdown"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            {{ 'header.headerLabel.label1' | translate }}
+          </a>
+          <div class="dropdown-menu dropdown-menu-right mb-15 cursor-pointer" aria-labelledby="navbarDropdown">
+            <a class="dropdown-item" (click)="routeToDashboard()">{{ 'header.headerLabel.label2' | translate }}</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item bg-brand-orange text-white cursor-pointer" (click)="logout()">{{
+              'header.headerLabel.label3' | translate
+            }}</a>
+          </div>
+        </li>
+        <!-- INFO: Commented below block as Save as draft happens in the background on route change
+        keeping the code for future reference -->
+        <!-- <li class="nav-item" *ngIf="viewButton">
+          <a class="nav-link btn btn-outline-brand-orange rounded-5" (click)="saveApplicationAsDraft()">{{
+            'commonSections.buttons.button13' | translate
+          }}</a>
+        </li> -->
+      </ul>
+    </div>
+  </div>
+</div>
+<app-notification [receivedMessage]="sendMessage"></app-notification>
+<div class="steps" *ngIf="viewHeader">
+  <div class="container">
+    <ul class="steps-nav navbar-nav">
+      <ng-container *ngFor="let module of headerData; let i = index; trackBy: trackByFn">
+        <li
+          class="nav-item"
+          (click)="activeFieldIdx >= i + 1 ? checkAndNavigateToModule(i + 1) : null"
+          [ngClass]="{
+            'active': activeFieldIdx > i + 1,
+            'cursor-pointer': activeFieldIdx >= i + 1,
+            'ff-700 font-weight-bold':
+              currentModule && module?.logicalName ? utilityService.strictCompare(currentModule, module?.logicalName) : false
+          }"
+        >
+          <a class="nav-link">
+            <span class="sr-num">{{ i + 1 }}</span>
+            <span class="check-mark">✓</span>
+            <span class="name text-wrap">{{ module?.displayName | translate }}</span>
+          </a>
+        </li>
+      </ng-container>
+    </ul>
+  </div>
+</div>

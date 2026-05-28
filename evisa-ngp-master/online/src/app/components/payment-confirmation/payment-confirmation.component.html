@@ -1,0 +1,52 @@
+<section class="container py-15 py-md-30">
+  <mat-card class="form-card">
+    <div class="row">
+      <div class="col-12">
+        <div *ngIf="!!isPaymentSuccess">
+          <h3 class="brand-heading-3 c-brand-blue-navy mb-15" [translate]="'paymentConfirmation.formLabel.label1'"></h3>
+          <p class="c-brand-grey-para mb-20">
+            <span [translate]="'paymentConfirmation.formLabel.label2'"></span> {{ paymentSummary?.webRefNo }}
+          </p>
+          <p class="c-brand-grey-para mb-20" *ngIf="paymentSummary?.isServiceAvailable">
+            <span [translate]="'paymentConfirmation.formLabel.label3'"></span>
+            {{ paymentSummary?.transactionId }}
+          </p>
+          <p class="c-brand-grey-para mb-20" [translate]="'paymentConfirmation.pageDetails.para1'"></p>
+          <p class="c-brand-grey-para mb-20" [translate]="'paymentConfirmation.pageDetails.para2'"></p>
+          <p class="c-brand-grey-para mb-20">
+            <span [translate]="'paymentConfirmation.pageDetails.para3'"></span>
+            <a
+              class="c-brand-orange text-decoration-underline"
+              href="{{ trackStatus }}"
+              [translate]="'paymentConfirmation.pageDetails.para4'"
+            ></a>
+          </p>
+          <p class="c-brand-grey-para mb-20" *ngIf="paymentSummary?.isServiceAvailable">
+            <a
+              [innerHTML]="
+                'paymentConfirmation.pageDetails.para20'
+                  | translate: { href: commonService.getStaticUrl() ? commonService.getStaticUrl() : url }
+              "
+            ></a>
+          </p>
+          <p class="c-brand-grey-para mb-20" *ngIf="paymentSummary?.isServiceAvailable">
+            <span [translate]="'paymentConfirmation.formLabel.label4'"></span>{{ paymentSummary?.currencyCode }}
+            {{ paymentSummary?.amount }}
+          </p>
+          <button
+            class="btn mat-btn-lg btn-block btn-brand-orange"
+            type="button"
+            (click)="navigateToDashboard()"
+            [translate]="'paymentConfirmation.pageDetails.para8'"
+          ></button>
+        </div>
+        <div *ngIf="!isPaymentSuccess">
+          <p class="c-brand-grey-para mb-20" [translate]="'paymentConfirmation.messages.infoMessages.message1'"></p>
+          <button mat-raised-button class="btn mat-btn-lg btn-block btn-brand-orange" type="button" (click)="navigate()">
+            {{ 'paymentConfirmation.buttons.button1' | translate }}
+          </button>
+        </div>
+      </div>
+    </div>
+  </mat-card>
+</section>

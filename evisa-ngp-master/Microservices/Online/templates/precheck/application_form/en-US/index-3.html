@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Schengen Visa Application Form</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @font-face {
+      font-family: customFont;
+      src: url(assets/fonts/times-new-roman.ttf)
+    }
+
+    @page {
+      size: 8in 11.50in;
+      margin: 15mm 10mm;
+    }
+
+    @page: first {
+      margin: 0cm;
+    }
+
+    @page: last {
+             margin: 5cm;
+           }
+
+    @page: left {
+             margin: 2cm 1.5cm 2cm 2cm;
+           }
+
+    @page: right {
+             margin: 2cm 2cm 2cm 1.5cm;
+           }
+
+    html {
+      zoom: 0.0;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #ccc;
+      margin: 0.5%;
+      color: #031b30;
+      font-family: customFont;
+      font-size: 12px;
+      line-height: 12px;
+    }
+
+    .A4 {
+      position: relative;
+      margin: 0 auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      min-height: 99vh;
+      max-width: 750px;
+      background-color: #ffffff;
+    }
+
+    .fw-bold {
+      font-weight: bold !important;
+    }
+
+    .text-left {
+      text-align: left !important;
+    }
+
+    .text-center {
+      text-align: center !important;
+    }
+
+    .text-right {
+      text-align: right !important;
+    }
+
+    .p-0 {
+      padding: 0 !important;
+    }
+
+    .mb-5 {
+      margin-bottom: 5px !important;
+    }
+
+    .mb-10 {
+      margin-bottom: 10px !important;
+    }
+
+    .mb-15 {
+      margin-bottom: 15px !important;
+    }
+
+    .mb-20 {
+      margin-bottom: 20px !important;
+    }
+
+    table {
+      width: 100%;
+      max-width: 100%;
+      border: 0;
+      border-collapse: collapse;
+    }
+
+    table tbody tr>td {
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td {
+      border: 1px solid #000000;
+      padding: 8px;
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td>table {
+      margin: -1px -1px -1px -1px;
+      width: calc(100% + 2px);
+      max-width: calc(100% + 2px);
+    }
+
+    .col-w {
+      width: 120px;
+    }
+
+    .num-padding {
+      position: relative;
+      padding-left: 18px !important;
+    }
+
+    .num-padding.num-padding-2 {
+      padding-left: 25px !important;
+    }
+
+    .num-padding.num-padding-3 {
+      padding-left: 30px !important;
+    }
+
+    .num-padding .numbers {
+      position: absolute;
+      left: 6px
+    }
+
+    .list-square {
+      list-style-type: none;
+      padding-left: 16px;
+      margin-top: 0;
+    }
+
+    .list-square li {
+      position: relative;
+    }
+
+    .list-square li:first-child {
+      margin-top: 0;
+    }
+
+    .list-square li::before {
+      content: '';
+      position: absolute;
+      left: -16px;
+      top: 1px;
+      width: 12px;
+      height: 12px;
+      border: 1px solid #000000;
+    }
+
+    .list-square li.active::after {
+      content: '\2713';
+      position: absolute;
+      left: -15px;
+      top: 0px;
+      font-weight: bold;
+    }
+
+    .list-square li {
+      margin: 5px 0;
+    }
+
+    .list-square.list-square-inline li {
+      display: inline-block;
+      margin: 0 25px 5px 0;
+    }
+
+    .brd-bottom-none {
+      border-bottom: none !important;
+    }
+
+    .brd-bottom-1 {
+      border-bottom: 1px solid #000000 !important;
+    }
+
+    .brd-dotted {
+      border-bottom: 1px dotted #000000;
+    }
+
+    .vh-100 {
+      height: 100vh;
+    }
+
+    .bottom-line {
+      margin-top: auto;
+      padding-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+<div class="A4">
+  <table>
+    <tr>
+      <td>
+        <table class="table-bordered">
+          <tr>
+            <td class="p-0">
+              <table>
+                <tr>
+                  <td class="num-padding num-padding-2" colspan="2">
+                    <span class="numbers">28.</span>
+                    <div class="mb-5">Fingerprints collected previously for the purpose of applying for a Schengen visa:</div>
+                    <ol class="list-square" style="display: inline-block; margin-top: 0;">
+                      {{#ifCond fingerprintsCollected 'false' }}
+                      <li class="active">No</li>
+                      {{else}}
+                      <li>No</li>
+                      {{/ifCond}}
+                      {{#ifCond fingerprintsCollected 'true' }}
+                      <li class="active">
+                        <span style="display: inline-block;">Yes <br><br></span>
+                        <span style="display: inline-block; margin-left: 15px;">
+                              Date, if known
+                              {{#if dateOfCollection }}
+                              <span class="brd-dotted">{{ dateOfCollection }}</span>
+                              {{else}}
+                              <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                              {{/if}}
+                              <div>
+                                Visa sticker number, if known
+                                {{#if visaStickerNumber }}
+                                <span class="brd-dotted">{{ visaStickerNumber }}</span>
+                                {{else}}
+                                <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                                {{/if}}
+                              </div>
+                      </li>
+                      {{else}}
+                      <li>
+                        <span style="display: inline-block;">Yes <br><br></span>
+                        <span style="display: inline-block; margin-left: 15px;">
+                              Date, if known
+                              {{#if dateOfCollection }}
+                                <span class="brd-dotted">{{ dateOfCollection }}</span>
+                              {{else}}
+                                <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                              {{/if}}
+                              <div>
+                                Visa sticker number, if known
+                                {{#if visaStickerNumber }}
+                                  <span class="brd-dotted">{{ visaStickerNumber }}</span>
+                                {{else}}
+                                  <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                                {{/if}}
+                              </div>
+                            </span>
+                      </li>
+                      {{/ifCond}}
+                    </ol>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="num-padding num-padding-2" colspan="2">
+                    <div class="mb-15">
+                      <span class="numbers">29.</span>Entry permit for the final country of destination, where applicable:
+                    </div>
+                    <div class="mb-15">
+                      <span>Issued by</span>
+                      {{#if issuedByEntryPermit }}
+                      <span class="brd-dotted">{{ issuedByEntryPermit }}</span>
+                      {{else}}
+                      <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                      {{/if}}
+
+                      <span>Valid from</span>
+                      {{#if travelValidFrom }}
+                      <span class="brd-dotted">{{ travelValidFrom }}</span>
+                      {{else}}
+                      <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                      {{/if}}
+
+                      <span>until</span>
+                      {{#if travelValidUntil }}
+                      <span class="brd-dotted">{{ travelValidUntil }}</span>
+                      {{ else }}
+                      <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                      {{/if}}
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="num-padding num-padding-3" colspan="2">
+                    <div class="mb-15">
+                      <span class="numbers">*30.</span>Surname and first name of the inviting person(s) in the Member
+                      State(s). If not applicable, name of hotel(s) or
+                      temporary accommodation(s) in the Member State(s): <span>{{ accommodationOrOwnerName }}</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Address and e-mail address of inviting person(s)/hotel(s)/temporary accommodation(s): <span>{{ emailOfInvitingPerson }} {{ streetAddress }}</span>
+                  </td>
+                  <td>
+                    Telephone no.: <span>{{ phoneNumberOfInvitingPerson }} </span>
+                  </td>
+                </tr>
+              </table>
+              <table>
+                <tr>
+                  <td class="num-padding num-padding-3" colspan="2">
+                    <span class="numbers">*31.</span>Name and address of inviting company/organisation: <span>{{ nameAndAddressOfInvitingOrganisation }}</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td width="50%">
+                    Surname, first name, address, telephone no., and e-mail address of contact person in
+                    company/organisation:
+                    <div>{{ surNameOfContactPerson }} {{ firstNameOfContactPerson }} {{ addressOfContactPerson }} {{ phoneNumberOfContactPerson }} {{ emailOfContactPerson }}</div>
+                  </td>
+                  <td>
+                    Telephone no. of company/organisation:
+                    <div>{{ isdCodeOfInvitingOrganisation }}-{{ phoneNumberOfInvitingOrganisation }}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="num-padding num-padding-3" colspan="2">
+                    <span class="numbers">*32.</span>Cost of travelling and living during the applicant’s stay is covered:
+                  </td>
+                </tr>
+                <tr>
+                  {{#ifCond costOfTravelling 'BY_THE_APPLICANT' }}
+                  <td>
+                    <ol class="list-square">
+                      <li class="active">by the applicant himself/herself</li>
+                    </ol>
+                    <div class="mb-15">Means of support:</div>
+                    <ol class="list-square">
+                      {{#ifCond meansOfSupport 'Cash' }}<li class="active">Cash</li>{{else}}<li>Cash</li>{{/ifCond}}
+                      {{#ifCond meansOfSupport "Traveller's Cheque" }}<li class="active">Traveller's cheques</li>{{else}}<li>Traveller’s cheques</li>{{/ifCond}}
+                      {{#ifCond meansOfSupport 'Credit Card' }}<li class="active">Credit card</li>{{else}}<li>Credit card</li>{{/ifCond}}
+                      {{#ifCond meansOfSupport 'Pre-Paid Accommodation' }}<li class="active">Pre-paid accommodation</li>{{else}}<li>Pre-paid accommodation</li>{{/ifCond}}
+                      {{#ifCond meansOfSupport 'Pre-Paid Transport' }}<li class="active">Pre-paid transport</li>{{else}}<li>Pre-paid transport</li>{{/ifCond}}
+                      {{#includes meansOfSupport "%7B%22data%22%3A%5B%22Cash%22%2C%22Traveller%27s%20Cheque%22%2C%22Credit%20Card%22%2C%22Pre-Paid%20Accommodation%22%2C%22Pre-Paid%20Transport%22%5D%7D" }}<li>Other (please specify):</li>{{else}}<li class="active">Other (please specify): {{ otherMeansOfSupport }}</li>{{/includes}}
+                    </ol>
+                  </td>
+                  {{else}}
+                  <td>
+                    <ol class="list-square">
+                      <li>by the applicant himself/herself</li>
+                    </ol>
+                    <div class="mb-15">Means of support:</div>
+                    <ol class="list-square">
+                      <li>Cash</li>
+                      <li>Traveller’s cheques</li>
+                      <li>Credit card</li>
+                      <li>Pre-paid accommodation</li>
+                      <li>Pre-paid transport</li>
+                      <li>Other (please specify):</li>
+                    </ol>
+                  </td>
+                  {{/ifCond}}
+                  {{#ifCond costOfTravelling 'BY_A_APPLICANT' }}
+                  <td>
+                    <ol class="list-square">
+                      <li class="active">by a sponsor (host, company, organisation), please specify</li>
+                    </ol>
+                    <div>
+                      <ol class="list-square list-square-inline" style="display: inline-block;">
+                        <li style="margin-right: 0;">referred to in field 30 or 31</li>
+                      </ol>
+                      <ol class="list-square list-square-inline" style="display: inline-block;">
+                        <li class="active">other (please specify):</li> <span>{{ sponser }}</span>
+                      </ol>
+                    </div>
+                    <div class="mb-15">Means of support:</div>
+                    <ol class="list-square">
+                      {{#ifCond meansOfSupport 'Cash' }}<li class="active">Cash</li>{{else}}<li>Cash</li>{{/ifCond}}
+                      {{#ifCond meansOfSupport 'Accommodation provided' }}<li class="active">Accommodation provided</li>{{else}}<li>Accommodation provided</li>{{/ifCond}}
+                      {{#ifCond meansOfSupport 'All expenses covered during the stay' }}<li class="active">All expenses covered during the stay</li>{{else}}<li>All expenses covered during the stay</li>{{/ifCond}}
+                      {{#ifCond meansOfSupport 'Pre-paid transport' }}<li class="active">Pre-paid transport</li>{{else}}<li>Pre-paid transport</li>{{/ifCond}}
+                      {{#includes meansOfSupport "%7B%22data%22%3A%5B%22Cash%22%2C%22Accommodation%20provided%22%2C%22All%20expenses%20covered%20during%20the%20stay%22%2C%22Pre-paid%20transport%22%5D%7D" }}<li>Other (please specify):</li>{{else}}<li class="active">Other (please specify): {{ otherMeansOfSupport }}</li>{{/includes}}
+                    </ol>
+                  </td>
+                  {{else}}
+                  <td>
+                    <ol class="list-square">
+                      <li>by a sponsor (host, company, organisation), please specify</li>
+                    </ol>
+                    <div>
+                      <ol class="list-square list-square-inline" style="display: inline-block;">
+                        <li style="margin-right: 0;">referred to in field 30 or 31</li>
+                      </ol>
+                      <ol class="list-square list-square-inline" style="display: inline-block;">
+                        <li>other (please specify):</li>
+                      </ol>
+                    </div>
+                    <div class="mb-15">Means of support:</div>
+                    <ol class="list-square">
+                      <li>Cash</li>
+                      <li>Accommodation provided</li>
+                      <li>All expenses covered during the stay</li>
+                      <li>Pre-paid transport</li>
+                      <li>Other (please specify):</li>
+                    </ol>
+                  </td>
+                  {{/ifCond}}
+                </tr>
+              </table>
+            </td>
+            <td class="col-w">&nbsp;</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <div class="bottom-line">
+    <div class="brd-bottom-1" style="padding: 10px 0;">
+    </div>
+    <div class="text-right">3</div>
+  </div>
+</div>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+<mat-form-field appearance="outline" class="w-100">
+  <mat-label><ng-content></ng-content></mat-label>
+  <mat-select name="filtername" [formControlName]="controlName">
+    <mat-option>
+      <ngx-mat-select-search
+        [placeholderLabel]="'boCommonSections.buttons.button3' | translate"
+        noEntriesFoundLabel=""
+        [formControl]="searchList"
+        [change]="changeDrpValues()"
+      >
+        <i class="fa fa-close"></i>
+      </ngx-mat-select-search>
+    </mat-option>
+    <mat-option *ngFor="let filtered of filteredList" [value]="filtered['id']">
+      {{ filtered['name'] }}
+    </mat-option>
+  </mat-select>
+  <div matSuffix *ngIf="formGrp.get(controlName).value">
+    <mat-icon (click)="formGrp.get(controlName).setValue(''); $event.stopPropagation()">clear </mat-icon>
+  </div>
+</mat-form-field>

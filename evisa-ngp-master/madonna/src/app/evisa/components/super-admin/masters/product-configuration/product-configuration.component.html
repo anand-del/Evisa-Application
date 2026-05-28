@@ -1,0 +1,102 @@
+<div class="sidenav-right">
+  <div class="sidenav-right-inner">
+    <div class="container-fluid">
+      <div class="row mb-10">
+        <div class="col-12 col-md-3">
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-label>{{ 'boCommonSections.placeHolder.label1' | translate }}</mat-label>
+            <input
+              matInput
+              type="text"
+              (keyup)="doFilter($event)"
+              placeholder="{{ 'boCommonSections.placeHolder.label1' | translate }}"
+            />
+          </mat-form-field>
+        </div>
+      </div>
+      <infinite-scroll class="table-responsive" style="max-height: calc(100vh - 145px)">
+        <table mat-table matSort [dataSource]="dataSource" multiTemplateDataRows class="ff-400 w-100" (matSortChange)="sortData($event)">
+          <ng-container matColumnDef="{{ column }}" *ngFor="let column of columnsToDisplay; let ind = index">
+            <ng-container *ngIf="!utilityService.compareValues(column, 'Action')">
+              <td *matCellDef="let row">
+                <div>
+                  <div [ngSwitch]="getFieldType(column, row)">
+                    <div *ngSwitchCase="'toggle'">
+                      <ng-container>
+                        <mat-slide-toggle name="{{ column }}" [(ngModel)]="row[column]" [checked]="row[column]" disabled="true">
+                        </mat-slide-toggle>
+                      </ng-container>
+                    </div>
+                    <div *ngSwitchCase="'dropdown'">
+                      <ng-container>
+                        {{ setDropdownData(row, column) }}
+                      </ng-container>
+                    </div>
+                    <div *ngSwitchCase="'file'">
+                      <ng-container>
+                        <button
+                          mat-flat-button
+                          class="btn btn-brand-blue mr-10"
+                          [disabled]="addnewRecord"
+                          (click)="downloadFile(row, column)"
+                        >
+                          <i class="fa fa-download"></i>
+                        </button>
+                      </ng-container>
+                    </div>
+                    <div *ngSwitchDefault>
+                      {{ row[column] }}
+                    </div>
+                  </div>
+                </div>
+              </td>
+            </ng-container>
+            <ng-container *ngIf="utilityService.compareValues(column, 'Action')">
+              <th class="chk-box-space bg-light" mat-header-cell *matHeaderCellDef>
+                <!-- <button
+                  mat-flat-button
+                  class="btn btn-brand-blue mr-10"
+                  [disabled]="addnewRecord"
+                  (click)="addBlanckCheckList()"
+                  title="{{ 'lstTable.buttons.button4' | translate }}"
+                >
+                  <i class="fa fa-plus"></i>
+                </button> -->
+              </th>
+              <td *matCellDef="let row">
+                <button
+                  mat-flat-button
+                  class="btn btn-brand-blue mr-10"
+                  *ngIf="editableRow != row.id"
+                  (click)="editEnable(row)"
+                  title="{{ 'lstTable.buttons.button1' | translate }}"
+                >
+                  <i class="fa fa-pencil"></i>
+                </button>
+              </td>
+            </ng-container>
+            <ng-container>
+              <th class="bg-light" mat-sort-header="{{ column }}" mat-header-cell *matHeaderCellDef>
+                {{ column | uppercase }}
+              </th>
+              <td *matCellDef="let element">
+                {{ element[column] }}
+              </td>
+            </ng-container>
+          </ng-container>
+          <tr mat-header-row *matHeaderRowDef="columnsToDisplay; sticky: true"></tr>
+          <tr
+            mat-row
+            *matRowDef="let row; let odd = odd; columns: columnsToDisplay"
+            [ngClass]="{ '': odd }"
+            class="example-element-row cursor-pointer"
+            [id]="row.id"
+          ></tr>
+        </table>
+      </infinite-scroll>
+      <div class="p-10 bg-light c-black text-center rounded-5" *ngIf="!masterData?.length">
+        {{ 'boCommonSections.messages.successMessages.message2' | translate }}
+      </div>
+    </div>
+  </div>
+</div>

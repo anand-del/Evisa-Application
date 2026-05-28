@@ -1,0 +1,75 @@
+{    
+    "JWTSecretKey": "bd5ad1e0441ce0a97a8d5af7dbdc96a45845778a4b06bb34acc67a9e5d08e3263a8b74188a2fd898686de7168300c6375b1a3d1a43d373b064b86a89217573ea0c4de7dc278ec94de7004e7aba7dbac9",
+    "applicationId": "da5a27ad",
+    "PI_SALT": "86e8a5f51e12023bd2d9867a55fa61d1",
+    "PS_SALT": "5a4e2bfa6a0fc4ffc26316268b5c3440c5ec0d7839eb7eeb6db9fc29aa058cdd5185d3bba53d34ba35a76d525b44e3be",
+    "excludeAuthorizationURLs": [
+        "login",
+        "language",
+        "forgotpassword",
+        "verifyauth",
+        "resetpassword",
+        "evisa/notification",
+        "bi/application",
+        "bi/document",
+        "reject-application",
+        "approve-application",
+        "request-additional-documents",
+        "get-application-status",
+        "bi/documentdownload"
+    ],    
+    "angular": {
+        "rootUrl": "https://qataruat-app.vfsevisa.com/",
+        "madonnaRootUrl": "https://qataruat-ops.vfsevisa.com/"
+    },
+    "api_endpoint": "https://qauat-api-ops.vfsevisa.com/",
+    "asset_url": "assets/images/",    
+    "about_us": "http://www.vfsglobal.com/about_us/company_profile.asp",
+    "taiger": {
+        "URL": "http://imatch-vfs-preprod.taiger.io/gateway",   
+        "userName": "0ff3ee9b2bb0e8b5983f7e12cc67b4d2",
+        "password": "b7be26da3a2b1957704902ca6dbb9f8c",
+        "country": "SINGAPORE",
+        "language": "English"
+    },
+    "magic_numbers": {
+        "JPG": "ffd8ffe0",
+        "PDF": "25504446",
+        "DOC": "d0cf11e0",
+        "DOCX": "504b0304",
+        "PNG":  "89504e47"
+      },
+    "document_include_extensions": ["jpg", "jpeg", "pdf", "doc", "docx","png"],
+    "document_exclude_extensions": ["exe", "bmp", "txt", "msi", "js", "jar"],
+    "included_mime_types": ["jpg", "jpeg", "pdf", "vnd.openxmlformats-officedocument.wordprocessingml.document", "msword", "png"],
+    "imageMimeTypes": ["jpg", "jpeg", "png"],
+    "pdfMimeTypes": ["pdf"],
+    "docMimeTypes": ["vnd.openxmlformats-officedocument.wordprocessingml.document", "msword"],
+    "newrelic": {
+        "license": "6d33c0c2faa1404e2919e9de0b349dcfdcb1b1fab411a4a24dd303a5800bef65d726b1fccb6a45ca092a6721790a3661"
+    },    
+    "eventhistoryHeader":["status", "createdDateTime", "reviewedBy", "comments"],
+    "eventhistoryHeaderES":["Estado", "Fecha y hora de creación", "Revisado por", "comentarios"],
+    "checkListHeader": ["description", "isActive", "Action"],
+    "recaptcha": {
+        "recaptchaV3SiteKey": "6LdCKvMUAAAAAAqvNJOrDEEDBG9CPBw925vCywii",
+        "siteKey": "6LdCKvMUAAAAAD8e9zlp-G0fCQsz9MdmUlpPxd4e",
+        "siteUrl": "https://www.recaptcha.net/recaptcha/api/siteverify?secret="
+    },
+    "allowedOrigin" : ["https://uat-ops.vfsevisa.com", "https://uat-ops.vfsevisa.com", "uat-ops.vfsevisa.com","https://sauat-ops.vfsevisa.com","sauat-ops.vfsevisa.com","https://qataruat-ops.vfsevisa.com","http://qataruat-ops.vfsevisa.com","qataruat-ops.vfsevisa.com","https://qauat-ops.vfsevisa.com","qauat-ops.vfsevisa.com"],
+    "fieldsHistoryHeader":["UpdatedBy", "Label", "Old Value", "Updated Value", "Updated Date Time"],
+    "fieldsHistoryHeaderES":["Actualizado por", "Label", "Valor antiguo", "Valor actualizado", "Hora de fecha actualizada"],
+    "spanishTranslation": {
+        "ApplicantName": "Nombre del solicitante",
+        "PassportNo": "Número de pasaporte"
+        },
+    "thaiExtTranslation": {
+        "ApplicantName": "Name - Surname / ชื่อ - นามสกุล",
+        "WebRefNo": "ชื่อ-นามสกุลผู้ชำระเงิน",
+        "PassportNo": "Passport no / หมายเลขพาสปอร์ต"
+    },
+    "languageCodes": {
+        "English": "en-US",
+        "Spanish": "es-ES"
+    }
+}

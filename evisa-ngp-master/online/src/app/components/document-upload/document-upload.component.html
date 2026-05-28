@@ -1,0 +1,161 @@
+<section class="container py-15 py-md-30">
+  <form [formGroup]="form" (keydown.enter)="$event.preventDefault()">
+    <mat-card class="form-card">
+      <h1 class="fs-24 fs-sm-42 mb-20">{{ 'documentUpload.headerLabel.label1' | translate }}</h1>
+      <p class="c-brand-grey-para">{{ 'documentUpload.pageDetails.para1' | translate }}</p>
+      <ng-container *ngIf="documentList?.length > 0">
+        <ng-container *ngFor="let doc of documentList; trackBy: trackByFn">
+          <div class="card-upload-document" [ngClass]="{ 'form-error': displayFormErrors(doc), 'disabled': disabledSection(doc) }">
+            <div class="errorMessage" *ngIf="form.get(doc?.logicalName)?.touched">
+              <div class="errorMessage c-brand-error" *ngIf="doc?.incorrect && !doc?.incorrectDocCount">
+                {{
+                  'documentUpload.messages.errorMessages.message1'
+                    | translate: { fileTypes: doc?.fileTypes | join, allowedMaxFileSize: utilityService.kbTomb(doc?.allowedMaxFileSize) }
+                }}
+              </div>
+              <div class="errorMessage c-brand-error" *ngIf="!doc?.incorrect && doc?.incorrectDocCount">
+                {{ 'documentUpload.messages.errorMessages.message6' | translate }}
+              </div>
+              <div
+                class="errorMessage c-brand-error"
+                *ngIf="!doc?.incorrect && !doc?.incorrectDocCount && form.get(doc?.logicalName)?.errors?.required"
+              >
+                {{ 'documentUpload.messages.errorMessages.message5' | translate }}
+              </div>
+            </div>
+            <ngx-file-drop
+              dropZoneLabel="{{ 'additionalDocument.pageDetails.para3' | translate }}"
+              (onFileDrop)="fileDropped($event, doc)"
+              [accept]="doc?.fileTypes | join"
+              (onFileLeave)="onFileLeave(doc)"
+              (onFileOver)="onFileOver(doc)"
+              [multiple]="doc?.multiple"
+            >
+              <ng-template ngx-file-drop-content-tmp let-openFileSelector="openFileSelector">
+                <div class="card">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                      <span>{{ doc?.displayName }}</span>
+                      <span *ngIf="doc?.required" class="asterisk"> *</span>
+                      <i matTooltip="{{ doc?.toolTip }}" class="brand-tooltip fa fa-info" *ngIf="doc?.toolTip"></i>
+                      <a
+                        *ngIf="doc?.showSampleFile"
+                        class="ml-10 c-brand-orange fs-14 text-decoration-underline cursor-pointer"
+                        target="_blank"
+                        (click)="openFileOnNewTab(doc?.logicalName, 'pdf', doc?.displayName)"
+                        >{{ 'documentUpload.pageDetails.para5' | translate }}</a
+                      >
+                    </h5>
+                    <p class="card-text">
+                      {{ doc?.subText1 }}
+                    </p>
+                    <div class="row mb-10" *ngIf="isCopiedAllowedCheck(doc)">
+                      <div class="align-items-center d-flex pl-15 mb-15 mb-sm-0">
+                        <mat-checkbox
+                          class="mat-checkbox-brand mr-5"
+                          (change)="isCopiedAllowedCheckboxClick($event, doc)"
+                          [checked]="!!doc?.isCopied"
+                        >
+                          {{ 'commonSections.pageDetails.para4' | translate: { applicantName: primaryApplicantDetails?.applicantName } }}
+                        </mat-checkbox>
+                      </div>
+                    </div>
+
+                    <!--For File Type 2-->
+                    <div *ngIf="showCheckBoxForTypeTwo(doc)" class=" {{ doc?.logicalName }}Checkbox">
+                      <mat-checkbox
+                        class="mat-checkbox-brand mr-5"
+                        (change)="isArrivalDepartureSameCheckboxClick($event, doc)"
+                        [checked]="checkDependentDocStatus(doc)"
+                      >
+                        <span class="text-wrap">{{ 'documentUpload.pageDetails.para4' | translate }}</span>
+                      </mat-checkbox>
+                    </div>
+                    <!--End-->
+                    <div class="row justify-content-end file-path-box" *ngFor="let uploadedDoc of doc.data; trackBy: trackByFn">
+                      <div class="col-12 col-sm file-name text-overflow mb-12 mb-sm-0">
+                        <div class="check-mark text-center bg-brand-green">✓</div>
+                        {{ uploadedDoc?.fileName || uploadedDoc?.name }}
+                      </div>
+                      <div
+                        class="col-auto c-brand-grey-para text-decoration-underline cursor-pointer pl-0"
+                        (click)="previewDocument(uploadedDoc)"
+                      >
+                        {{ 'documentUpload.headerLabel.label4' | translate }}
+                      </div>
+                      <div *ngIf="!(sessionService.tenent == 'thai' && doc?.documentId === 12)"
+                        class="col-auto c-brand-error text-decoration-underline cursor-pointer px-0"
+                        (click)="openFileSelector(); openReplaceFile(uploadedDoc)"
+                      >
+                        {{ 'commonSections.buttons.button18' | translate }}
+                      </div>
+                      <div *ngIf="sessionService.tenent == 'thai' && doc?.documentId === 12"
+                        class="col-auto c-brand-error text-decoration-underline cursor-pointer px-0"
+                        (click)="openCropModal(doc, true)"
+                      >
+                        {{ 'commonSections.buttons.button18' | translate }}
+                      </div>
+                      <div
+                        class="col-auto c-brand-orange text-decoration-underline cursor-pointer pr-0"
+                        (click)="openRemoveConfirmation(uploadedDoc)"
+                      >
+                        {{ 'dashboard.buttons.button1' | translate }}
+                      </div>
+                    </div>
+                    <div class="fs-12 mt-5">
+                      {{
+                        'documentUpload.pageDetails.para2'
+                          | translate
+                            : { fileTypes: doc?.fileTypes | join, allowedMaxFileSize: utilityService.kbTomb(doc?.allowedMaxFileSize) }
+                      }}
+                    </div>
+                   
+                    <div
+                      class="file-upload-wrapper mt-5"
+                      *ngIf="!form.get(doc?.logicalName)?.value || doc?.multiple == true || doc?.data?.length === 0"
+                    >
+                      <button class="file-browse" type="button" (click)="openFileSelector()" *ngIf="(doc?.data?.length === 0)&&(!(sessionService.tenent == 'thai' && doc?.documentId === 12)) ">
+                        {{ 'documentUpload.buttons.button1' | translate }}
+                      </button>
+                      <button
+                        class="file-browse"
+                        type="button"
+                        (click)="openFileSelector()"
+                        *ngIf="doc?.multiple == true && doc?.data?.length > 0"
+                      >
+                        {{ 'documentUpload.buttons.button3' | translate }}
+                      </button>
+                      <button class="file-browse" type="button" *ngIf="sessionService.tenent == 'thai' && doc?.documentId === 12" (click)="openCropModal(doc, false)"> 
+                        {{ 'documentUpload.buttons.button4' | translate }}
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </ng-template>
+            </ngx-file-drop>
+          </div>
+        </ng-container>
+      </ng-container>
+    </mat-card>
+    <mat-card class="form-card p-0 border-0 shadow-none">
+      <div class="row">
+        <div *ngIf="utilityService.strictCompare(pageType, routeName.DOCUMENT_UPLOAD)" class="col-12 col-sm-6 mt-20">
+          <button mat-stroked-button class="btn mat-btn-lg btn-block btn-outline-brand-orange" (click)="routePrevious()">
+            {{ 'commonSections.buttons.button8' | translate }}
+          </button>
+        </div>
+        <div
+          [ngClass]="utilityService.strictCompare(pageType, routeName.DOCUMENT_UPLOAD) ? 'col-12 col-sm-6 mt-20' : 'col-12 col-sm-12 mt-20'"
+        >
+          <button
+            mat-raised-button
+            class="btn mat-btn-lg btn-block btn-brand-orange"
+            (click)="saveFormAndContinue(appConstants.modules.DOCUMENT_UPLOAD, form)"
+          >
+            {{ 'commonSections.buttons.button9' | translate }}
+          </button>
+        </div>
+      </div>
+    </mat-card>
+  </form>
+</section>

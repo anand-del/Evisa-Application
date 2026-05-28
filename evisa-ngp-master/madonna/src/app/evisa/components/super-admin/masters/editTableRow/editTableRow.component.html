@@ -1,0 +1,271 @@
+<div *ngIf="loadingComplete && dataToDisplay === 'form'">
+  <div class="row align-items-end" [formGroup]="masterTableForm">
+    <ng-container *ngFor="let control of formControls">
+      <ng-container [ngSwitch]="control.type">
+        <div class="col-4" *ngIf="!control.autoIncrement">
+          <ng-container *ngSwitchCase="'text'">
+            <div *ngIf="!control.autoIncrement">
+              <div class="form-group">
+                <mat-form-field appearance="outline" class="w-100">
+                  <mat-label>{{ control.label }}<span class="c-brand-error" *ngIf="control.required">*</span></mat-label>
+                  <input
+                    type="text"
+                    matInput
+                    [id]="control.key + '-' + row.id"
+                    placeholder="{{ control.key }}"
+                    [formControlName]="control.key"
+                    (change)="onChange(control.key, false)"
+                    name="{{ control.key }}"
+                  />
+                </mat-form-field>
+              </div>
+            </div>
+          </ng-container>
+          <ng-container *ngSwitchCase="'password'">
+            <div class="form-group">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>{{ control.label }}<span class="c-brand-error" *ngIf="control.required">*</span></mat-label>
+                <input
+                  type="password"
+                  matInput
+                  [id]="control.key + '-' + row.id"
+                  placeholder="{{ control.key }}"
+                  [type]="passwordToogle ? 'password' : 'text'"
+                  [formControlName]="control.key"
+                  (change)="onChange(control.key, false)"
+                  name="{{ control.key }}"
+                  autocomplete="new-password"
+                />
+                <mat-icon class="cursor-pointer" matSuffix (click)="passwordToogle = !passwordToogle">
+                  {{ passwordToogle ? 'visibility_off' : 'visibility' }}</mat-icon
+                >
+              </mat-form-field>
+            </div>
+          </ng-container>
+          <ng-container *ngSwitchCase="'textarea'">
+            <div class="form-group">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>{{ control.label }}<span class="c-brand-error" *ngIf="control.required">*</span></mat-label>
+                <textarea
+                  matInput
+                  [id]="control.key + '-' + row.id"
+                  placeholder="{{ control.key }}"
+                  rows="2"
+                  name="{{ control.key }}"
+                  [formControlName]="control.key"
+                  (change)="onChange(control.key, true)"
+                ></textarea>
+              </mat-form-field>
+            </div>
+          </ng-container>
+          <ng-container *ngSwitchCase="'toggle'">
+            <div class="form-group">
+              <div>{{ control.label }}<span class="c-brand-error" *ngIf="control.required">*</span></div>
+              <mat-slide-toggle
+                name="{{ control.key }}"
+                [id]="control.key + '-' + row.id"
+                [formControlName]="control.key"
+                [checked]="control.key.value"
+              >
+              </mat-slide-toggle>
+            </div>
+          </ng-container>
+          <ng-container *ngSwitchCase="'datepicker'">
+            <div class="datepicker-div form-group">
+              <mat-label>{{ control.label }}<span class="c-brand-error" *ngIf="control.required">*</span></mat-label>
+              <input
+                class="form-control input-lg mt-5"
+                ngbDatepicker
+                #datePickerReference="ngbDatepicker"
+                [id]="control.key + '-' + row.id"
+                (keyup)="addSlash($event)"
+                placeholder="{{ control.label }}"
+                [formControlName]="control.key"
+                (change)="onChange(control.key, false)"
+                name="{{ control.key }}"
+              />
+              <div class="input-group-addon" (click)="datePickerReference.toggle()"></div>
+            </div>
+          </ng-container>
+          <ng-container *ngSwitchCase="'dropdown'">
+            <div class="form-group">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>{{ control.label }}<span class="c-brand-error" *ngIf="control.required">*</span></mat-label>
+                <mat-select
+                  [compareWith]="compareFunction"
+                  [id]="control.key + '-' + row.id"
+                  [formControlName]="control.key"
+                  (change)="onChange(control.key, false)"
+                >
+                  <mat-option [value]="option.id" *ngFor="let option of masterDropdownList[control.key]">{{ option.name }}</mat-option>
+                </mat-select>
+              </mat-form-field>
+            </div>
+          </ng-container>
+          <ng-container *ngSwitchCase="'file'">
+            <div class="form-group">
+              <mat-label>{{ control.label }}<span class="c-brand-error" *ngIf="control.required">*</span></mat-label>
+              <input
+                [id]="control.key + '-' + 'fileInput'"
+                hidden="true"
+                type="file"
+                onclick="this.value=null"
+                (change)="fileInputChange($event, control.key, control.keyName)"
+              />
+            </div>
+            <button mat-flat-button color="primary" (click)="fileInputClick(control.key)">Choose File</button>
+          </ng-container>
+          <ng-container *ngSwitchDefault>
+            <div class="form-group">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>{{ control.label }}<span class="c-brand-error" *ngIf="control.required">*</span></mat-label>
+                <input
+                  type="text"
+                  [id]="control.key + '-' + row.id"
+                  matInput
+                  placeholder="{{ control.key }}"
+                  [formControlName]="control.key"
+                  (change)="onChange(control.key, false)"
+                  name="{{ control.key }}"
+                />
+              </mat-form-field>
+            </div>
+          </ng-container>
+          <mat-error *ngIf="saveAttempt && masterTableForm?.get(control.key)?.hasError('required')">{{
+            'boCommonSections.messages.requiredMessages.message1' | translate
+          }}</mat-error>
+          <mat-error *ngIf="saveAttempt && masterTableForm?.get(control.key)?.hasError('pattern')">{{
+            'boCommonSections.messages.errorMessages.message8' | translate
+          }}</mat-error>
+          <mat-error *ngIf="saveAttempt && masterTableForm?.get(control.key)?.hasError('invalidJson')">{{
+            'boCommonSections.messages.errorMessages.message8' | translate
+          }}</mat-error>
+          <mat-error *ngIf="saveAttempt && masterTableForm?.get(control.key)?.hasError('maxlength')">
+            {{ 'boCommonSections.messages.errorMessages.message10' | translate }}{{ control.maxLength }}</mat-error
+          >
+          <mat-error *ngIf="saveAttempt && masterTableForm?.get(control.key)?.hasError('minlength')">
+            {{ 'boCommonSections.messages.errorMessages.message10' | translate }}{{ control.minLength }}
+          </mat-error>
+        </div>
+      </ng-container>
+    </ng-container>
+  </div>
+  <div class="text-right">
+    <button
+      mat-flat-button
+      class="btn btn-brand-blue mr-5"
+      (click)="saveButtonClick()"
+      title="{{ 'commonSections.buttons.button16' | translate }}"
+    >
+      {{ 'commonSections.buttons.button16' | translate }}
+    </button>
+    <button
+      mat-flat-button
+      class="btn btn-brand-blue"
+      (click)="cancelButtonClick()"
+      title="{{ 'commonSections.buttons.button3' | translate }}"
+    >
+      {{ 'commonSections.buttons.button3' | translate }}
+    </button>
+  </div>
+</div>
+<div class="position-relative" *ngIf="loadingComplete && dataToDisplay === 'table'">
+  <div class="position-absolute right-n15 top-n20" (click)="dialogRef.close()">
+    <i class="fa fa-close cursor-pointer"></i>
+  </div>
+  <div class="container-fluid">
+    <div class="row mb-10">
+      <div class="col-12 col-md-3">
+        <mat-form-field appearance="outline" class="w-100">
+          <mat-label>{{ 'boCommonSections.placeHolder.label1' | translate }}</mat-label>
+          <input
+            matInput
+            type="text"
+            (keyup)="doFilter($event)"
+            placeholder="{{ 'boCommonSections.placeHolder.label1' | translate }}"
+          />
+        </mat-form-field>
+      </div>
+    </div>
+    <infinite-scroll class="table-responsive" style="max-height: calc(100vh - 135px)">
+      <table mat-table matSort [dataSource]="dataSource" multiTemplateDataRows class="ff-400 w-100" (matSortChange)="sortData($event)">
+        <ng-container matColumnDef="{{ column }}" *ngFor="let column of columnsToDisplay; let ind = index">
+          <ng-container *ngIf="!utilityService.compareValues(column, 'Action')">
+            <td *matCellDef="let row">
+              <div>
+                <div [ngSwitch]="getFieldType(column)">
+                  <div *ngSwitchCase="'toggle'">
+                    <ng-container>
+                      <mat-slide-toggle
+                        name="{{ column }}"
+                        [(ngModel)]="row[column]"
+                        [checked]="row[column]"
+                        disabled="true"
+                        (change)="saveButtonClick()"
+                      >
+                      </mat-slide-toggle>
+                    </ng-container>
+                  </div>
+                  <div *ngSwitchCase="'dropdown'">
+                    <ng-container>
+                      {{ setDropdownData(row, column) }}
+                    </ng-container>
+                  </div>
+                  <div *ngSwitchCase="'link'">
+                    <button mat-flat-button class="btn btn-brand-blue mr-10" title="{{ 'lstTable.buttons.button4' | translate }}">
+                      <i class="fa fa-plus"></i>
+                    </button>
+                  </div>
+                  <div *ngSwitchDefault>
+                    {{ row[column] }}
+                  </div>
+                </div>
+              </div>
+            </td>
+          </ng-container>
+          <ng-container *ngIf="utilityService.compareValues(column, 'Action')">
+            <th class="chk-box-space bg-light" mat-header-cell *matHeaderCellDef>
+              <button
+                mat-flat-button
+                class="btn btn-brand-blue mr-10"
+                (click)="addBlanckCheckList()"
+                title="{{ 'lstTable.buttons.button4' | translate }}"
+              >
+                <i class="fa fa-plus"></i>
+              </button>
+            </th>
+            <td *matCellDef="let row">
+              <button
+                mat-flat-button
+                class="btn btn-brand-blue mr-10"
+                (click)="editEnable(row)"
+                title="{{ 'lstTable.buttons.button1' | translate }}"
+              >
+                <i class="fa fa-pencil"></i>
+              </button>
+            </td>
+          </ng-container>
+          <ng-container>
+            <th class="bg-light" mat-sort-header="{{ column }}" mat-header-cell *matHeaderCellDef>
+              {{ column | uppercase }}
+            </th>
+            <td *matCellDef="let element">
+              {{ element[column] }}
+            </td>
+          </ng-container>
+        </ng-container>
+        <tr mat-header-row *matHeaderRowDef="columnsToDisplay; sticky: true"></tr>
+        <tr
+          mat-row
+          *matRowDef="let row; let odd = odd; columns: columnsToDisplay"
+          [ngClass]="{ '': odd }"
+          class="example-element-row cursor-pointer"
+          [id]="row.id"
+        ></tr>
+      </table>
+    </infinite-scroll>
+    <div class="p-10 bg-light c-black text-center rounded-5" *ngIf="!masterData?.length">
+      {{ 'boCommonSections.messages.successMessages.message2' | translate }}
+    </div>
+  </div>
+</div>

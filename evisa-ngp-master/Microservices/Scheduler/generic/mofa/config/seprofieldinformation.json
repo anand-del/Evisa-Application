@@ -1,0 +1,228 @@
+{
+  "SerproFieldInformation": {
+    "Field": [
+      {
+        "No": "22",
+        "Name": "mae.dataNascimento",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Since applicant provided mother details.Hence, enter valid mother date of birth."
+      },
+      {
+        "No": "22",
+        "Name": "dataNascMae",
+        "SerproError": "Data de Nascimento da Mãe cannot be after Birth Date",
+        "Resolution": "Date of Birth of the Mother cannot be after the applicant birth Date (mm/dd/yyyy)."
+      },
+      {
+        "No": "27",
+        "Name": "dataNascPai",
+        "SerproError": "Data de Nascimento do Pai cannot be after Birth Date",
+        "Resolution": "Date of Birth of the Father cannot be after the applicant birth Date (mm/dd/yyyy)"
+      },
+      {
+        "No": "27",
+        "Name": "pai.dataNascimento",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Since applicant provided father details. Hence, enter valid father date of birth."
+      },
+      {
+        "No": "52",
+        "Name": "uploadArqDig",
+        "SerproError": "A soma de todos os arquivos ultrapassa o limite de 2MB",
+        "Resolution": "Sum of all documents size exceeded more than 2MB."
+      },
+      {
+        "No": "14",
+        "Name": "nomesAnteriores.motivo",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Applicant has provided former name change details. Henece, please select valid name change reason."
+      },
+      {
+        "No": "45",
+        "Name": "formaContatoEVisaDTO.conteudo",
+        "SerproError": "Email inválido",
+        "Resolution": "Please enter the valid primary email id of the applicant"
+      },
+      {
+        "No": "45",
+        "Name": "formaContatoEVisaDTO.conteudo",
+        "SerproError": "Invalid Email",
+        "Resolution": "Please enter the valid primary email id of the applicant"
+      },
+      {
+        "No": "9",
+        "Name": "sexo",
+        "SerproError": "Email inválido",
+        "Resolution": "Plese select valid gender of the applicant"
+      },
+      {
+        "No": "41",
+        "Name": "numeroDocumento",
+        "SerproError": "Tamanho máximo do campo excedido.",
+        "Resolution": "Applicant passport number exceeded more than 9 charecters length as per the ministry specification."
+      },
+      {
+        "No": "17",
+        "Name": "paisNacionalidade",
+        "SerproError": "This consulate does not evaluate this nationality",
+        "Resolution": "Applicant juridisction is invalid.Please check with IT support team on this issue"
+      },
+      {
+        "No": "57",
+        "Name": "lotacao &lt;-&gt; paisNacionalidade",
+        "SerproError": "This consulate does not evaluate this nationality",
+        "Resolution": "Applicant juridisction is invalid.Please check with IT support team on this issue"
+      },
+      {
+        "No": "3",
+        "Name": "lotacao",
+        "SerproError": "msg.erro.mudança.lotacao.evisa",
+        "Resolution": "Applicant is not tagged to any jurisdiction.Please check with IT support team on this issue"
+      },
+      {
+        "No": "9",
+        "Name": "dataNascimento",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Please enter date of birth of the applicant."
+      },
+      {
+        "No": "9",
+        "Name": "dataNascimento",
+        "SerproError": "Applicant minor of age. It requires the inclusion of Mother's, Father's or the Legal Representative's data",
+        "Resolution": "Applicant minor of age. It requires the inclusion of Mother's, Father's or the Legal Representative's data."
+      },
+      {
+        "No": "9",
+        "Name": "dataNascimento",
+        "SerproError": "Requerente menor de Idade. É necessário o preenchimento dos dados da Mãe, do Pai ou do Responsável Legal.",
+        "Resolution": "Since applicant is minor.Hence, it is necessary to fill in the data of the Mother, Father or Legal Guardian."
+      },
+      {
+        "No": "9",
+        "Name": "aprovacaoViagemMenor",
+        "SerproError": "Parents must be informed according to the type of travel approval informed for the minor.",
+        "Resolution": "Since applicant is minor.Hence, it is necessary to fill in the data of the Mother, Father or Legal Guardian."
+      },
+      {
+        "No": "55",
+        "Name": "arquivosDigitalizados.mimeType",
+        "SerproError": "The file sufix does not match MIME Type.",
+        "Resolution": "ocuments MIME types not matching as per the ministry specifications.Please check with IT support team on this issue"
+      },
+      {
+        "No": "52",
+        "Name": "arquivosDigitalizados",
+        "SerproError": "The application must contain a photo.",
+        "Resolution": "Applicant documents does not contain photo.Please check with IT support team on this issue."
+      },
+      {
+        "No": "52",
+        "Name": "arquivosDigitalizados",
+        "SerproError": "The photo should have at least 413x531 pixels.",
+        "Resolution": "The photo should have at least 413x531 pixels."
+      },
+      {
+        "No": "52",
+        "Name": "arquivosDigitalizados",
+        "SerproError": "The file shall not have more than 300KB.",
+        "Resolution": "Applicant Photo should not exceed more than 300KB in size.."
+      },
+      {
+        "No": "39",
+        "Name": "tipoDocumentoViagemVisto",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Please select valid passport travel document type."
+      },
+      {
+        "No": "46",
+        "Name": "idPais",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Applicant country of residence does not have corressponding mappings with ministry master data. Please check with support team on this."
+      },
+      {
+        "No": "55",
+        "Name": "arquivosDigitalizados.mimeType",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Please provide the applicant documents MIME type.Please check with IT support team on this issue"
+      },
+      {
+        "No": "56",
+        "Name": "arquivosDigitalizados.bytes",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Applicant documents does not contain photo/passport."
+      },
+      {
+        "No": "6",
+        "Name": "descricaoRequerimentoIncompleto",
+        "SerproError": "Mandatory Field",
+        "Resolution": "This is missing document case. Hence, Please provide the comments."
+      },
+      {
+        "No": "",
+        "Name": "motivoViagem",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Please provide valid purpose of your trip."
+      },
+      {
+        "No": "",
+        "Name": "ocupacao",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Please provide valid occupation."
+      },
+      {
+        "No": "58",
+        "Name": "aprovacaoViagemMenor",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Since applicant is minor.Hence, it is necessary to fill valid data of the Mother, Father or Legal Guardian."
+      },
+      {
+        "No": "59",
+        "Name": "radioNacionalidadeBR",
+        "SerproError": "Visa cannot be granted for Brazilian citizens.",
+        "Resolution": "Visa cannot be granted for Brazilian citizens."
+      },
+      {
+        "No": "60",
+        "Name": "arquivosDigitalizados.originalFileName <-> arquivosDigitalizados.mimeType",
+        "SerproError": "The file sufix does not match MIME Type.",
+        "Resolution": "Please check document file name, might be having extra JPG."
+      },
+      {
+        "No": "61",
+        "Name": "lotacao",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Please check State, City, Zipcode is provided correctly (State name might be others)"
+      },
+      {
+        "No": "62",
+        "Name": "lotacao",
+        "SerproError": "This consulate does not receive e-visa applications",
+        "Resolution": "Please check State, City, Zipcode is provided correctly (State name might be others)"
+      },
+      {
+        "No": "63",
+        "Name": "arquivosDigitalizados.mimeType",
+        "SerproError": "Invalid Domain",
+        "Resolution": "Please check document extension is JPG"
+      },
+      {
+        "No": "64",
+        "Name": "arquivosDigitalizados",
+        "SerproError": "The application must contain a passport image.",
+        "Resolution": "Please check document extension is JPG"
+      },
+      {
+        "No": "65",
+        "Name": "dtNA:0:prenomeAnterior",
+        "SerproError": "The completion of the field 'Given Names' is mandatory.",
+        "Resolution": "Please check former given name is provided"
+      },
+      {
+        "No": "66",
+        "Name": "uploadArqDig",
+        "SerproError": "The sum of all files exceeds the 5MB limit.",
+        "Resolution": "Please check documents which are provided should have total size below 5MB"
+      }
+    ]
+  }
+}

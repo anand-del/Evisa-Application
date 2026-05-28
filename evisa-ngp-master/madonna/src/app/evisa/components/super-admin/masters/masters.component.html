@@ -1,0 +1,37 @@
+<!-- sidenav-right start from here -->
+<div class="sidenav-right">
+    <div class="sidenav-right-inner">
+       <div class="sidenav-right-header">
+          <div class="row justify-content-between align-items-center">
+             <div class="col-md-3">
+                <mat-form-field appearance="outline" class="w-100">
+                    <mat-label>{{'master.formLabel.label1' | translate}}</mat-label>
+                   <mat-select placeholder="{{'master.formLabel.label1' | translate}}"
+                      (selectionChange)="changeParentRoute($event.value)" [(ngModel)]="activeParent">
+                      <mat-option *ngFor="let route of parentRoutes" [value]="route.routeUrl">
+                         {{route.name}}
+                      </mat-option>
+                   </mat-select>
+                </mat-form-field>
+             </div>
+             <div class="col-auto">
+                <ul class="nav vs-nav">
+                   <li class="nav-item" *ngFor="let childroute of childRoutes">
+                      <ng-container *ngIf="utilityService.compareValues(activeChild, childroute.routeUrl);">
+                         <a class="nav-link active">
+                            <span class="vs-nav-name mb-auto">{{childroute?.name}}</span>
+                         </a>
+                      </ng-container>
+                      <ng-container *ngIf="!utilityService.compareValues(activeChild, childroute.routeUrl)">
+                         <a class="nav-link" (click)="redirectToLocation(childroute.routeUrl)">
+                            <span class="vs-nav-name mb-auto">{{childroute?.name}}</span>
+                         </a>
+                      </ng-container>
+                   </li>
+                </ul>
+             </div>
+          </div>
+       </div>
+    </div>
+    <router-outlet></router-outlet> 
+ </div>

@@ -1,0 +1,85 @@
+<div class="mat-modal-container">
+    <!-- upload button -->
+    <div class="row">
+        <div class="col-12 col-lg">
+          <h6 class="modal-title pt-sm-10 pb-10">{{this.documentName}}</h6>
+        </div>
+        <div class="text-lg-right px-15">
+            <button class="btn btn-brand-orange mb-15 mr-25 mb-md-0" (click)="upload()" data-dismiss="modal">
+                {{ 'documentUpload.DocumentDetails.label12' | translate }}
+            </button>
+            <button class="position-relative bg-transparent border-0 p-0 focus-none z-index-999" mat-dialog-close>
+                <img class="cursor-pointer" src="assets/images/close-btn.png" alt="close-btn" />
+            </button>
+        </div>
+    </div>
+    <!-- upload button -->
+    <hr class="my-20 mx-n15 mx-sm-n24" />
+    <mat-dialog-content>
+        <!-- <div class="c-brand-grey-para fs-16 text-center fs-sm-18 py-5"> -->
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-lg-3 border-right-1">
+                        <h3 class="brand-heading-3 mb-10">{{ 'documentUpload.DocumentDetails.label1' | translate }}</h3>
+                        <ul class="pl-20 fs-14 mb-30">
+                            <li class="ff-500">
+                                <span>{{ 'documentUpload.DocumentDetails.label2' | translate }} </span>&nbsp; 
+                                <u>{{ 'documentUpload.DocumentDetails.label13' | translate }}</u>&nbsp;
+                                <span>{{ 'documentUpload.DocumentDetails.label14' | translate }}</span>
+                            </li>
+                            <li> {{ 'documentUpload.DocumentDetails.label3' | translate }} </li>
+                            <li> {{ 'documentUpload.DocumentDetails.label4' | translate }} </li>
+                            <li> {{ 'documentUpload.DocumentDetails.label5' | translate }} </li>
+                            <li>
+                                <span class="mr-2">{{ 'documentUpload.DocumentDetails.label6' | translate}}</span><br/>
+                            </li>
+                        </ul>
+                        <h3 class="brand-heading-3 mb-10">{{ 'documentUpload.DocumentDetails.label7' | translate }} </h3>
+                        <ul class="pl-20 fs-14 ff-500">
+                            <li>
+                                <span>{{ 'documentUpload.DocumentDetails.label8' | translate }}</span>
+                            </li>
+                            <li class="ff-400 c-brand-error">{{ 'documentUpload.DocumentDetails.label9' | translate }}</li>
+                            <li>
+                                <span>{{ 'documentUpload.DocumentDetails.label10' | translate }}</span>
+                            </li>
+                            <li>
+                                <span>{{ 'documentUpload.DocumentDetails.label11' | translate }}</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-9">
+                        <div class="row mb-15">
+                            <div class="col-sm-6">
+                                <h3>{{ 'documentUpload.DocumentDetails.label15' | translate }}</h3>
+                            </div>
+                            <div class="col-sm-6">
+                                <span class="file-choose file-browse">
+                                    <a href='#'>{{ 'documentUpload.buttons.button1' | translate }}</a>
+                                    <input type="file" #myInput (change)="onFileChange($event)" />
+                                </span>
+                            </div>
+                        </div>
+                        <div class="row mb-15">
+                            <div class="col-sm-6"> 
+                                <div class="border p-5">
+                                    <image-cropper [imageChangedEvent]="imgChangeEvt" [maintainAspectRatio]="true" 
+                                        [aspectRatio]="4 / 6"
+                                        [cropperMinWidth]="128" [onlyScaleDown]="true" [roundCropper]="true"
+                                        [resizeToWidth]="256" format="png" (imageCropped)="imageCropped($event)" (imageLoaded)="imageLoaded()"
+                                        (cropperReady)="initCropper()" (loadImageFailed)="loadImageFailed()">
+                                    </image-cropper>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="border p-5">
+                                    <img [src]="cropImgPreview" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <!-- </div> -->
+    </mat-dialog-content>
+</div>

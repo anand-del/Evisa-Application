@@ -1,0 +1,95 @@
+@charset "utf-8";
+
+/* Body */
+@font-face {
+    font-family: @base-font-family;
+    font-style: normal;
+    font-weight: 400;
+    src: url('@{base-font-url}/Inter-UI-400.woff');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: @ff-500;
+    font-style: normal;
+    font-weight: 500;
+    src: url('@{base-font-url}/Inter-UI-500.woff');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: @ff-700;
+    font-style: normal;
+    font-weight: 700;
+    src: url('@{base-font-url}/Inter-UI-700.woff');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: @ff-900;
+    font-style: normal;
+    font-weight: 900;
+    src: url('@{base-font-url}/Inter-UI-900.woff');
+    font-display: swap;
+}
+
+@-ms-viewport {
+    width: device-width;
+}
+
+@-ms-viewport {
+    width: auto !important;
+}
+
+html,
+body {
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+    height: 100% !important;
+    background-color: @bg-white;
+}
+
+body {
+    position: relative;
+    font-family: @base-font-family;
+    color: @base-font-color;
+    font-size: @base-font-size;
+    font-weight: @base-font-weight;
+    line-height: @base-line-height; // 20/14
+}
+
+// Most Common files
+@import "prefix/dfmv.less";
+@import "prefix/generic.less";
+@import "prefix/responsive.less";
+
+// Components files
+@import "payment-gateway.less";
+@import "common-components.less";
+
+// Custom files
+@import "header.less";
+@import "footer.less";
+
+.page-not-found {
+    background: url('@{static-img}/404.jpg') no-repeat center;
+    background-size: cover;
+    height: 100vh;
+
+    &-title {
+        padding-top: 65px;
+        font-size: 220px;
+        color: #fff;
+        text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.4);
+        @media @max-xs {
+            font-size: 110px;
+        }
+    }
+
+    &-container {
+        padding: 5px 15px;
+        color: #fff;
+        .rgba-black(0.7);
+    }
+}

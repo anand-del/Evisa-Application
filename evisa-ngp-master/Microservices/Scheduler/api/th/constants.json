@@ -1,0 +1,13 @@
+{
+  "CLIENT": "th",
+  "MOFA": {
+    "key_apiUsername" : "UElCSUNTZVZPQQ==",
+    "key_apiPassoword" : "aU1NZVZPQTE0Mg==",
+    "ACTION_STATUS": {
+      "success": 200,
+      "exception": 500,
+      "noRecordsFound": 404
+    },
+    "Fast_SeqNo_Seperator" : "^"
+  }
+}

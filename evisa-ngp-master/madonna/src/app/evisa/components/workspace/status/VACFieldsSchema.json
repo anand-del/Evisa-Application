@@ -1,0 +1,239 @@
+{
+  "id": 1,
+  "displayName": null,
+  "logicalName": null,
+  "routeUrl": null,
+  "displayPosition": 1,
+  "apis": {
+    "online": [],
+    "backoffice": []
+  },
+  "controls": [
+    {
+      "row": 1,
+      "mandatory": true,
+      "fields": [{
+        "displayName": "status.formLabel.label6",
+        "logicalName": "postalAddressLineOne",
+        "defaultValueLookup": [
+          {
+            "type": "FUNCTION",
+            "key": "fetchAddress",
+            "value": "postalAddressLineOne"
+          }
+        ],
+        "readOnly": false,
+        "placeholder": "",
+        "fieldType": "textbox",
+        "validations": {
+          "regex": {
+            "value": "^[a-zA-Z0-9]+(([ ])?[a-zA-Z0-9\\s,./&()''''-])*$",
+            "message": "commonSections.messages.patternMessages.message2"
+          },
+          "mandatory": {
+            "message": "commonSections.messages.requiredMessages.message1",
+            "value": true
+          },
+          "maxValue": null,
+          "minValue": null,
+          "maxLength": {
+            "message": "commonSections.messages.patternMessages.message2",
+            "value": 50
+          },
+          "minLength": {
+            "message": "commonSections.messages.patternMessages.message2",
+            "value": 1
+          }
+        },
+        "hidden": false,
+        "defaultValueOptionSet": null,
+        "onChangeEvent": [
+          {
+            "functionName": "saveToSession",
+            "params": [
+              {
+                "type": "FORM_VALUE",
+                "value": "postalAddressLineOne",
+                "key": "postalAddressLineOne"
+              }
+            ]
+          }
+        ],
+        "accessibility": {
+          "domain": {
+            "value": "ALL"
+          },
+          "eligibility": {
+            "key": "visaCategoryId",
+            "value": "ALL"
+          }
+        }
+      }]
+    },
+    {
+      "row": 2,
+      "mandatory": true,
+      "fields": [{
+        "displayName": "status.formLabel.label7",
+        "logicalName": "postalAddressLineTwo",
+        "defaultValueLookup": [
+          {
+            "type": "FUNCTION",
+            "key": "fetchAddress",
+            "value": "postalAddressLineTwo"
+          }
+        ],
+        "readOnly": false,
+        "placeholder": "",
+        "fieldType": "textbox",
+        "validations": {
+          "regex": {
+            "value": "^[a-zA-Z0-9]+(([ ])?[a-zA-Z0-9\\s,./&()''''-])*$",
+            "message": "commonSections.messages.patternMessages.message2"
+          },
+          "mandatory": {
+            "message": "commonSections.messages.requiredMessages.message1",
+            "value": true
+          },
+          "maxValue": null,
+          "minValue": null,
+          "maxLength": {
+            "message": "commonSections.messages.patternMessages.message2",
+            "value": 50
+          },
+          "minLength": {
+            "message": "commonSections.messages.patternMessages.message2",
+            "value": 1
+          }
+        },
+        "hidden": false,
+        "defaultValueOptionSet": null,
+        "onChangeEvent": [
+          {
+            "functionName": "saveToSession",
+            "params": [
+              {
+                "type": "FORM_VALUE",
+                "value": "postalAddressLineTwo",
+                "key": "postalAddressLineTwo"
+              }
+            ]
+          }
+        ],
+        "accessibility": {
+          "domain": {
+            "value": "ALL"
+          },
+          "eligibility": {
+            "key": "visaCategoryId",
+            "value": "ALL"
+          }
+        }
+      }]
+    },
+    {
+      "row": 3,
+      "mandatory": false,
+      "fields": [{
+        "displayName": "status.formLabel.label8",
+        "logicalName": "dateOfDispatch",
+        "defaultValueLookup": "",
+        "readOnly": false,
+        "placeholder": "commonSections.formLabel.label3",
+        "fieldType": "datepicker",
+        "validations": {
+          "regex": {},
+          "mandatory": {
+            "message": "commonSections.messages.requiredMessages.message1",
+            "value": true
+          },
+          "maxValue": {
+            "isActive": true,
+            "message": "commonSections.messages.errorMessages.message27",
+            "type": "",
+            "value": null,
+            "params": []
+          },
+          "minValue": {
+            "isActive": true,
+            "value": "",
+            "message": "commonSections.messages.errorMessages.message28",            
+            "type": "COMPARE",
+            "boundaryValue": "0"
+          },
+          "maxLength": null,
+          "minLength": null,
+          "invalid": "commonSections.messages.errorMessages.message26"
+        },
+        "hidden": false,
+        "onChangeEvent": [],
+        "accessibility": {
+          "domain": {
+            "value": "ALL"
+          },
+          "eligibility": {
+            "key": "visaCategoryId",
+            "value": "ALL"
+          }
+        },
+        "changeEmitterFields": [],
+        "toggleDisableField": [],
+        "toggleHideShow": [],
+        "isInputDisabled": true,
+        "disableOnValues": []
+      }      
+    ]
+    },
+    {
+      "row": 4,
+      "mandatory": true,
+      "fields": [{
+        "displayName": "status.formLabel.label9",
+        "logicalName": "postalTrackingReferenceNo",
+        "defaultValueLookup": null,
+        "readOnly": false,
+        "placeholder": false,
+        "fieldType": "textbox",
+         "validations": {
+          "regex": {
+            "value": "^[(0-9+-?)+0-9]+$",
+            "message": "boCommonSections.messages.patternMessages.message7"
+          },
+          "mandatory": {
+            "message": "commonSections.messages.requiredMessages.message1",
+            "value": true
+          },
+          "maxValue": null,
+          "minValue": null,
+          "maxLength": {
+            "message": "",
+            "value": 11
+          },
+          "minLength": null
+        },
+        "hidden": false,
+        "onChangeEvent": [],
+        "accessibility": {
+          "domain": {
+            "value": "ALL"
+          },
+          "eligibility": {
+            "key": "visaCategoryId",
+            "value": "ALL"
+          }
+        }
+      }
+    ]        
+    }
+  ],
+  "formLayoutType": {
+    "online": "type-2",
+    "backoffice": "type-3"
+  },
+  "accessibility": {
+    "domain": {
+      "value": "ALL"
+    }
+  }
+}
+

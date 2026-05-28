@@ -1,0 +1,24 @@
+{
+    "sessionParams": [
+        {
+            "type": "RESPONSE",
+            "key": "expected_delivery_date",
+            "value": "ExpectedDate"
+        },
+        {
+            "type": "RESPONSE",
+            "key": "no_of_days",
+            "value": "noofDays"
+        },
+        {
+            "type": "RESPONSE",
+            "key": "passport_expiry_date",
+            "value": "expiryDate"
+        },
+        {
+            "type": "RESPONSE",
+            "key": "isQatarResident",
+            "value": "isQatarResident"
+        }
+    ]
+}

@@ -1,0 +1,270 @@
+[
+    {
+        "name": "Dashboard",
+        "keyValue": "Dashboard",
+        "applicationHierarchyId": 3,
+        "apiUrl": "",
+        "routeUrl": "dashboard",
+        "showSideBar": true,
+        "fa-icon": "dashboard",
+        "child": [
+            {
+                "name": "Graphs",
+                "keyValue": "Graphs",
+                "applicationHierarchyId": 7,
+                "apiUrl": "dashboard",
+                "apiMethod": "GET",
+                "routeUrl": "dashboard/graph",
+                "showSideBar": true,
+                "fa-icon": "area-chart"
+            }
+        ]
+    },
+    {
+        "name": "Search",
+        "keyValue": "Search",
+        "applicationHierarchyId": 4,
+        "apiUrl": "search",
+        "routeUrl": "search",
+        "showSideBar": true,
+        "fa-icon": "list-alt"
+    },
+    {
+        "name": "My Workspace",
+        "keyValue": "MyWorkspace",
+        "applicationHierarchyId": 5,
+        "apiUrl": "/v1/api/cze/workspace",
+        "routeUrl": "workspace",
+        "showSideBar": false,
+        "child": [
+            {
+                "name": "New",
+                "keyValue": "New",
+                "applicationHierarchyId": 8,
+                "routeUrl": "/workspace/new",
+                "apiUrl": "workspace",
+                "apiMethod": "POST",
+                "showSideBar": false
+            },
+            {
+                "name": "Assigned",
+                "keyValue": "Assigned",
+                "applicationHierarchyId": 9,
+                "routeUrl": "/workspace/assigned",
+                "apiUrl": "workspace",
+                "apiMethod": "POST",
+                "showSideBar": false
+            },
+            {
+                "name": "In-Progress",
+                "keyValue": "InProgress",
+                "applicationHierarchyId": 10,
+                "routeUrl": "/workspace/in-progress",
+                "apiUrl": "workspace",
+                "apiMethod": "POST",
+                "showSideBar": false
+            },
+            {
+                "name": "Completed",
+                "keyValue": "Completed",
+                "applicationHierarchyId": 11,
+                "routeUrl": "/workspace/completed",
+                "apiMethod": "POST",
+                "apiUrl": "workspace",
+                "showSideBar": false
+            }
+        ]
+    },
+    {
+        "name": "Reports",
+        "keyValue": "Reports",
+        "applicationHierarchyId": 6,
+        "apiUrl": "/v1/api/cze/reports/Reports",
+        "routeUrl": "reports",
+        "showSideBar": true,
+        "child": [
+            {
+                "name": "Finance Report",
+                "keyValue": "CategoryFinanceReport",
+                "applicationHierarchyId": 12,
+                "apiUrl": "/v1/api/cze/reports/CategoryFinanceReport",
+                "routeUrl": "reports/finance-report",
+                "showSideBar": true,
+                "child": [
+                    {
+                        "name": "Finance Report",
+                        "keyValue": "FinanceReport",
+                        "applicationHierarchyId": 15,
+                        "apiUrl": "report/FinanceReport",
+                        "routeUrl": "reports/finance-report/finance-reports",
+                        "showSideBar": true
+                    },
+                    {
+                        "name": "Thai Airways Traveler Report",
+                        "keyValue": "ThaiAirwaysTravelerReport",
+                        "applicationHierarchyId": 16,
+                        "apiUrl": "report/ThaiAirwaysTravelerReport",
+                        "routeUrl": "reports/finance-report/thai-airways-traveler-report",
+                        "showSideBar": true
+                    }
+                ]
+            },
+            {
+                "name": "Sales Report",
+                "keyValue": "CategorySalesReport",
+                "applicationHierarchyId": 13,
+                "apiUrl": "/v1/api/cze/reports/CategorySalesReport",
+                "routeUrl": "reports/sales-report",
+                "showSideBar": true,
+                "child": [
+                    {
+                        "name": "DSR Report by Nationality",
+                        "keyValue": "ReportByNationality",
+                        "applicationHierarchyId": 17,
+                        "apiUrl": "report/ReportByNationality",
+                        "routeUrl": "reports/sales-report/dsr-report-by-nationality",
+                        "showSideBar": true
+                    },
+                    {
+                        "name": "DSR Report by POS",
+                        "keyValue": "DSRReportByPOS",
+                        "applicationHierarchyId": 18,
+                        "apiUrl": "/v1/api/cze/reports/DSRReportByPOS",
+                        "routeUrl": "reports/sales-report/dsr-report-by-pos",
+                        "showSideBar": true
+                    },
+                    {
+                        "name": "Countrywise and Prioritywise Daily Report by POS",
+                        "keyValue": "CountrywiseAndPrioritywiseDailyReportByPOS",
+                        "applicationHierarchyId": 19,
+                        "apiUrl": "/v1/api/cze/reports/CountrywiseAndPrioritywiseDailyReportByPOS",
+                        "routeUrl": "reports/sales-report/country-priority-daily-report-pos",
+                        "showSideBar": true
+                    },
+                    {
+                        "name": "Countrywise and Prioritywise Daily Report by Nationality",
+                        "keyValue": "CountrywiseAndPrioritywiseDailyReportByNationality",
+                        "applicationHierarchyId": 20,
+                        "apiUrl": "/v1/api/cze/reports/CountrywiseAndPrioritywiseDailyReportByNationality",
+                        "routeUrl": "reports/sales-report/country-priority-daily-report-nationality",
+                        "showSideBar": true
+                    },
+                    {
+                        "name": "Travel Agent Report",
+                        "keyValue": "TravelAgentReport",
+                        "applicationHierarchyId": 21,
+                        "apiUrl": "/v1/api/cze/report/TravelAgentReport",
+                        "routeUrl": "reports/sales-report/travel-agent-report",
+                        "showSideBar": true
+                    },
+                    {
+                        "name": "POS Report",
+                        "keyValue": "ReportByPOS",
+                        "applicationHierarchyId": 22,
+                        "apiUrl": "report/ReportByPOS",
+                        "routeUrl": "reports/sales-report/post-report",
+                        "showSideBar": true
+                    }
+                ]
+            },
+            {
+                "name": "Admin Report",
+                "keyValue": "CategoryReport",
+                "applicationHierarchyId": 14,
+                "apiUrl": "/v1/api/cze/reports/CategoryReport",
+                "routeUrl": "reports/admin-report",
+                "showSideBar": true,
+                "child": [
+                    {
+                        "name": "Visa Application Status Report",
+                        "keyValue": "VisaApplicationStatusReport",
+                        "applicationHierarchyId": 23,
+                        "apiUrl": "/v1/api/cze/reports/VisaApplicationStatusReport",
+                        "routeUrl": "reports/admin-report/visa-application-report",
+                        "showSideBar": true
+                    },
+                    {
+                        "name": "Travel Agent Summary by Current Status",
+                        "keyValue": "TravelAgentSummaryByCurrentStatus",
+                        "applicationHierarchyId": 24,
+                        "apiUrl": "/v1/api/cze/reports/TravelAgentSummaryByCurrentStatus",
+                        "routeUrl": "reports/admin-report/travel-agent-summary-by-current-status",
+                        "showSideBar": true
+                    },
+                    {
+                        "name": "Staff Productivity Summary by Current Status",
+                        "keyValue": "StaffProductivitySummaryByCurrentStatus",
+                        "applicationHierarchyId": 25,
+                        "apiUrl": "/v1/api/cze/reports/StaffProductivitySummaryByCurrentStatus",
+                        "routeUrl": "reports/admin-report/staff-productivity-summary-by-current-status",
+                        "showSideBar": true
+                    },
+                    {
+                        "name": "On-Hold Status Report",
+                        "keyValue": "OnHoldStatusReport",
+                        "applicationHierarchyId": 26,
+                        "apiUrl": "/v1/api/cze/reports/OnHoldStatusReport",
+                        "routeUrl": "reports/admin-report/on-hold-status-report",
+                        "showSideBar": true
+                    },
+                    {
+                        "name": "Appointment Report",
+                        "keyValue": "AppointmentReport",
+                        "applicationHierarchyId": 27,
+                        "apiUrl": "/v1/api/report/appointmentReport",
+                        "routeUrl": "reports/admin-report/appointment-report",
+                        "showSideBar": true
+                    }
+                    
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Super Admin",
+        "keyValue": "SuperAdmin",
+        "applicationHierarchyId": 5,
+        "apiUrl": "",
+        "routeUrl": "superadmin",
+        "showSideBar": true,
+        "fa-icon": "user",
+        "child": [
+            {
+                "name": "User Management",
+                "keyValue": "UserManagement",
+                "applicationHierarchyId": 5,
+                "apiUrl": "",
+                "routeUrl": "superadmin/usermanagement",
+                "showSideBar": true,
+                "fa-icon": "user"
+            },
+            {
+                "name": "Master Management",
+                "keyValue": "MasterManagement",
+                "applicationHierarchyId": 5,
+                "apiUrl": "",
+                "routeUrl": "superadmin/mastermanagement",
+                "showSideBar": true,
+                "fa-icon": "table"
+            },
+            {
+                "name": "Service/ VAS",
+                "keyValue": "Service",
+                "applicationHierarchyId": 5,
+                "apiUrl": "",
+                "routeUrl": "superadmin/service",
+                "showSideBar": true,
+                "fa-icon": "table"
+            },
+            {
+                "name": "Route Management",
+                "keyValue": "RouteManagement",
+                "applicationHierarchyId": 5,
+                "apiUrl": "",
+                "routeUrl": "superadmin/routemanagement",
+                "showSideBar": true,
+                "fa-icon": "plane"
+            }
+        ]
+    }
+]

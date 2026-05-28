@@ -1,0 +1,18 @@
+<!-- Passport Details -->
+<section class="container py-15 py-md-30">
+  <mat-card class="form-card">
+    <h1 class="fs-24 fs-sm-42 mb-20">{{ 'passportDetails.headerLabel.label1' | translate }}</h1>
+    <p class="c-brand-grey-para">{{ 'commonSections.pageDetails.para5' | translate }}</p>
+
+    <form [formGroup]="currentFormGroup" (keydown.enter)="$event.preventDefault()">
+      <!-- TODO: PASS FormGroup created in base component to below directive instead of fields -->
+      <app-dynamic-form (formGroupCopy)="postPageLoadActivities($event, true)" [scope]="scope" [schema]="currentModule"> </app-dynamic-form>
+    </form>
+  </mat-card>
+
+  <mat-card class="form-card p-0 border-0 shadow-none">
+    <form (keydown.enter)="$event.preventDefault()">
+      <app-dynamic-form [scope]="scope" [schema]="currentModuleButtons"> </app-dynamic-form>
+    </form>
+  </mat-card>
+</section>

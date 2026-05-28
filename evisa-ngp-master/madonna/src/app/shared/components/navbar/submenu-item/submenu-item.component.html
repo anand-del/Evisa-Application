@@ -1,0 +1,23 @@
+<div *ngIf="index+1" class="nav-icon" [title]="item.name">
+    <i class="fa {{item['fa-icon']}}"></i>
+</div>
+<a class="nav-link" *ngIf="!multipleInner" [ngClass]="{'active': this.addSelectedCss(item)}">
+    <div class="nav-link-head menuTextAnimate cursor-pointer" *ngIf="item['showSideBar'] && item.child.length">
+        {{item.name}}
+    </div>
+
+    <div class="nav-link-head menuTextAnimate cursor-pointer" [ngClass]="{'active': this.addSelectedCss(item)}" *ngIf="!item['showSideBar'] || !item.child.length"
+        (click)="navigateRoute(item)">
+        {{item.name}}
+    </div>
+
+    <!-- only if it has child -->
+    <div class="nav-sub menuTextAnimate" *ngIf="item['showSideBar'] && item.child.length">
+        <ul class="list-unstyled">
+            <li *ngFor="let child of item.child" [item]="child" [multipleInner]="true" submenuitem></li>
+        </ul>
+    </div>
+</a>
+<ng-container *ngIf="multipleInner">
+    <div (click)="navigateRoute(item)" [ngClass]="{'active': this.addSelectedCss(item)}" class="list-unstyled-head cursor-pointer">{{item.name}}</div>
+</ng-container>

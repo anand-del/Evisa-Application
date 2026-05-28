@@ -1,0 +1,13 @@
+<div class="clearfix main-container">
+    <app-sidebar></app-sidebar>
+    <app-change-password></app-change-password>
+    <div class="sidenav">
+        <div class="sidenav-logo">
+            <img class="logo-small-blue" src="{{utilityService.globalImagePath}}/vfs-logo-blue.png"
+                alt="vfs-global-blue">
+            <img class="logo-small-white" src="{{utilityService.globalImagePath}}/vfs-logo-white.png"
+                alt="vfs-global-white">
+        </div>
+        <router-outlet></router-outlet>
+    </div>
+</div>

@@ -1,0 +1,24 @@
+<div class="sidenav-right">
+  <div class="sidenav-right-inner">
+    <div class="sidenav-right-header">
+      <div class="row align-items-center">
+        <div class="col">
+          <h4>{{ 'header.headerLabel.label1' | translate }}</h4>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12 col-md-6 col-lg-4 mb-15 mb-md-0" *ngFor="let mission of missionList">
+          <div class="card text-center mission-list-imgview">
+            <div class="card-header">{{ mission.displayName }}</div>
+            <div class="card-body">
+              <div class="card-body-img cursor-pointer" (click)="redirectToTEnent(mission)"
+                [style.backgroundImage]="'url(assets/images/'+ mission.client +'/header-logo.png)'"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

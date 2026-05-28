@@ -1,0 +1,117 @@
+/* You can add global styles to this file, and also import other style files */
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Frutiger LT English;
+    height: auto;
+}
+
+@keyframes placeHolderShimmer {
+    0% {
+        background-position: -468px 0
+    }
+
+    50% {
+        background-position: -200px 0
+    }
+
+    100% {
+        background-position: 468px 0
+    }
+}
+
+.animated-background {
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-name: placeHolderShimmer;
+    animation-timing-function: linear;
+    background: #f6f7f8;
+    background: linear-gradient(to right, #eeeeee 8%, #dddddd 18%, #eeeeee 33%);
+    position: relative;
+    height: 3rem;
+}
+
+/* @keyframes placeHolderShimmer {
+    0%{
+        background-position: -468px 0
+    }
+    100%{
+        background-position: 468px 0
+    }
+} */
+
+.linear-background {
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-name: placeHolderShimmer;
+    animation-timing-function: linear;
+    background: #f6f7f8;
+    background: linear-gradient(to right, #eeeeee 8%, #dddddd 18%, #eeeeee 33%);
+    background-size: 1000px 104px;
+    height: 200px;
+    position: relative;
+    overflow: hidden;
+}
+
+.inter-draw {
+    background: #FFF;
+    width: 100%;
+    height: 100px;
+    position: absolute;
+    top: 100px;
+}
+
+.inter-right--top {
+    background: #FFF;
+    width: 100%;
+    height: 20px;
+    position: absolute;
+    top: 20px;
+    left: 100px;
+}
+
+.inter-right--bottom {
+    background: #FFF;
+    width: 100%;
+    height: 50px;
+    position: absolute;
+    top: 60px;
+    left: 100px;
+}
+
+.inter-crop {
+    background: #FFF;
+    width: 20px;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 100px;
+}
+
+.filter {
+    width: 40%;
+    right: 0;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 999;
+    background: white;
+    padding: 1rem;
+    box-shadow: 0 0 10px #ccc;
+}
+
+mat-toolbar-row {
+    box-shadow: 0 8px 6px -6px #ccc;
+    padding-top: 9px !important;
+    padding-bottom: 9px !important;
+}
+.grecaptcha-badge { 
+    visibility: hidden;
+}

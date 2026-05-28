@@ -1,0 +1,57 @@
+<mat-dialog-content class="roles-hierarchy">
+  <mat-tree [dataSource]="dataSource" [treeControl]="treeControl" class="example-tree">
+    <!-- This is the tree node template for leaf nodes -->
+    <mat-tree-node *matTreeNodeDef="let node" matTreeNodeToggle> 
+      <li class="mat-tree-list">
+        {{node.name}}
+        <i class="fa fa-pencil cursor-pointer top-11 right-60" (click)="editEnable(node)"></i>
+        <i class="fa fa-user-plus cursor-pointer top-11 right-15" (click)="creatNode(node)"></i>
+        <!-- <mat-checkbox class="example-margin" [(ngModel)]="node.access">{{node.name}}</mat-checkbox> -->
+        <!-- use a disabled button to provide padding for tree leaf *ngIf="isPrimaryNode(node)"-->
+        <!-- <button mat-icon-button disabled></button> -->
+      </li>
+    </mat-tree-node>
+    <!-- This is the tree node template for expandable nodes -->
+    <mat-nested-tree-node *matTreeNodeDef="let node; when: hasChild">
+      <li class="mat-tree-list">
+        <button mat-icon-button matTreeNodeToggle
+                [attr.aria-label]="'Toggle ' + node.name">
+          <mat-icon class="mat-icon-rtl-mirror">
+            {{treeControl.isExpanded(node) ? 'expand_more' : 'chevron_right'}}
+          </mat-icon>
+        </button>
+        {{node.name}}
+          <i class="fa fa-pencil cursor-pointer top-11 right-60" (click)="editEnable(node)"></i>
+          <i class="fa fa-user-plus cursor-pointer top-11 right-15" (click)="creatNode(node)"></i>
+        <!-- <mat-checkbox class="example-margin" [(ngModel)]="node.access">{{node.name}}</mat-checkbox> -->
+        <ul [class.example-tree-invisible]="!treeControl.isExpanded(node)">
+          <ng-container matTreeNodeOutlet></ng-container>
+        </ul>
+      </li>
+    </mat-nested-tree-node>
+  </mat-tree>
+</mat-dialog-content>
+<!-- <mat-dialog-actions align="end">
+  <div class="text-right">
+    <button
+      mat-flat-button
+      class="btn btn-brand-blue mr-5"
+      (click)="saveButtonClick()"
+      title="{{ 'commonSections.buttons.button16' | translate }}"
+    >
+      {{ 'commonSections.buttons.button16' | translate }}
+    </button>
+    <button
+      mat-flat-button
+      class="btn btn-brand-blue"
+      (click)="cancelButtonClick()"
+      title="{{ 'commonSections.buttons.button3' | translate }}"
+    >
+      {{ 'commonSections.buttons.button3' | translate }}
+    </button>
+  </div>
+</mat-dialog-actions> -->
+
+  
+  
+  

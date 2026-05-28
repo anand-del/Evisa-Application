@@ -1,0 +1,816 @@
+{
+  "header": {
+    "headerLabel": {
+      "label1": "我的钱包",
+      "label2": "指示板",
+      "label3": "退出登录",
+      "label4": "文件详情",
+      "label5": "护照详情",
+      "label6": "旅行详情",
+      "label7": "其他详情",
+      "label8": "检查并付款",
+      "label9": "资格标准"
+    },
+    "pageDetails": {
+      "pageTitle1": "越南| VFS全球|政府的官方伙伴"
+    }
+  },
+  "footer": {
+    "pageDetails": {
+      "para2": "当地时间"
+    }
+  },
+  "login": {
+    "headerLabel": {
+      "label1": "登录"
+    },
+    "formLabel": {
+      "label1": "邮箱",
+      "label2": "验证码"
+    },
+    "pageDetails": {
+      "para1": "使用已注册的邮箱及邮件验证码登陆",
+      "para2": "尚未注册？",
+      "para3": ""
+    },
+    "buttons": {
+      "button1": "发送验证码",
+      "button2": "重新发送验证码",
+      "button3": "生成验证码",
+      "button4": "再次生成验证码",
+      "button5": "忘记密码",
+      "button6": "申请进度查询"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "请检查您的互联网连接"
+      },
+      "infoMessages": {
+        "message1": "您可以通过注册的邮箱及发送到您邮箱的验证码，重新登录",
+        "message2": "您已超过 OTP 的最大尝试次数。请等待接下来的 30 分钟，然后重试。"
+      },
+      "apiErrorMessages": {
+        "message1": "您还没有注册，请点击此处",
+        "message2": "注册",
+        "message3": "注册该邮箱",
+        "message4": "请输入您的注册邮箱收到的验证码",
+        "message5": "您尚未注册，请点击注册以注册该邮箱",
+        "message6": "验证码/密码无效"
+      }
+    }
+  },
+  "onBoarding": {
+    "headerLabel": {
+      "label1": "注册并开始申请",
+      "label2": "次申请人详情",
+      "label3": "附加申请人详细信息"
+    },
+    "formLabel": {
+      "label1": "邮箱地址",
+      "label2": "电话号码",
+      "label3": "主申请人",
+      "label4": "次申请人",
+      "label5": "名字",
+      "label6": "姓氏",
+      "label7": "一次性密码"
+    },
+    "pageDetails": {
+      "para1": "帮助我们指导您完成适合您的签证申请流程！",
+      "para2": "单击注册即表示您同意VFS Global的<a class='c-brand-orange text-decoration-underline' href='{{href}}/terms-and-conditions' target='_self'>条款及细则</a>, <a class='c-brand-orange text-decoration-underline' href='{{href}}/privacy-policy' target='_self'>隐私政策</a>和<a class='c-brand-orange text-decoration-underline' href='{{href}}/cookie-policy' target='_self'>Cookie政策</a>",
+      "para3": "已有账号？"
+    },
+    "buttons": {
+      "button1": "发送一次性密码",
+      "button2": "重新发送一次性密码",
+      "button3": "生成一次性密码",
+      "button4": "重新生成 OTP"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "邮箱已注册",
+        "message2": "用户已存在"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "用户已存在，请通过您注册的邮箱登录",
+        "message2": "您将来可以随时通过验证码登录，该验证码将发送到您注册的电子邮箱中"
+      }
+    }
+  },
+  "trackApplication": {
+    "headerLabel": {
+      "label1": "申请进度查询"
+    },
+    "formLabel": {
+      "label1": "网络参考号",
+      "label2": "订单编号",
+      "label3": "组编号",
+      "label4": "签证类别",
+      "label5": "签证类型",
+      "label6": "状态",
+      "label7": "护照号",
+      "label8": "出生日期"
+    },
+    "pageDetails": {
+      "para1": "请输入以下详细信息以查询您的申请进度。",
+      "para2": "查看您的申请"
+    },
+    "buttons": {
+      "button1": "提交"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "patternMessages": {
+        "webrefno": "请输入有效的订单参考编号"
+      }
+    }
+  },
+  "eligibilityCriteria": {
+    "headerLabel": {
+      "label1": "资格标准"
+    },
+    "formLabel": {
+      "label1": "国籍",
+      "label2": "签证类型",
+      "label3": "签证类别",
+      "label4": "居住国家",
+      "label5": "期望送达日期",
+      "label6": "总计花费"
+    },
+    "pageDetails": {
+      "para1": "",
+      "para2": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "选择停留时间和入境次数",
+        "message2": "a.当日签证:如果您在工作日的12点15分(越南时间)前完成并提交申请，该服务才有效。这项服务在您提交申请的当天为您提供申请结果",
+        "message3": "b.次日签证:如果申请在工作日的18点30分(越南时间)前完成并提交，该服务将在下一个工作日结束时为您提供申请结果",
+        "message4": "c.普通签证:如果申请在一个工作日的18.30小时(越南时间)前完成并提交，这项服务将在两个工作日"
+      }
+    }
+  },
+  "documentUpload": {
+    "headerLabel": {
+      "label1": "上传文件",
+      "label2": "删除文件",
+      "label3": "替换文件",
+      "label4": "预览",
+      "label5": "预览文件"
+    },
+    "formLabel": {
+      "label1": "护照个人信息页",
+      "label2": "护照封面",
+      "label3": "照片",
+      "label4": "入境越南航班",
+      "label5": "离境越南航班",
+      "label6": "住址",
+      "label7": "信息复制于"
+    },
+    "pageDetails": {
+      "para1": "请上传所需文件",
+      "para2": "{{fileTypes}} 文件多达 {{allowedMaxFileSize}} MB",
+      "para3": "PDF 文件多达 {{filesize}} MB",
+      "para4": "如果您的到达和离开机票在同一PDF文件中，请勾选该复选框。",
+      "para5": "点击查看示例",
+      "para6": "您是否确认删除该文件?",
+      "para7": "您是否确认替换该文件?",
+      "para8": "您确定要上传不同的离境越南文件么",
+      "para9": "您确定要上传不同的入境越南文件么",
+      "para10": "<span>我已阅读</span><span class=''c-brand-orange text-decoration-underline cursor-pointer''>说明</span>针对每种申请类别。"
+    },
+    "buttons": {
+      "button1": "选择文件",
+      "button2": "替换文件",
+      "button3": "添加更多文件"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "文件上传成功。"
+      },
+      "errorMessages": {
+        "message1": "请选择文件{{fileTypes}}类型及尺寸达到{{allowedMaxFileSize}} MB",
+        "message2": "请只选择一个文件",
+        "message3": "已有上传文件，请先删除",
+        "message4": "文件名称无效",
+        "message5": "请先上传文件，再继续下一步",
+        "message6": "请只选择一个文件上传"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "无法处理文件"
+      }
+    }
+  },
+  "communicationDetails": {
+    "headerLabel": {
+      "label1": "联系详情"
+    },
+    "formLabel": {
+      "label1": "电子邮箱",
+      "label2": "电话号码"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "passportDetails": {
+    "headerLabel": {
+      "label1": "护照详情"
+    },
+    "formLabel": {
+      "label1": "名字",
+      "label2": "姓氏",
+      "label3": "性别",
+      "label4": "出生日期",
+      "label5": "出生国家",
+      "label6": "出生国籍",
+      "label7": "当前国籍",
+      "label8": "护照类型",
+      "label9": "护照号码",
+      "label10": "护照有效期至",
+      "label11": "签发机关",
+      "label12": "家庭住址（户籍地址）"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "travelDetails": {
+    "headerLabel": {
+      "label1": "旅游详情",
+      "label2": "加急签证服务"
+    },
+    "formLabel": {
+      "label1": "计划入境日期",
+      "label2": "计划停留天数",
+      "label3": "计划在越南的临时地址",
+      "label4": "越南的接待组织或接待人",
+      "label5": "接待组织名称",
+      "label6": "接待组织/接待人的地址",
+      "label7": "接待人的姓名（全名）",
+      "label8": "和申请人的关系"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "返程日期距入境日期不能超过15天",
+        "message2": "返程日期不能早于到达日期",
+        "message3": "返程日期不能早于今天",
+        "message4": "出发日期不能晚于签证有效期前30天",
+        "message5": "到达日期不能早于签证签发日期",
+        "message6": "如果您在30天内旅行，可以申请签证",
+        "message7": "停留天数不能为0",
+        "message8": "请选择有效日期",
+        "message9": "到达日期不能晚于返程日期",
+        "message10": "入境日期应在护照有效期满前6个月，自护照有效期满之日起不超过1年",
+        "message11": "一个月的单次/多次入境签证最长可逗留30天，三个月的单次/多次入境签证最长可逗留90天"
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "reviewAndPayment": {
+    "headerLabel": {
+      "label1": "检查并支付",
+      "label2": "所有可用的服务",
+      "label3": "申请概要",
+      "label4": "附加服务",
+      "label5": "您的服务",
+      "label6": "条款和细则"
+    },
+    "formLabel": {
+      "label1": "服务",
+      "label2": "单价",
+      "label3": "小计",
+      "label4": "总费用",
+      "label5": "加急签服务",
+      "label6": "短信服务",
+      "label7": "申请人-",
+      "label8": "检查我的申请",
+      "label10": "VFS服务费",
+      "label11": "附加服务",
+      "label12": "总计",
+      "label13": "护照号：",
+      "label14": "返回日期",
+      "label15": "加急签服务",
+      "label16": "签证服务详情",
+      "label17": "每人",
+      "label18": "短信服务",
+      "label19": "USD",
+      "label20": "到达日期",
+      "label21": "包括"
+    },
+    "pageDetails": {
+      "para1": "该服务提供更快的签证结果-24小时内批准签证",
+      "para2": "该服务将向用户更新其签证申请状态",
+      "para3": "服务内容。",
+      "para4": "已经为您添加； 如需删除，请在“申请概要”部分中对其进行编辑",
+      "para5": "请注意，您需要为团队中的所有申请人添加此内容",
+      "para14": "我同意",
+      "para15": "\"我们正在不断改进这项服务，以提升用户体验。 目前，我们正在开发一个文档阅读器，它将自动阅读旅行证件，以减少提交过程中的错误。 为此，我们需要培训阅读器了解不同类型的文档，如果您同意，我们想使用您在申请电子落地签时提交的文档来培训阅读器。 我们不会出于任何其他目的披露或使用您的文件。 感谢您的帮助\"",
+      "para16": "我同意",
+      "para17": "请填写所有申请人必填资料",
+      "para18": "我确认签证申请中提供的所有信息均已由我检查并且正确无误。"
+    },
+    "buttons": {
+      "button1": "移除",
+      "button2": "添加",
+      "button3": "下一个",
+      "button4": "接受",
+      "button5": "阅读更多",
+      "button6": "继续支付",
+      "button7": "编辑服务"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "请上传所有文档，然后点击“保存并继续”按钮"
+      },
+      "infoMessages": {
+        "message1": "这包含",
+        "message2": "加急签",
+        "message3": "和",
+        "message4": "短信服务",
+        "message5": "这包含",
+        "message6": "包含加急签服务",
+        "message7": "包含短信服务",
+        "message8": "包含加急签和短信服务"
+      },
+      "apiErrorMessages": {
+        "message1": "那天的签证截止日期已经结束。请选择隔日签证或常规签证",
+        "message2": "入境日期不能早于签证签发日期"
+      }
+    }
+  },
+  "additionalDetails": {
+    "headerLabel": {
+      "label1": "其他详情"
+    },
+    "formLabel": {
+      "label1": "申请国家",
+      "label2": "入境目的",
+      "label3": "您曾经去过越南吗",
+      "label4": "目前的职业/专业",
+      "label5": "雇主名称和地址",
+      "label6": "宗教信仰"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": "保存并添加申请人"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "additionalDocument": {
+    "headerLabel": {
+      "label1": "附加文件",
+      "label2": "护照个人信息页"
+    },
+    "formLabel": {
+      "label1": ""
+    },
+    "pageDetails": {
+      "para1": "请上传附加文件",
+      "para2": "{{fileType}}文件多达{{fileSize}} MB",
+      "para3": "将文件放在这里"
+    },
+    "buttons": {
+      "button1": "",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "请上传/替换文件"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "您已经上传了其他文档，或者链接已过期。 请通过电子邮件将您的文档发送至query@thailandevoaservice.com。"
+      }
+    }
+  },
+  "reviewDetails": {
+    "headerLabel": {
+      "label1": "申请人概要",
+      "label2": "联系方式"
+    },
+    "formLabel": {
+      "label1": ""
+    },
+    "pageDetails": {
+      "para1": "",
+      "para2": ""
+    },
+    "buttons": {
+      "button1": "编辑",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "dashboard": {
+    "headerLabel": {
+      "label1": "欢迎使用您的越南电子落地签（E-VOA）钱包",
+      "label2": "进行中的申请",
+      "label3": "有效的申请",
+      "label4": "以往的申请",
+      "label5": "删除申请人"
+    },
+    "formLabel": {
+      "label1": "进行中",
+      "label2": "参考编码",
+      "label3": "申请人",
+      "label5": "第{{findStatusIndex}} / {{totalModules}} 步",
+      "label6": "申请人-",
+      "label7": "预订号码",
+      "label8": "申请团体识别号码",
+      "label9": "网站参考编码"
+    },
+    "pageDetails": {
+      "para1": "完成",
+      "para2": "电子落地签(EVOA)已批准",
+      "para3": "文件待处理",
+      "para5": "付款等待中",
+      "para6": "您是否确定要删除此申请人？",
+      "para7": "下载付款收据",
+      "para8": "下载电子落地签(EVOA)",
+      "para9": "您是否想要开始新的预约",
+      "para10": "下载文件",
+      "para11": "下载VAF",
+      "para12": "请确认所有详细信息均符合您共享的信息",
+      "para13": "您是否确认删除 "
+    },
+    "buttons": {
+      "button1": "删除",
+      "button2": "开始新的预约"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "未找到申请"
+      }
+    }
+  },
+  "paymentConfirmation": {
+    "headerLabel": {
+      "label1": ""
+    },
+    "formLabel": {
+      "label1": "支付详情",
+      "label2": "电子落地签(E-VOA)申请编号:",
+      "label3": "交易号：",
+      "label4": "总交易金额："
+    },
+    "pageDetails": {
+      "para1": "您的付款已成功",
+      "para2": "感谢您完成电子落地签(E-VOA)申请流程。您很快就会收到一封确认邮件。",
+      "para3": "我们将在接下来的几天内通过电子邮件将您的申请结果发送给您。 您也可以随时检查申请状态 ",
+      "para4": "这里",
+      "para5": "如果您有任何疑问或疑虑，请",
+      "para6": "联系我们",
+      "para7": "请",
+      "para8": "关闭",
+      "para9": "点击这里",
+      "para19": "您的反馈",
+      "para20": "如果您有任何疑问或疑虑，请<a class='c-brand-orange text-decoration-underline' href='{{href}}/contact-us' target='_self'>联系我</a>"
+    },
+    "buttons": {
+      "button1": "请重试",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "很遗憾地通知您，您的在线支付交易无法完成。"
+      }
+    }
+  },
+  "paymentGateway": {
+    "headerLabel": {
+      "label1": "账单地址",
+      "label2": "支付"
+    },
+    "formLabel": {
+      "label1": "联系电话",
+      "label2": "电子邮箱",
+      "label3": "街道地址",
+      "label4": "国家",
+      "label5": "邮政编码",
+      "label6": "州",
+      "label7": "城市/城镇"
+    },
+    "tabLabel": {
+      "label1": "信用卡/借记卡",
+      "label2": "借记卡",
+      "label3": "网上银行",
+      "label4": "钱包"
+    },
+    "tabFormLabel": {
+      "label1": "卡号",
+      "label2": "输入卡号",
+      "label3": "卡有效期至",
+      "label4": "MM",
+      "label5": "YY",
+      "label6": "CVV 号码",
+      "label7": "卡背面的最后三位数",
+      "label8": "持卡人姓名",
+      "label9": "请输入卡上的姓名"
+    },
+    "messages": {
+      "errorMessages": {
+        "message1": "请输入有效的卡号",
+        "message2": "请输入有效的到期日",
+        "message3": "请输入有效的信用卡背面数字（CVV）"
+      }
+    }
+  },
+  "commonSections": {
+    "headerLabel": {
+      "label1": "您的会话即将到期！",
+      "label2": "确认书"
+    },
+    "formLabel": {
+      "label1": "选择",
+      "label2": "输入值",
+      "label3": "DD/MM/YYYY"
+    },
+    "placeHolder": {
+      "label1": "输入名字",
+      "label2": "输入姓氏",
+      "label3": "输入电子邮件ID",
+      "label4": "+91",
+      "label5": "输入手机号码",
+      "label6": "国籍",
+      "label7": "居住国",
+      "label8": "申请的国家",
+      "label9": "签证类别",
+      "label10": "签证类型",
+      "label11": "护照样例",
+      "label12": "输入名字",
+      "label13": "输入姓氏",
+      "label14": "性别",
+      "label15": "出生日期",
+      "label16": "出生国家",
+      "label17": "出生国籍",
+      "label18": "国籍",
+      "label19": "护照类型",
+      "label20": "输入护照号",
+      "label21": "护照有效期至",
+      "label22": "签发机关",
+      "label23": "输入户籍地址",
+      "label24": "计划入境日期",
+      "label25": "输入计划停留天数",
+      "label26": "输入计划在越南的临时地址",
+      "label27": "输入越南的接待组织或接待人",
+      "label28": "输入接待组织名称",
+      "label29": "输入接待组织/接待人的地址",
+      "label30": "输入接待人的姓名（全名）",
+      "label31": "输入和申请人的关系",
+      "label32": "入境目的",
+      "label33": "您是否去过",
+      "label34": "输入雇主的姓名和地址",
+      "label35": "宗教信仰",
+      "label38": "输入当前职业/专业",
+      "label39": "输入验证码",
+      "label40": "输入参考号"
+    },
+    "pageDetails": {
+      "para1": "您的会话即将到期",
+      "para2": "您是否确认删除？",
+      "para3": "糟糕!页面没有找到",
+      "para4": "从 {{applicantName}} 复制信息",
+      "para5": "请仅用英语填写所有字段"
+    },
+    "buttons": {
+      "button1": "保持连接",
+      "button2": "退出",
+      "button3": "取消",
+      "button4": "确认",
+      "button5": "登录",
+      "button6": "登录",
+      "button7": "注册",
+      "button8": "返回",
+      "button9": "保存并继续",
+      "button10": "保存并稍后继续",
+      "button11": "保存并添加申请人",
+      "button12": "保存为草稿",
+      "button13": "将申请存为草稿",
+      "button14": "是",
+      "button15": "否",
+      "button16": "保存",
+      "button17": "查看",
+      "button18": "替换",
+      "button19": "继续",
+      "button20": "预览",
+      "button21": "现在申请",
+      "button22": "继续付款",
+      "button23": "请重试",
+      "button24": "好的",
+      "button25": "点击此处上传待处理文档",
+      "button27": "开始",
+      "button28": "提交"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "申请已成功保存为草稿"
+      },
+      "errorMessages": {
+        "message1": "护照签发日期应早于护照有效期",
+        "message2": "电子落地签最多可申请停留15天",
+        "message3": "返程时间应在到达时间之后",
+        "message4": "请完成所有申请人的必填信息",
+        "message5": "验证码（OTP）必须是6位的",
+        "message6": "验证码（OTP）必须是数字",
+        "message7": "所有申请人的到达日期时间必须等于或大于当前日期时间",
+        "message8": "到达时间必须等于或晚于当前时间",
+        "message9": "护照有效期应为到达日期后的一个月",
+        "message10": "出生日期应早于当前日期",
+        "message11": "护照签发日期应在出生日期之后和当前日期之前",
+        "message12": "出生日期应早于护照签发日期",
+        "message13": "未成年人不得超过18岁",
+        "message14": "护照到期日期应在护照签发日期之后",
+        "message15": "护照有效期应在当前日期之后",
+        "message16": "护照签发日期应早于或等于当前日期",
+        "message17": "出生日期应早于或等于当前日期",
+        "message18": "请更正信息",
+        "message19": "请输入有效的出生日期",
+        "message20": "请输入有效的计划入境日期",
+        "message21": "请输入正确的护照有效期",
+        "message22": "护照有效期应为入境日期后的6个月"
+      },
+      "infoMessages": {
+        "message1": "",
+        "message2": "请点击保存并继续以保存信息"
+      },
+      "patternMessages": {
+        "message1": "请输入有效的邮件格式",
+        "message2": "请输入有效的地址",
+        "message3": "请输入有效的州或城市",
+        "message4": "请输入有效的姓名",
+        "message5": "请输入有效的姓名和地址",
+        "message6": "请输入有效的出生地",
+        "message7": "请输入有效的手机号码",
+        "message8": "请输入有效的名字",
+        "message9": "请输入有效的曾用名字",
+        "message10": "请输入有效的中间名",
+        "message11": "请输入有效的曾用中间名",
+        "message12": "请输入有效的姓氏",
+        "message13": "请输入有效的曾用姓氏",
+        "message14": "请输入或选择有效的护照签发地",
+        "message15": "请输入或选择有效的护照签发日期",
+        "message16": "请输入或选择有效的护照有效期",
+        "message17": "请输入有效的护照号",
+        "message18": "请输入有效的航班号",
+        "message19": "请输入有效的下一个城市",
+        "message20": "请输入有效的数据",
+        "message21": "请输入有效的密码",
+        "message22": "输入的值最长为30个字符",
+        "message23": "输入的值应超过1个字符",
+        "message24": "输入的值最长为50个字符",
+        "message25": "输入的值最长为12个数字",
+        "message26": "输入的值应超过4个字符",
+        "message27": "输入的值应超过8个字符",
+        "message28": "仅允许输入数值",
+        "message29": "请输入有效的护照号码",
+        "message30": "输入的值最长为9个字符",
+        "message31": "输入的值最长为12个数字",
+        "message32": "输入的值应超过7个字符",
+        "message33": "请输入有效的电话号码",
+        "message34": "请输入雇主的有效姓名和地址",
+        "message35": "请输入有效的越南的临时地址",
+        "message36": "请输入接待组织/接待人的地址",
+        "message37": "请输入有效的姓名",
+        "message38": "请输入有效的接待组织名称",
+        "message39": "请输入有效的和申请人的关系",
+        "message40": "请输入有效停留时间",
+        "message41": "请输入有效的当前职业",
+        "message42": "请输入有效的国家/地区代码",
+        "message43": "请输入一个有效的国家",
+        "message44": "请输入有效状态",
+        "message45": "请输入有效的城市/城镇",
+        "message46": "请输入有效的OTP"
+      },
+      "requiredMessages": {
+        "message1": "必填字段不能为空",
+        "message2": "请选择国籍",
+        "message3": "请选择申请国家",
+        "message4": "请选择居住国家",
+        "message5": "请选择来访目的",
+        "message6": "请选择职业",
+        "message7": "请选择年收入",
+        "message8": "请选择性别",
+        "message9": "请选择出生日期",
+        "message10": "请选择有效的护照签发日期",
+        "message11": "请选择有效的护照有效期",
+        "message12": "请填写所有必填详细信息以继续申请"
+      },
+      "apiErrorMessages": {
+        "message1": "糟糕！ 出现问题，请重试或联系管理员。",
+        "message2": "帐户已被锁定，已发送电子邮件到您注册的电子邮箱",
+        "message3": "您的账号已激活，请登录",
+        "message4": "帐户已激活"
+      }
+    }
+  }
+}

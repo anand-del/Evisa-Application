@@ -1,0 +1,140 @@
+<!-- Book an Appointment -->
+<section class="container py-15 py-md-30">
+    <mat-card class="form-card">
+      <h1 class="fs-24 fs-sm-32 fs-md-42 mb-20">{{ 'bookAppointment.headerLabel.label1' | translate }}</h1>
+      <p class="c-brand-grey-para mb-40">{{ 'bookAppointment.pageDetails.para2' | translate }}</p>   
+
+      <div class="c-brand-error">
+        <span>
+          {{ slotsErr | translate }}
+        </span>
+      </div>
+      <!-- custom calendar -->
+      <div class="ba-calender-card card shadow-sm">
+        <div class="card-body">
+          <div class="ba-calender-container mx-auto">
+            <full-calendar #fullcalendar [options]="calendarOptions"></full-calendar>
+          </div>
+        </div>
+      </div>
+      <!-- end here -->
+      <ng-container  *ngIf ="selectedDate">
+        <ng-container>
+          <h2 class="fs-18 fs-sm-24 mt-40 mb-20">{{ 'bookAppointment.headerLabel.label4' | translate }}</h2>
+          <!-- <div class="form-group mb-40">
+            <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+              <mat-select
+                placeholder="{{ 'commonSections.formLabel.label1' | translate }}"
+              
+              >
+                <mat-option value="All">{{ 'bookAppointment.pageDetails.para14' | translate }}</mat-option>
+                <mat-option value="Morning">{{ 'bookAppointment.pageDetails.para15' | translate }}</mat-option>
+                <mat-option value="Afternoon">{{ 'bookAppointment.pageDetails.para16' | translate }}</mat-option>
+                <mat-option value="Evening">{{ 'bookAppointment.pageDetails.para17' | translate }}</mat-option>
+              </mat-select>
+            </mat-form-field>
+          </div> -->
+
+          <ng-container>
+            <div class="table-responsive-lg">
+              <table class="table ba-slot-table w-auto">
+                <tbody>
+                  <tr class="text-center">
+                    <td class="text-left">{{ 'bookAppointment.pageDetails.para5' | translate }}</td>
+                    <ng-container>
+                      <td>
+                        <div>{{ 'bookAppointment.pageDetails.para6' | translate }}</div>
+                        <br />
+                        <div class="mt-5 c-brand-grey-para">
+                          {{ 'bookAppointment.pageDetails.para7' | translate }}
+                        </div>
+                      </td>
+                    </ng-container>
+                  </tr>
+                  <tr class="c-brand-grey-para fs-14">
+                    <td></td>
+                    <ng-container>
+                      <td style="width: 200px">{{ 'bookAppointment.pageDetails.para8' | translate }}</td>
+                    </ng-container>
+                  
+                  </tr>
+                  <ng-container *ngFor="let slot of availableSlots; let i = index; trackBy: trackByFn">
+                    <tr class="hidden-item" [ngClass]="{ 'd-none': i >= slotBracketSize }">
+                      <td class="align-middle">{{slot.time}}</td>
+                      <ng-container>
+                        <td>
+                          <ng-container>
+                            <div class="ba-slot-allocation">1</div>
+                            <div class="ba-slot-box">
+                              <input
+                                class="ba-slot-radio"
+                                type="radio"
+                                (click)="selectedTime = slot?.time;selectedAllocationId = slot?.st.allocationId;selectedtotalSeats = slot?.st.totalSeats;selectedremainingSeats = slot?.st.remainingSeats;"
+                                name="SlotRadio"
+                                id="STRadio{i+1}"
+                              />
+                              <label class="ba-slot-radio-label standard" for="STRadio{i+1}">
+                                <div class="ba-slot-radio-label-inner">
+                                  <div class="ba-slot-radio-label-text1">{{ 'commonSections.formLabel.label1' | translate }}</div>
+                                  <div class="ba-slot-radio-label-text2">
+                                    <i class="fa fa-check mr-5"></i>{{ 'bookAppointment.pageDetails.para20' | translate }}
+                                  </div>
+                                </div>
+                              </label>
+                            </div>
+                          </ng-container>
+                        </td>
+                      </ng-container>
+                    
+                    </tr>
+                  </ng-container>
+                </tbody>
+              </table>
+            </div>
+            <!-- ------------------------------------- END ---------------------------------------- -->
+            <!-- <button
+              mat-stroked-button
+              class="btn mat-btn-lg btn-block load-more"
+              (click)="showTopOnes('add')"
+              [disabled]="availableSlots?.length! <= slotBracketSize"
+            >
+              {{ 'commonSections.buttons.button29' | translate }}
+            </button> -->
+          </ng-container>
+          <!-- <ng-container>
+            <div class="card bg-brand-dark-green text-white rounded-0 mt-20">
+              <div class="card-body">
+                {{ 'bookAppointment.pageDetails.para18' | translate }}
+              </div>
+            </div>
+          </ng-container> -->
+        </ng-container>
+      </ng-container>
+
+    
+    </mat-card>
+    <div class="c-brand-error" *ngIf="showError">
+      <span>
+        {{ 'commonSections.messages.requiredMessages.message1' | translate }}
+      </span>
+    </div>
+    <mat-card class="form-card p-0 border-0 shadow-none mat-card">
+      <div class="row">
+      
+        <div class="col-12 col-sm-6 mt-20">
+          <button mat-stroked-button class="btn mat-btn-lg btn-block btn-outline-brand-orange" (click)="routePrevious()">
+            {{ 'commonSections.buttons.button8' | translate }}
+          </button>
+        </div>
+        <div class="col-12 col-sm-6 mt-20">
+          <button
+            mat-raised-button
+            class="btn mat-btn-lg btn-block btn-brand-orange"
+            (click)="routeNext()"
+          >
+            {{ 'commonSections.buttons.button9' | translate }}
+          </button>
+        </div>
+      </div>
+    </mat-card>
+  </section>

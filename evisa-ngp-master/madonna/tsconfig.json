@@ -1,0 +1,42 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": "./",
+    "outDir": "./dist/out-tsc",
+    "sourceMap": true,
+    "declaration": false,
+    "downlevelIteration": true,
+    "experimentalDecorators": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "importHelpers": true,
+    "target": "es2015",
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "typeRoots": ["node_modules/@types"],
+    "lib": ["es2018", "dom"],
+    "paths": {
+      "@app/*": ["src/app/*"],
+      "@mocks/*": ["src/app/mock/*"],
+      "@environments/*": ["src/environments/*"],
+      "@services/*": ["src/app/shared/services/*"],
+      "@shared-component/*": ["src/app/shared/components/*"],
+      "@shared-models/*": ["src/app/shared/models/*"],
+      "@shared-utility/*": ["src/app/shared/utility/*"],
+      "@shared-directive/*": ["src/app/shared/directives/*"],
+      "@shared-authorization/*": ["src/app/shared/authorization/*"],
+      "@shared-json/*": ["src/app/shared/json/*"],
+      "@evisa-components/*": ["src/app/evisa/components/*"],
+      "@shared-animation/*": ["src/app/shared/animation/*"],
+      "@subsink/*": ["src/app/shared/subsink/*"],
+      "@shared/*": ["src/app/shared/*"]
+    }
+  },
+  "strict": true,
+  "angularCompilerOptions": {
+    "fullTemplateTypeCheck": true,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
+  }
+}

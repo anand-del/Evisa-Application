@@ -1,0 +1,34 @@
+<div *ngIf="fieldChangeList">
+  <ng-container *ngIf="fieldChangeList.length; else noItems">
+    <table mat-table matSort [dataSource]="fieldChangeList" multiTemplateDataRows class="ff-400 w-100" (matSortChange)="sortData($event)">
+      <ng-container matColumnDef="{{ column }}" *ngFor="let column of displayedColumns; let ind = index">
+        <ng-container *ngIf="utilityService.compareValues(column, 'Label')">
+          <td class="left-sticky" *matCellDef="let element">
+            {{ element[column] | translate }}
+          </td>
+        </ng-container>
+        <ng-container *ngIf="utilityService.compareValues(column, 'Updated Date Time')">
+          <td *matCellDef="let element">
+            {{ utilityService.ifDate(element[column]) ? (element[column] | date: 'dd/MM/yyyy,h:mm:ss a':'UTC') : element[column] }}
+          </td>
+        </ng-container>
+        <ng-container>
+          <th class="bg-light" mat-sort-header="{{ column }}" mat-header-cell *matHeaderCellDef>
+            {{ column | uppercase }}
+          </th>
+          <td class="left-sticky" *matCellDef="let element">
+            {{ utilityService.ifDate(element[column]) ? (element[column] | date: 'dd/MM/yyyy') : element[column] }}
+          </td>
+        </ng-container>
+      </ng-container>
+      <tr mat-header-row *matHeaderRowDef="displayedColumns; sticky: true"></tr>
+      <tr
+        mat-row
+        *matRowDef="let row; let odd = odd; columns: displayedColumns"
+        [ngClass]="{ '': odd }"
+        class="example-element-row cursor-pointer"
+      ></tr>
+    </table>
+  </ng-container>
+  <ng-template #noItems>{{ 'errorMessages.noRecordFound' | translate }}</ng-template>
+</div>

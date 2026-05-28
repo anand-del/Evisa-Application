@@ -1,0 +1,121 @@
+@import "variables.less";
+
+// Center-align a block level element
+.center-block() {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+// Center-align a box level element
+.center-box(@center-box-max-width, @center-box-min-height) {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 100%;
+  max-width: @center-box-max-width;
+  min-height: @center-box-min-height;
+  margin-left: -(@center-box-max-width / 2);
+  margin-top:  -(@center-box-min-height / 2);
+  // .center-box(300px, 400px) for class styling
+}
+
+// Clearfix
+.clearfix() {
+  &:before,
+  &:after {
+    content: " "; // 1
+    display: table; // 2
+  }
+  &:after {
+    clear: both;
+  }
+}
+
+// Focus None input
+.focus-none() {
+  &, 
+  &:active:focus, 
+  &:focus {
+    outline: none;
+    .box-shadow(none);
+  }
+}
+
+// Img Responsive
+.img-responsive() {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+// Placeholder Red
+.placeholder-red() {
+  .placeholder(@c-red);
+}
+
+// Position
+@trbl: initial;
+@p: relative;
+@a: absolute;
+@f: fixed;
+@s: static;
+@t: @trbl;
+@r: @trbl;
+@b: @trbl;
+@l: @trbl;
+.position(@p:@trbl, @t:@trbl, @r:@trbl, @b:@trbl, @l:@trbl) {
+	position: @p;
+  	top: @t;
+  	right: @r;
+  	bottom: @b;
+  	left: @l;
+	// .position(@a, 0, 0, 0, 0) for class styling
+}
+
+// Resize Anything
+.resizable(@direction) {
+  resize: @direction; // Options: horizontal, vertical, both
+  overflow: auto;
+}
+
+// Black Transparent - rgba
+.rgba-black(@v) {
+  background-color: rgba(0, 0, 0, @v);
+}
+
+// Sizing Shortcuts
+.size(@width; @height) {
+  width: @width;
+  height: @height;
+   // .size(30px, 40px) for class styling
+}
+.square(@size) {
+  .size(@size; @size);
+  // .square(100px) for class styling
+}
+
+// Text Hide
+.text-hide() {
+  font: ~"0/0" a;
+  color: transparent;
+  text-shadow: none;
+  background-color: transparent;
+  border: 0;
+}
+
+// Text Overflow
+.text-overflow() {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// Vertical Align Middle
+.v-align(@va) {
+    display: table;
+    & > .vertical-middle {
+        display: table-cell;
+        vertical-align: @va;
+    }
+}

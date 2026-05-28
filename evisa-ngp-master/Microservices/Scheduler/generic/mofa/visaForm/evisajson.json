@@ -1,0 +1,77 @@
+{
+  "idVFS": "",
+  "lotacao": "",
+  "correcaoFinalizada": false,
+  "requerimentoIncompleto": false,
+  "descricaoRequerimentoIncompleto": [],
+  "formularioEVisa": {
+    "prenome": "",
+    "sobrenome": "",
+    "naoConstaSobrenome": false,
+    "dataNascimento": "",
+    "sexo": 0,
+    "possuiNomesAnteriores": false,
+    "nomesAnteriores": {
+      "prenome": "",
+      "sobrenome": "",
+      "naoConstaSobrenome": false,
+      "motivo": ""
+    },
+    "estadoCivil": -1,
+    "possuiNacionalidadeBrasileira": false,
+    "paisNacionalidade": -1,
+    "naoConstaMae": true,
+    "mae": {
+      "prenome": "",
+      "sobrenome": "",
+      "naoConstaSobrenome": false,
+      "dataNascimento": ""
+    },
+    "naoConstaPai": true,
+    "pai": {
+      "prenome": "",
+      "sobrenome": "",
+      "naoConstaSobrenome": false,
+      "dataNascimento": ""
+    },
+    "naoConstaPrimeiroRepresentanteLegal": true,
+    "primeiroRepresentanteLegal": {
+      "prenome": "",
+      "sobrenome": "",
+      "naoConstaSobrenome": false,
+      "dataNascimento": ""
+    },
+    "naoConstaSegundoRepresentanteLegal": true,
+    "segundoRepresentanteLegal": {
+      "prenome": "",
+      "sobrenome": "",
+      "naoConstaSobrenome": false,
+      "dataNascimento": ""
+    },
+    "motivoViagem": "",
+    "tipoDocumentoViagemVisto": -1,
+    "numeroDocumento": "",
+    "dataExpedicao": "",
+    "dataExpiracao": "",
+    "formasContato": [
+      {
+        "tipoFormaContato": "0",
+        "conteudo": ""
+      },
+      {
+        "tipoFormaContato": "1",
+        "conteudo": ""
+      }
+    ],
+    "endereco": {
+      "idPais": -1,
+      "uf": "",
+      "ufBrasil": "",
+      "cidade": "",
+      "logradouro": "",
+      "cep": ""
+    },
+    "arquivosDigitalizados" : [],
+    "proventosMensais": ""
+  }
+}

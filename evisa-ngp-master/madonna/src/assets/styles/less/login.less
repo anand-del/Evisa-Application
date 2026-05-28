@@ -1,0 +1,164 @@
+@import url('prefix/dfmv.less');
+
+/* flip-card */
+.flip-card {
+    font-size: 16px;
+    position: relative;
+    margin: 0 auto;
+    perspective: 1000px;
+
+    &::before {
+        display: none;
+        content: '';
+        .position(@a, 0, 0, 0, 0);
+        background: url('@{static-img}/sprites/beach-umbrella-left.png') 5% 80%,
+        url('@{static-img}/sprites/beach-ball.png') 0% 65%,
+        url('@{static-img}/sprites/holiday-left.png') 6% 53%,
+        url('@{static-img}/sprites/guitar-left.png') 0% 30%,
+        url('@{static-img}/sprites/float-left.png') 5% 20%,
+        url('@{static-img}/sprites/coconut-cocktail-left.png') 0% 7%,
+        url('@{static-img}/sprites/buffet-breakfast-left.png') 0% 43%,
+        url('@{static-img}/sprites/beach-left.png') 14% 2%,
+        url('@{static-img}/sprites/scuba-diving.png') 30% 0%,
+        url('@{static-img}/sprites/flip-flops-left.png') 24% 9%,
+        url('@{static-img}/sprites/float.png') 44% 1%,
+        url('@{static-img}/sprites/fishing-pole-right.png') 56% 8%,
+        url('@{static-img}/sprites/guitar-right.png') 74% 9%,
+        url('@{static-img}/sprites/passport.png') 68% -1%,
+        url('@{static-img}/sprites/holiday-right.png') 88% 3%,
+        url('@{static-img}/sprites/bathrobe-right.png') 100% 10%,
+        url('@{static-img}/sprites/spade.png') 98% 23%,
+        url('@{static-img}/sprites/scuba-mask-right.png') 98% 37%,
+        url('@{static-img}/sprites/identification-documents.png') 93% 50%,
+        url('@{static-img}/sprites/flip-flops-right.png') 100% 60%,
+        url('@{static-img}/sprites/fisherman-in-a-boat-right.png') 93% 70%,
+        url('@{static-img}/sprites/beach-ball.png') 100% 83%,
+        url('@{static-img}/sprites/coconut-cocktail-right.png') 95% 97%,
+        url('@{static-img}/sprites/rip-current.png') 80% 93%,
+        url('@{static-img}/sprites/float-right.png') 73% 100%,
+        url('@{static-img}/sprites/buffet-breakfast-right.png') 60% 94%,
+        url('@{static-img}/sprites/beach-umbrella.png') 50% 100%,
+        url('@{static-img}/sprites/bathrobe-left.png') 41% 94%,
+        url('@{static-img}/sprites/scuba-mask-left.png') 27% 98%,
+        url('@{static-img}/sprites/scuba-diving.png') 15% 100%,
+        url('@{static-img}/sprites/identification-documents-left.png') 15% 92%,
+        url('@{static-img}/sprites/passport-right.png') 2% 95%;
+        background-repeat: no-repeat;
+        background-size: 32px auto;
+        .transition(background 1s);
+
+        @media (max-width: 480px) {
+            background-size: 28px auto;
+        }
+    }
+
+    &.flip-scale::before {
+        content: '';
+        background: url('@{static-img}/sprites/beach-umbrella-left.png'),
+        url('@{static-img}/sprites/beach-ball.png'),
+        url('@{static-img}/sprites/holiday-left.png'),
+        url('@{static-img}/sprites/guitar-left.png'),
+        url('@{static-img}/sprites/float.png'),
+        url('@{static-img}/sprites/coconut-cocktail-left.png'),
+        url('@{static-img}/sprites/buffet-breakfast-left.png'),
+        url('@{static-img}/sprites/beach-left.png'),
+        url('@{static-img}/sprites/scuba-diving.png'),
+        url('@{static-img}/sprites/flip-flops-left.png'),
+        url('@{static-img}/sprites/fishing-pole-right.png'),
+        url('@{static-img}/sprites/guitar-right.png'),
+        url('@{static-img}/sprites/passport.png'),
+        url('@{static-img}/sprites/holiday-right.png'),
+        url('@{static-img}/sprites/bathrobe-right.png'),
+        url('@{static-img}/sprites/spade.png'),
+        url('@{static-img}/sprites/float-right.png'),
+        url('@{static-img}/sprites/identification-documents.png'),
+        url('@{static-img}/sprites/flip-flops-right.png'),
+        url('@{static-img}/sprites/fisherman-in-a-boat-right.png'),
+        url('@{static-img}/sprites/beach-ball.png'),
+        url('@{static-img}/sprites/coconut-cocktail-right.png'),
+        url('@{static-img}/sprites/rip-current.png'),
+        url('@{static-img}/sprites/buffet-breakfast-right.png'),
+        url('@{static-img}/sprites/beach-umbrella.png'),
+        url('@{static-img}/sprites/bathrobe-left.png'),
+        url('@{static-img}/sprites/scuba-mask-left.png'),
+        url('@{static-img}/sprites/identification-documents-left.png'),
+        url('@{static-img}/sprites/passport-right.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 32px auto;
+    }
+
+    &-inner {
+        position: relative;
+        .transition-transform(0.4s 0.6s);
+        transform-style: preserve-3d;
+    }
+
+    &.active &-inner {
+        .rotateY(180deg);
+    }
+
+    &-front,
+    &-back {
+        background-color: var(--body-bg-c);
+        top: 0;
+        width: 100%;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        perspective: 1000px;
+        
+
+        @media @min-sm {
+             padding: 30px;border: 1px solid @brand-grey-brd;
+            .box-shadow(0px 2px 4px 0px rgba(223, 229, 235, 0.7));
+            .border-radius(5px);
+        }
+
+        .mat-form-field-appearance-outline .mat-form-field-wrapper {
+            padding-bottom: 0;
+        }
+    }
+
+    &-front {
+        .transition-transform(0.4s);
+    }
+
+    &-back {
+        position: absolute;
+        .transition-transform(0.4s);
+        .rotateY(180deg);
+
+        .mat-form-field-appearance-outline {
+            &.mat-form-field-can-float.mat-form-field-should-float .mat-form-field-outline-gap {
+                border-top-color: inherit;
+            }
+
+            .mat-form-field-label mat-label {
+                background: white;
+                padding: 0 8px;
+            }
+        }
+    }
+
+    &.active &-front {
+        position: absolute;
+    }
+
+    &.active &-back {
+        position: relative;
+    }
+
+    &.flip-scale &-front {
+        .scale(1);
+        @media @min-sm {
+            .scale(1.03);
+        }
+    }
+
+    &.flip-scale &-back {
+        .transform(scale(1) rotateY(180deg));
+        @media @min-sm {
+            .transform(scale(1.03) rotateY(180deg));
+        }
+    }
+}

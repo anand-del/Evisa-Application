@@ -1,0 +1,958 @@
+{
+  "header": {
+    "headerLabel": {
+      "label1": "Mi cuenta",
+      "label2": "Tablero",
+      "label3": "Cerrar sesión",
+      "label4": "Detalles del documento",
+      "label5": "Datos del pasaporte",
+      "label6": "Detalles del viaje",
+      "label7": "Detalles de la estancia",
+      "label8": "Detalles adicionales",
+      "label9": "Revisión",
+      "label10": "Detalles de la Visa",
+      "label11": "Datos personales"
+    },
+    "pageDetails": {
+      "pageTitle1": "verificación de documentos | VFS Global"
+    }
+  },
+  "footer": {
+    "pageDetails": {
+      "para2": "Hora local en"
+    }
+  },
+  "login": {
+    "headerLabel": {
+      "label1": "Iniciar sesión"
+    },
+    "formLabel": {
+      "label1": "Correo electrónico",
+      "label2": "Contraseña"
+    },
+    "pageDetails": {
+      "para1": "Inicie sesión con su ID de correo electrónico registrado y la contraseña utilizada para la reserva de citas",
+      "para2": "¿Aún no te has inscrito?",
+      "para3": ""
+    },
+    "buttons": {
+      "button1": "Enviar OTP",
+      "button2": "Reenviar OTP",
+      "button3": "Generar OTP",
+      "button4": "Regenerar OTP",
+      "button5": "Olvidé mi contraseña",
+      "button6": "Estatus del tracking"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Por favor, compruebe su conexión a Internet"
+      },
+      "infoMessages": {
+        "message1": "Puede volver a iniciar sesión en su aplicación utilizando su dirección de correo electrónico y la OTP, que se enviará a su dirección de correo electrónico registrada",
+        "message2": "Has superado el máximo de intentos de OTP. Espere los próximos 30 minutos y vuelva a intentarlo."
+      },
+      "apiErrorMessages": {
+        "message1": "No está registrado. Por favor, haga clic en ",
+        "message2": "Regístrate",
+        "message3": " para registrar esta dirección de correo electrónico",
+        "message4": "Por favor, introduzca una OTP enviada a su ID de correo electrónico registrado",
+        "message5": "No estás registrado. Por favor, haga clic en Registrarse para registrar esta dirección de correo electrónico",
+        "message6": "OTP/Contraseña inválida"
+      }
+    }
+  },
+  "onBoarding": {
+    "headerLabel": {
+      "label1": "Registro e inicio de la aplicación",
+      "label2": "Datos del solicitante secundario",
+      "label3": "Datos adicionales del solicitante"
+    },
+    "formLabel": {
+      "label1": "Dirección de correo electrónico",
+      "label2": "Número de móvil",
+      "label3": "Solicitante principal",
+      "label4": "Solicitante secundario",
+      "label5": "Nombre",
+      "label6": "Apellido",
+      "label7": "OTP"
+    },
+    "pageDetails": {
+      "para1": "¡Ayúdanos a guiarte en el proceso de solicitud de visado más adecuado para ti!",
+      "para2": "Al hacer clic en el registro, aceptas los <a class='c-brand-orange text-decoration-underline' href='{{href}}/terms-and-conditions.html' target='_self'>Términos y condiciones</a>, <a class='c-brand-orange text-decoration-underline' href='{{href}}/privacy-notice.html' target='_self'>Política de privacidad</a> y <a class='c-brand-orange text-decoration-underline' href='{{href}}/cookie-policy.html' target='_self'>Política de cookies</a>",
+      "para3": "¿Ya tienes una cuenta?"
+    },
+    "buttons": {
+      "button1": "Enviar otp",
+      "button2": "Reenviar otp",
+      "button3": "Generar OTP",
+      "button4": "Regenerate OTP"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "El correo electrónico ya existe",
+        "message2": "El usuario ya existe"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "El usuario ya existe. Por favor, inicie sesión a través de su Id. de correo electrónico registrado",
+        "message2": "Puede iniciar sesión en su aplicación en cualquier momento en el futuro a través de una OTP que se enviará a su Id. de correo electrónico registrado"
+      }
+    }
+  },
+  "trackApplication": {
+    "headerLabel": {
+      "label1": "Aplicación de seguimiento"
+    },
+    "formLabel": {
+      "label1": "Número de solicitud de verificación de documentos",
+      "label2": "Id. del pedido",
+      "label3": "Group Id",
+      "label4": "Categoría de visado",
+      "label5": "Tipo de visado",
+      "label6": "Estado",
+      "label7": "Número de pasaporte",
+      "label8": "Fecha de nacimiento"
+    },
+    "pageDetails": {
+      "para1": "Por favor, introduzca los siguientes datos para hacer un seguimiento de su solicitud",
+      "para2": "Para ver su solicitud"
+    },
+    "buttons": {
+      "button1": "Enviar"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "patternMessages": {
+        "webrefno": "Por favor, introduzca un número de referencia de pedido válido"
+      }
+    }
+  },
+  "eligibilityCriteria": {
+    "headerLabel": {
+      "label1": "Datos del visado"
+    },
+    "formLabel": {
+      "label1": "Nacionalidad",
+      "label2": "Tipo de visado",
+      "label3": "Categoría de visado",
+      "label4": "País de aplicación",
+      "label5": "País de destino",
+      "label6": "Número de referencia único",
+      "label7": "Nacionalidad actual",
+      "label8": "¿Ha rellenado ya el formulario de solicitud de Schengen? Por favor seleccione Sí"
+    },
+    "pageDetails": {
+      "para1": "",
+      "para2": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "documentUpload": {
+    "headerLabel": {
+      "label1": "Subir documento",
+      "label2": "Eliminar documento",
+      "label3": "Reemplazar documento",
+      "label4": "Vista previa",
+      "label5": "Vista previa del documento"
+    },
+    "formLabel": {
+      "label1": "Página de biografía del pasaporte",
+      "label2": "Funda de pasaporte",
+      "label3": "Foto",
+      "label4": "Vuelo de llegada",
+      "label5": "Vuelo de salida",
+      "label6": "Alojamiento",
+      "label7": "Copiar información de"
+    },
+    "pageDetails": {
+      "para1": "Por favor, suba todos los documentos según la lista de comprobación",
+      "para2": "{{fileTypes}} archivos hasta {{allowedMaxFileSize}} MB",
+      "para3": "Archivos PDF hasta {{filesize}} MB",
+      "para4": "Si sus billetes de llegada y salida están en el mismo archivo, marque la casilla de verificación",
+      "para5": "Haga clic para ver el archivo de muestra",
+      "para6": "¿Seguro que quiere eliminar el documento?",
+      "para7": "¿Seguro que quiere sustituir el documento?",
+      "para8": "¿Seguro que quieres subir otro documento de salida?",
+      "para9": "¿Seguro que quieres subir otro documento de llegada?",
+      "para10": "<span>He leído las </span><span class=''c-brand-orange text-decoration-underline cursor-pointer''>instrucciones</span> específicas de cada tipo de solicitud."
+    },
+    "buttons": {
+      "button1": "Elegir archivo",
+      "button2": "Reemplazar archivo",
+      "button3": "Añadir más archivos"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Documento cargado con éxito."
+      },
+      "errorMessages": {
+        "message1": "Por favor, seleccione un documento de tipo {{fileTypes}} y de tamaño hasta {{allowedMaxFileSize}} MB",
+        "message2": "Por favor, elija sólo 1 archivo",
+        "message3": "Documento ya cargado. Por favor, elimine primero el documento existente",
+        "message4": "Nombre de archivo no válido",
+        "message5": "Por favor, sube el documento antes de continuar",
+        "message6": "Por favor, seleccione solo un documento para cargar"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "Imposible procesar el documento"
+      }
+    }
+  },
+  "communicationDetails": {
+    "headerLabel": {
+      "label1": "Detalles de la comunicación"
+    },
+    "formLabel": {
+      "label1": "Email Id",
+      "label2": "Número de teléfono"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "passportDetails": {
+    "headerLabel": {
+      "label1": "Datos del pasaporte"
+    },
+    "formLabel": {
+      "label1": "Nombre",
+      "label2": "Apellido",
+      "label3": "Sexo",
+      "label4": "Fecha de nacimiento",
+      "label5": "País de nacimiento",
+      "label6": "Nacionalidad de nacimiento",
+      "label7": "Nacionalidad actual",
+      "label8": "Tipo de pasaporte",
+      "label9": "Número de pasaporte",
+      "label10": "Válido hasta",
+      "label11": "Issued By (Country)",
+      "label12": "Dirección del domicilio (dirección permanente)",
+      "label13": "Apellido de nacimiento",
+      "label14": "Lugar de nacimiento",
+      "label15": "Tipo de documento de viaje",
+      "label16": "Número de documento de viaje",
+      "label17": "Fecha de emisión",
+      "label18": "Otro documento de viaje (especifique)"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "travelDetails": {
+    "headerLabel": {
+      "label1": "Detalles del viaje",
+      "label2": "Servicio de visado exprés"
+    },
+    "formLabel": {
+      "label1": "Propósito(s) del viaje",
+      "label2": "Información adicional sobre el propósito de la estancia",
+      "label3": "Other (Please Specify)",
+      "label4": "Estado(s) miembro(s) de destino principal",
+      "label5": "Estado miembro de primera entrada",
+      "label6": "Número de entradas solicitadas",
+      "label7": "Fecha prevista de llegada",
+      "label8": "Fecha prevista de salida",
+      "label9": "Huellas dactilares recogidas anteriormente para un visado Schengen",
+      "label10": "Fecha de recogida",
+      "label11": "Número de pegatina de la visa",
+      "label12": "Permiso de entrada en el país de destino final, si procede (Emitido por)",
+      "label13": "Permiso de entrada en el país de destino final, si procede (Válido desde)",
+      "label14": "Permiso de entrada en el país de destino final, si procede (Válido hasta)"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "La fecha prevista de llegada debe ser anterior a la fecha prevista de salida",
+        "message2": "La fecha prevista de salida debe ser posterior a la fecha prevista de llegada y la fecha actual",
+        "message3": "Válido desde la fecha debe ser anterior a Válido hasta",
+        "message4": "Válido hasta La fecha debe ser posterior a Válido desde",
+        "message5": "La fecha prevista de llegada debe ser posterior a la fecha actual",
+        "message6": "La fecha de recogida debe ser anterior a la fecha actual"
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "accommodationDetails": {
+    "headerLabel": {
+      "label1": "Detalles de la estancia"
+    },
+    "formLabel": {
+      "label1": "Alojamiento",
+      "label2": "Nombre del alojamiento",
+      "label3": "Ciudad/Provincia",
+      "label4": "Distrito",
+      "label5": "Subdistrito",
+      "label6": "Dirección de la calle",
+      "label7": "Código postal",
+      "label8": "Nombre completo de la persona que invita/Nombre del hotel o alojamiento temporal",
+      "label9": "Número de teléfono de la persona que invita/hotel/alojamiento temporal",
+      "label10": "Dirección de la persona que invita/hotel/alojamiento temporal",
+      "label11": "Dirección de correo electrónico de la persona que invita/hotel/alojamiento temporal",
+      "label12": "Número de teléfono de la empresa/organización invitante",
+      "label13": "Nombre y dirección de la empresa/organización invitante",
+      "label14": "Dirección de correo electrónico del hotel/alojamiento temporal en los Estados miembros",
+      "label15": "Dirección del hotel/alojamiento temporal en los Estados miembros",
+      "label16": "Nombre de la persona de contacto en la empresa/organización",
+      "label17": "Apellido de la persona de contacto en la empresa/organización",
+      "label18": "Dirección de la persona de contacto en la empresa/organización",
+      "label19": "Dirección de correo electrónico de la persona de contacto en la empresa/organización",
+      "label20": "Número de teléfono de la persona de contacto en la empresa/organización",
+      "label21": "Medios de apoyo",
+      "label22": "Otros (especifique):",
+      "label23": "Se cubren los gastos de viaje y manutención durante la estancia del solicitante",
+      "label24": "Por favor, especifique el patrocinador"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": "Añadir solicitante"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "reviewAndPayment": {
+    "headerLabel": {
+      "label1": "Revisión y pago",
+      "label2": "Todos los servicios disponibles",
+      "label3": "Resumen de la solicitud",
+      "label4": "Servicios complementarios",
+      "label5": "Sus servicios",
+      "label6": "Términos y condiciones",
+      "label7": ""
+    },
+    "formLabel": {
+      "label1": "Servicios",
+      "label2": "Coste unitario",
+      "label3": "Total",
+      "label4": "Coste total",
+      "label5": "Servicio de Visa Express",
+      "label6": "Servicio SMS",
+      "label7": "Solicitante",
+      "label8": "Revisar mi solicitud",
+      "label10": "Cuota de servicio VFS",
+      "label11": "Servicios complementarios",
+      "label12": "Gran Total",
+      "label13": "Número de pasaporte:",
+      "label14": "Fecha de salida",
+      "label15": "Servicio de Visa Express",
+      "label16": "Detalles del SVA",
+      "label17": "por persona",
+      "label18": "Servicio de SMS",
+      "label19": "THB",
+      "label20": "Fecha de llegada",
+      "label21": "Incluye"
+    },
+    "pageDetails": {
+      "para1": "El servicio proporciona una decisión más rápida sobre el visado - Aprobación del visado en 24 horas",
+      "para2": "El servicio actualizará a los usuarios sobre el estado de su solicitud de visado",
+      "para3": "Los detalles de los servicios ..",
+      "para4": "Ya se ha añadido para usted; si quiere eliminarlo, edítelo en la sección Resumen de la solicitud",
+      "para5": "Tenga en cuenta que debe añadir esto para todos los solicitantes de su grupo",
+      "para14": "Estoy de acuerdo con las condiciones del servicio y doy mi consentimiento para el tratamiento de los datos personales para la revisión del formulario de solicitud y los documentos",
+      "para15": "\"Estamos mejorando constantemente este servicio para que sea aún más sencillo de utilizar. Actualmente estamos desarrollando un módulo de lectura de documentos que leerá automáticamente los documentos de viaje para reducir los errores cometidos durante la presentación. Para ello necesitamos entrenar el módulo de lectura para que entienda diferentes tipos de documentos, si usted está de acuerdo, nos gustaría utilizar los documentos que ha presentado para entrenar el módulo de lectura. No divulgaremos ni utilizaremos su documento para ningún otro fin. Gracias por su asistencia\"",
+      "para16": "Estoy de acuerdo",
+      "para17": "Por favor, complete los datos obligatorios para todos los solicitantes",
+      "para18": "Confirmo que toda la información proporcionada para la solicitud de verificación de documentos ha sido comprobada y es exacta"
+    },
+    "buttons": {
+      "button1": "Eliminar",
+      "button2": "Añadir",
+      "button3": "Siguiente",
+      "button4": "Aceptar",
+      "button5": "Leer más",
+      "button6": "Enviar solicitud",
+      "button7": "Editar servicios"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Por favor, cargue todo el documento y haga clic en el botón 'Guardar y continuar'"
+      },
+      "infoMessages": {
+        "message1": "Esto incluye",
+        "message2": "Visa Express",
+        "message3": "&",
+        "message4": "Servicios SMS",
+        "message5": "Esto incluye impuestos de",
+        "message6": "Incluye el servicio de Visa Express",
+        "message7": "Incluye servicio de SMS",
+        "message8": "Incluye el servicio de Visa Express y SMS"
+      },
+      "apiErrorMessages": {
+        "message1": "La hora límite para el visado del mismo día ha terminado. Por favor, seleccione el visado del día siguiente o el visado normal",
+        "message2": "La fecha prevista de llegada debe ser posterior a la fecha actual"
+      }
+    }
+  },
+  "additionalDetails": {
+    "headerLabel": {
+      "label1": "Detalles adicionales"
+    },
+    "formLabel": {
+      "label1": "País de aplicación",
+      "label2": "Propósito de la entrada",
+      "label3": "Has visitado alguna vez Vietnam",
+      "label4": "Ocupación/Profesión actual",
+      "label5": "Nombre y dirección del empleador",
+      "label6": "Religión"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": "Guardar y añadir solicitante"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "applicantDetails": {
+    "headerLabel": {
+      "label1": "Datos personales"
+    },
+    "formLabel": {
+      "label1": "Estado Civil",
+      "label2": "Nacionalidad",
+      "label3": "Profesión",
+      "label4": "Apellido de nacimiento",
+      "label5": "Dirección del empleador / Dirección de la universidad",
+      "label6": "Other (Please Specify)",
+      "label7": "Número Nacional de Identidad",
+      "label8": "Dirección del solicitante",
+      "label9": "Dirección de correo electrónicodel solicitante",
+      "label10": "Número de teléfono del solicitante",
+      "label11": "Residencia en un país distinto al de la nacionalidad actual",
+      "label12": "Permiso de residencia/número equivalente",
+      "label13": "Válido hasta",
+      "label14": "Ocupación actual",
+      "label15": "Empleadores/Nombre del establecimiento educativo",
+      "label16": "Dirección de Empleadores/Establecimientos Educativos",
+      "label17": "Número de teléfono de empleadores/establecimientos educativos",
+      "label18": "Cualquier miembro de la familia que sea ciudadano de la UE, del EEE o de la CH",
+      "label19": "Apellido",
+      "label20": "Nombre",
+      "label21": "Fecha de nacimiento",
+      "label23": "Nacionalidad",
+      "label24": "Documento de viaje o número de tarjeta de identidad",
+      "label25": "Relación familiar con un ciudadano de la UE, EEE o CH",
+      "label26": "¿El solicitante es menor de edad?",
+      "label27": "Apellido de la autoridad parental/tutor legal",
+      "label28": "Nombre de la autoridad parental/tutor legal",
+      "label29": "Dirección de la autoridad parental/tutor legal",
+      "label30": "Número de teléfono de la autoridad parental/tutor legal",
+      "label31": "Dirección de correo electrónico de la autoridad parental/tutor legal",
+      "label32": "Nacionalidad de la autoridad parental/tutor legal"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "additionalDocument": {
+    "headerLabel": {
+      "label1": "Documento adicional",
+      "label2": "Página de biografía del pasaporte"
+    },
+    "formLabel": {
+      "label1": ""
+    },
+    "pageDetails": {
+      "para1": "Por favor, cargue los documentos adicionales",
+      "para2": "{{fileType}} archivos hasta {{fileSize}} MB",
+      "para3": "Suelta los archivos aquí"
+    },
+    "buttons": {
+      "button1": "",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Por favor, cargue/reemplace el documento"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": " Ya ha subido los Documentos adicionales o el Enlace ha caducado. Por favor, adjunte sus documentos en un correo electrónico a query@thailandevoaservice.com."
+      }
+    }
+  },
+  "reviewDetails": {
+    "headerLabel": {
+      "label1": "Resumen del solicitante",
+      "label2": "Datos de contacto"
+    },
+    "formLabel": {
+      "label1": ""
+    },
+    "pageDetails": {
+      "para1": "",
+      "para2": ""
+    },
+    "buttons": {
+      "button1": "Editar",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "dashboard": {
+    "headerLabel": {
+      "label1": "Bienvenido a su cuenta de verificación de documentos",
+      "label2": "Solicitud(es) pendiente(s)",
+      "label3": "Solicitud(es) presentada(s)",
+      "label4": "Solicitud(es) completada(s)",
+      "label5": "Eliminar solicitante"
+    },
+    "formLabel": {
+      "label1": "En curso",
+      "label2": "Número de referencia",
+      "label3": "Solicitantes",
+      "label5": "{{findStatusIndex}} de {{totalModules}} pasos completos",
+      "label6": "Solicitante",
+      "label7": "Reserva No",
+      "label8": "ID de grupo del solicitante",
+      "label9": "Número de solicitud de verificación de documentos"
+    },
+    "pageDetails": {
+      "para1": "Completo",
+      "para2": "EVOA Approved",
+      "para3": "Documento pendiente",
+      "para5": "Presentación pendiente",
+      "para6": "¿Está seguro de que quiere eliminar a este solicitante?",
+      "para7": "Descargar recibo de pago",
+      "para8": "Descargar EVOA",
+      "para9": "¿Desea iniciar una nueva solicitud?",
+      "para10": "Descarga de documentos",
+      "para11": "Descargar formulario de solicitud de visado Schengen",
+      "para12": "Por favor, confirme que todos los detalles son según la información compartida por usted",
+      "para13": "¿Seguro que quieres borrar "
+    },
+    "buttons": {
+      "button1": "Borrar",
+      "button2": "Iniciar nueva aplicación"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "No se ha encontrado ninguna aplicación."
+      }
+    }
+  },
+  "paymentConfirmation": {
+    "headerLabel": {
+      "label1": ""
+    },
+    "formLabel": {
+      "label1": "Detalles de la presentación",
+      "label2": "Número de solicitud de verificación de documentos:",
+      "label3": "ID de transacción:",
+      "label4": "Importe total de la transacción : "
+    },
+    "pageDetails": {
+      "para1": "Su envío ha sido exitoso",
+      "para2": "Gracias por completar el proceso de solicitud de verificación de documentos. En breve recibirá un correo electrónico de confirmación.",
+      "para3": "Le enviaremos un correo electrónico con el estado de su solicitud de verificación de documentos después de la comprobación de los documentos. También puede comprobar el estado de la solicitud en cualquier momento ",
+      "para4": "aquí",
+      "para5": "Si tiene alguna pregunta o duda, por favor",
+      "para6": " Contacta con nosotros",
+      "para7": "Por favor, a",
+      "para8": "Cerrar",
+      "para9": "Haz clic aquí",
+      "para19": " danos tu opinión",
+      "para20": "Si tiene alguna consulta o duda, por favor <a class='c-brand-orange text-decoration-underline' href='{{href}}/contact-us' target='_self'>Contacta con nosotros</a>"
+    },
+    "buttons": {
+      "button1": "Por favor, reintente",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "Lamentamos informarle de que su transacción de pago en línea no ha podido completarse con éxito."
+      }
+    }
+  },
+  "paymentGateway": {
+    "headerLabel": {
+      "label1": "Dirección de facturación",
+      "label2": "Pago"
+    },
+    "formLabel": {
+      "label1": "Número de contacto",
+      "label2": "Dirección de correo electrónico",
+      "label3": "Dirección de la calle",
+      "label4": "País",
+      "label5": "Código postal / Pin",
+      "label6": "Estado",
+      "label7": "Ciudad / Pueblo"
+    },
+    "tabLabel": {
+      "label1": "Tarjeta de crédito/débito",
+      "label2": "Tarjeta de débito",
+      "label3": "Banca por Internet",
+      "label4": "Carteras"
+    },
+    "tabFormLabel": {
+      "label1": "Número de tarjeta",
+      "label2": "Introducir número de tarjeta",
+      "label3": "Expiración de la tarjeta",
+      "label4": "MM",
+      "label5": "YY",
+      "label6": "Número CVV",
+      "label7": "Últimos tres dígitos detrás de la tarjeta",
+      "label8": "Nombre del titular de la tarjeta",
+      "label9": "Introduzca el nombre de la tarjeta"
+    },
+    "messages": {
+      "errorMessages": {
+        "message1": "Por favor, introduzca un número de tarjeta válido",
+        "message2": "Por favor, introduzca una fecha de caducidad válida",
+        "message3": "Por favor, introduzca un código cvv válido"
+      }
+    }
+  },
+  "commonSections": {
+    "headerLabel": {
+      "label1": "¡Su sesión está a punto de expirar!",
+      "label2": "Confirmación"
+    },
+    "formLabel": {
+      "label1": "Seleccionar",
+      "label2": "Introducir valor",
+      "label3": "DD/MM/AAAA"
+    },
+    "placeHolder": {
+      "label1": "Introduzca el nombre",
+      "label2": "Introduzca el apellido",
+      "label3": "Introducir ID de correo electrónico",
+      "label4": "+91",
+      "label5": "Introducir número de móvil",
+      "label6": "Nacionalidad",
+      "label7": "País de residencia",
+      "label8": "País de aplicación",
+      "label9": "Categoría de visado",
+      "label10": "Tipo de visa",
+      "label11": "Muestra de pasaporte",
+      "label12": "Introducir el nombre",
+      "label13": "Introducir apellido",
+      "label14": "Sexo",
+      "label15": "Fecha de nacimiento",
+      "label16": "País de nacimiento",
+      "label17": "Nacionalidad de nacimiento",
+      "label18": "Nacionalidad actual",
+      "label19": "Tipo de pasaporte",
+      "label20": "Introduzca el número de pasaporte",
+      "label21": "Válido hasta",
+      "label22": "Issued By (Country)",
+      "label23": "Introduzca la dirección permanente",
+      "label24": "Propuesta de fecha de entrada",
+      "label25": "Introduzca la duración de la estancia propuesta (en días)",
+      "label26": "Introduzca la dirección temporal propuesta",
+      "label27": "Introducir organización o individuo de acogida en Vietnam",
+      "label28": "Introduzca el nombre de la organización de alojamiento",
+      "label29": "Introduzca la dirección de la organización/persona anfitriona",
+      "label30": "Introducir persona de acogida (Nombre completo)",
+      "label31": "Introduzca la relación con el solicitante",
+      "label32": "Objetivo de la entrada",
+      "label33": "Has visitado alguna vez",
+      "label34": "Introduzca el nombre y la dirección del empleador",
+      "label35": "Religión",
+      "label38": "Introduzca la ocupación/profesión actual",
+      "label39": "Introducir OTP",
+      "label40": "Introduzca el número de referencia de la web",
+      "label41": "Por favor, introduzca el URN con cuidado ya que no se puede editar una vez introducido el valor",
+      "label42": "País de destino",
+      "label43": "Introducir el apellido de nacimiento",
+      "label44": "Introducir lugar de nacimiento",
+      "label45": "Tipo de documento de viaje",
+      "label46": "Introducir número de documento de viaje",
+      "label47": "Fecha de emisión",
+      "label48": "Código de país (Ej. +91)",
+      "label49": "012345648382"
+    },
+    "pageDetails": {
+      "para1": "Su sesión está expirando pronto",
+      "para2": "¿Seguro que quieres borrar?",
+      "para3": "¡Uy! página no encontrada",
+      "para4": "Copiar información de {{applicantName}}",
+      "para5": "Por favor, rellene todos los campos sólo en inglés"
+    },
+    "buttons": {
+      "button1": "Estar conectado",
+      "button2": "Cerrar sesión",
+      "button3": "Cancelar",
+      "button4": "Confirmar",
+      "button5": "Iniciar sesión",
+      "button6": "Iniciar sesión",
+      "button7": "Registrarse",
+      "button8": "Volver",
+      "button9": "Guardar y continuar",
+      "button10": "Guardar y continuar más tarde",
+      "button11": "Guardar y añadir solicitante",
+      "button12": "Guardar como borrador",
+      "button13": "Guardar aplicación como borrador",
+      "button14": "Sí",
+      "button15": "No",
+      "button16": "Guardar",
+      "button17": "Ver",
+      "button18": "Reemplazar",
+      "button19": "Continuar",
+      "button20": "Vista previa",
+      "button21": "Solicitar ahora",
+      "button22": "Proceder a pagar",
+      "button23": "Por favor, reintente",
+      "button24": "Ok",
+      "button25": "Haga clic aquí para cargar los documentos pendientes",
+      "button27": "Vamos a empezar",
+      "button28": "Enviar"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Aplicación guardada como Borrador con éxito"
+      },
+      "errorMessages": {
+        "message1": "La fecha de emisión del pasaporte debe ser inferior a la fecha de caducidad del pasaporte",
+        "message2": "E-VOA se puede solicitar para una estancia de hasta 15 días",
+        "message3": "La hora de salida debe ser posterior a la hora de llegada",
+        "message4": "Por favor, complete los datos obligatorios para todos los solicitantes",
+        "message5": "La longitud de la OTP debe ser de 6 dígitos",
+        "message6": "OTP debe ser un número",
+        "message7": "La fecha de llegada de todos los solicitantes debe ser igual o mayor que la fecha actual",
+        "message8": "La hora de llegada debe ser igual o posterior a la hora actual",
+        "message9": "La fecha de caducidad del pasaporte debe ser un mes después de la fecha de llegada",
+        "message10": "La fecha de nacimiento debe ser anterior a la fecha actual",
+        "message11": "La fecha de emisión del pasaporte debe ser posterior a la fecha de nacimiento y anterior a la fecha actual",
+        "message12": "La fecha de nacimiento debe ser anterior a la fecha de expedición del pasaporte",
+        "message13": "La edad del menor no puede ser superior a 18 años",
+        "message14": "La fecha de caducidad del pasaporte debe ser posterior a la fecha de expedición del mismo",
+        "message15": "Válido Hasta debe ser después de la fecha actual",
+        "message16": "La fecha de emisión debe ser anterior o igual a la fecha actual",
+        "message17": "La fecha de nacimiento debe ser anterior a la fecha actual",
+        "message18": "Por favor, corrija la información",
+        "message19": "Por favor, introduzca una fecha de nacimiento válida",
+        "message20": "Por favor, introduzca una fecha de entrada propuesta válida",
+        "message21": "Por favor, introduzca un válido Hasta",
+        "message22": "Por favor, introduzca una fecha de emisión válida"
+      },
+      "infoMessages": {
+        "message1": "",
+        "message2": "Por favor, haga clic en Guardar y Continuar para guardar la información",
+        "message3": "a. Introduzca el Número de Referencia Único generado durante la Reserva de Citas \nb. Por favor, introduzca el URN con cuidado ya que no se puede editar una vez introducido el valor"
+      },
+      "patternMessages": {
+        "message1": "Por favor, introduzca un ID de correo electrónico válido",
+        "message2": "Por favor, introduzca una dirección de domicilio válida",
+        "message3": "Por favor, introduzca un estado o ciudad válidos",
+        "message4": "Por favor, introduzca un nombre válido",
+        "message5": "Por favor, introduzca un nombre y una dirección válidos",
+        "message6": "Por favor, introduzca un lugar de nacimiento válido",
+        "message7": "Por favor, introduzca un número de teléfono válido",
+        "message8": "Por favor, introduzca un nombre válido",
+        "message9": "Por favor, introduzca un nombre de pila válido del Antiguo",
+        "message10": "Por favor, introduzca un segundo nombre válido",
+        "message11": "Por favor, introduzca un segundo nombre válido del Antiguo",
+        "message12": "Por favor, introduzca un apellido válido",
+        "message13": "Por favor, introduzca un apellido anterior válido",
+        "message14": "Por favor, introduzca un lugar de emisión válido",
+        "message15": "Por favor, introduzca o seleccione la fecha válida de emisión del pasaporte",
+        "message16": "Por favor, introduzca o seleccione la fecha de caducidad válida del pasaporte",
+        "message17": "Por favor, introduzca un número de pasaporte válido",
+        "message18": "Por favor, introduzca un número de vuelo válido",
+        "message19": "Por favor, introduzca una ciudad próxima válida",
+        "message20": "Por favor, introduzca un dato válido",
+        "message21": "Por favor, introduzca un código de identificación personal válido",
+        "message22": "Por favor, introduzca un nombre de documento válido",
+        "message23": "Por favor, introduzca un Estado Civil válido",
+        "message24": "Por favor, introduzca un número de documento de viaje o de tarjeta de identidad válido",
+        "message25": "Por favor, introduzca una dirección válida de empleador/centro educativo",
+        "message26": "Por favor, introduzca un nombre de empleador/centro educativo válido",
+        "message27": "Por favor, introduzca una Ocupación actual válida",
+        "message28": "Sólo se permiten valores numéricos",
+        "message29": "Por favor, introduzca un número de documento de viaje válido",
+        "message30": "Por favor, introduzca un apellido de nacimiento válido",
+        "message31": "Por favor, introduzca un número de identidad nacional válido",
+        "message32": "Por favor, introduzca un permiso de residencia/número equivalente válido",
+        "message33": "Por favor, introduzca un número de teléfono válido",
+        "message34": "Por favor, introduzca un nombre y una dirección válidos del empleador",
+        "message35": "Por favor, introduzca una dirección temporal propuesta válida en Vietnam",
+        "message36": "Por favor, introduzca una dirección válida de la organización/persona anfitriona",
+        "message37": "Por favor, introduzca un nombre válido",
+        "message38": "Por favor, introduzca un nombre válido de la organización anfitriona",
+        "message39": "Por favor, introduzca una relación válida",
+        "message40": "Por favor, introduzca un tiempo de estancia válido",
+        "message41": "Por favor, introduzca una Ocupación/Profesión actual válida",
+        "message42": "Por favor, introduzca un código de país válido",
+        "message43": "Por favor, introduzca un país válido",
+        "message44": "Por favor, introduzca un Estado válido",
+        "message45": "Por favor, introduzca una ciudad válida",
+        "message46": "Por favor, introduzca una contraseña válida",
+        "message47": "Por favor, introduzca un número de referencia único válido",
+        "message48": "Por favor, introduzca una dirección válida de la autoridad parental/tutor legal",
+        "message49": "Por favor, introduzca una información adicional válida sobre el propósito de la estancia",
+        "message50": "Por favor, introduzca un propósito de viaje válido",
+        "message51": "Por favor, introduzca un Estado(s) miembro(s) válido(s) de destino principal",
+        "message52": "Por favor, introduzca un Estado miembro válido de primera entrada",
+        "message53": "Por favor, introduzca un número de etiqueta de visado válido",
+        "message54": "Por favor, introduzca un Issued By válido",
+        "message55": "Por favor, introduzca un válido desde",
+        "message56": "Por favor, introduzca un válido Hasta",
+        "message57": "Por favor, introduzca una fecha de llegada prevista válida",
+        "message58": "Por favor, introduzca una fecha de salida válida",
+        "message59": "Por favor, introduzca una fecha de recogida válida",
+        "message60": "Por favor, introduzca un nombre válido de Nombre completo de la persona que invita/Nombre del hotel o alojamiento temporal",
+        "message61": "Por favor, introduzca una dirección válida de persona invitada/hotel/alojamiento temporal",
+        "message62": "Por favor, introduzca una dirección de correo electrónico válida de la persona invitada/hotel/alojamiento temporal",
+        "message63": "Por favor, introduzca un nombre y una dirección válidos de la empresa/organización invitante",
+        "message64": "Por favor, introduzca una dirección válida de la persona de contacto en la empresa/organización",
+        "message65": "Por favor, introduzca un medio de apoyo válido",
+        "message66": "Por favor, introduzca un patrocinador válido"
+      },
+      "requiredMessages": {
+        "message1": "El campo obligatorio no puede dejarse en blanco",
+        "message2": "Por favor, seleccione la nacionalidad",
+        "message3": "Por favor, seleccione el país de la solicitud",
+        "message4": "Por favor, seleccione el país de residencia",
+        "message5": "Por favor, seleccione el propósito de la visita",
+        "message6": "Por favor, seleccione la ocupación",
+        "message7": "Por favor, seleccione los ingresos anuales",
+        "message8": "Por favor, seleccione el género",
+        "message9": "Por favor, seleccione la fecha de nacimiento",
+        "message10": "Por favor, seleccione la fecha válida de emisión del pasaporte",
+        "message11": "Por favor, seleccione la fecha de caducidad válida del pasaporte",
+        "message12": "Por favor, rellene todos los datos obligatorios para continuar"
+      },
+      "apiErrorMessages": {
+        "message1": "¡Ups! algo ha ido mal, por favor, inténtelo de nuevo o póngase en contacto con el administrador.",
+        "message2": "La cuenta ha sido bloqueada. Se ha enviado un correo electrónico a su Id. de correo electrónico registrado",
+        "message3": "Su cuenta ha sido activada. Por favor, inicie sesión",
+        "message4": "Cuenta ya activada"
+      }
+    }
+  }
+}

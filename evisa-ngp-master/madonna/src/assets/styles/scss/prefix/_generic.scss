@@ -1,0 +1,220 @@
+@import "dmv";
+
+/*Input autofill*/
+input {
+  &:-webkit {
+    &-autofill {
+
+      &,
+      &:hover,
+      &:focus,
+      &:active {
+        -webkit-box-shadow: 0 0 0 1000px white inset !important;
+      }
+    }
+  }
+}
+
+a:not([href]) {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Absolute Center */
+.absolute-center {
+
+  &,
+  &-v {
+    margin: auto;
+    @include position($a, 50%, auto, auto, 50%);
+    @include translate(-50%, -50%);
+  }
+
+  &-v {
+    width: 100%; // Only vertical-center
+  }
+}
+
+// Colors 
+$basicColors : (
+  (black, $bg-black),(blue, $bg-blue),(green, $bg-green),(grey, $bg-grey),
+  (orange, $bg-orange),(pink, $bg-pink),(red, $bg-red),(white, $bg-white),
+  (yellow, $bg-yellow),(transparent, $bg-transparent),(inherit, inherit)
+);
+/* Background Color */ 
+@each $colorsName, $colorsValue in $basicColors {
+  .bg-#{$colorsName} {
+    background-color: $colorsValue !important;
+  }
+}
+/* Color */
+@each $colorsName, $colorsValue in $basicColors {
+  .c-#{$colorsName} {
+    color: $colorsValue !important;
+  }
+}
+
+/* Focus None */
+.focus-none {
+  @include focus-none;
+}
+
+/* Font Family */
+$fontFamily : (
+  (100, $ff-100),(200, $ff-200),(300, $ff-300),(400, $ff-400),(500, $ff-500),
+  (600, $ff-600),(700, $ff-700), (800, $ff-800),(900, $ff-900)
+);
+@each $fontName, $fontValue in $fontFamily {
+  .ff-#{$fontName} {
+    font-family: $fontValue;
+  }
+}
+
+/* Img Responsive */
+.img {
+  &-fluid {
+    &-center,
+    &-right {
+      @include img-responsive;
+    }
+
+    // Img Responsive Center 
+    &-center {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    // Img Responsive Right 
+    &-right {
+      margin-left: auto;
+    }
+  }
+}
+
+/* Overflow */
+$overflowList : (auto,hidden,overlay,scroll,visible,inherit);
+.overflow {
+  @each $i in $overflowList {
+    &-#{$i} {
+      overflow: $i !important;
+    }
+  }
+  @each $i in $overflowList {
+    &-x-#{$i} {
+      overflow-x: $i !important;
+    }
+  }
+  @each $i in $overflowList {
+    &-y-#{$i} {
+      overflow-y: $i !important;
+    }
+  }
+}
+
+/* Resize */
+@each $i in (horizontal,vertical,both,none,inherit) {
+  .resize {
+    &-#{$i} {
+      resize: $i !important;
+    }
+  }
+}
+
+/* word */
+.w {
+  &-wrap {
+    &-break {
+      & {
+        word-wrap: break-word;
+      }
+
+      &-all {
+        word-break: break-all;
+      }
+    }
+  }
+}
+
+/* z-index */
+@each $i in (998,999,1000,1080,1090) {
+  .z-index {
+    &-#{$i} {
+      z-index: $i;
+    }
+  }
+}
+
+/* Cursor */
+@each $i in (default,pointer,not-allowed) {
+  .cursor {
+    &-#{$i} {
+      cursor: $i !important;
+    }
+  }
+}
+
+/* Pointer event */
+.pointer-events-none {
+  pointer-events: none
+}
+
+/* Vertical Align Middle */
+.table-div {
+  @include v-align(middle);
+}
+
+/* Text Overflow */
+.text-overflow {
+  @include text-overflow;
+}
+
+/* Underline */
+.text-decoration {
+  &-underline {
+    text-decoration: underline !important;
+  }
+}
+
+/* Outline None*/
+.outline-none {
+  outline: none !important;
+}
+
+/* Error Msg*/
+.error-msg {
+  color: #e85959;
+}
+
+/* Border Radius */   
+@for $i from 0 through 30 {
+  .rounded-#{$i} {
+    @include border-radius(1px * $i !important);
+  }
+}
+
+/* Disabled */
+@for $i from 0 through 10 {
+  .disabled-#{$i} {
+    @include opacity((0.1 * $i), isImportant);
+  }
+}
+
+/* Font weight */
+.fw-normal {
+  font-weight: normal !important
+}
+@for $i from 1 through 9 {   
+  .fw-#{100 * $i} {
+    font-weight: 100 * $i !important;
+  }
+}
+
+/* Letter Spacing */
+.ls-normal {
+  letter-spacing: normal !important;
+}
+@for $i from 1 through 10 {   
+  .ls-#{$i} {
+    letter-spacing: $i + px !important;
+  }
+}

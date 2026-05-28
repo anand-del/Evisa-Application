@@ -1,0 +1,27 @@
+<div [formGroup]="form">
+  <div *ngIf="!isBundle">{{field?.displayName | translate }}<span *ngIf="field?.validations?.mandatory?.value === true"
+      class="asterisk">*</span>
+    <i matTooltip="{{field?.displayInfo.message}}" class="brand-tooltip fa fa-info"
+      *ngIf="field?.displayInfo?.visible"></i>
+  </div>
+  <app-error-message [appFormControl]="form?.get(field?.logicalName)" [controlSchema]="field">
+  </app-error-message>
+
+  <mat-form-field appearance="outline" class="mat-form-field-outline-brand"
+    [ngClass]="{'mat-form-field-disabled': field?.readOnly}">
+    <mat-select [formControlName]="field?.logicalName" (openedChange)="setOptionList($event, field?.logicalName)"
+      placeholder="{{(field?.placeholder | translate) || ''}}">
+      <mat-option>
+        <ngx-mat-select-search noEntriesFoundLabel="No entries found"
+          placeholderLabel="{{(field?.placeholder | translate) || ''}}" [id]='field?.logicalName'
+          (keyup)="changeDrpodownValues($event, field?.logicalName);onValueChanged($event, field?.logicalName)">
+          <i class="fa fa-close"></i>
+        </ngx-mat-select-search>
+      </mat-option>
+      <mat-option *ngFor="let option of options;trackBy: trackByFn"
+        [value]="option[field?.optionsListApi[subdomain]?.valueKey]">
+        {{option[field?.optionsListApi[subdomain]?.displayKey]}}
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+</div>

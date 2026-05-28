@@ -1,0 +1,131 @@
+{
+  "residency": {
+    "readOnly": false,
+    "logicalName": "residencyCode",
+    "fieldType": "searchable-dropdown",
+    "hidden": false,
+    "displayName": "eligibilityCriteria.formLabel.label4",
+    "defaultValueLookup": null,
+    "defaultValueOptionSet": null,
+    "placeholder": "",
+    "onChangeEvent": [
+      {
+        "functionName": "saveLoginIds",
+        "params": []
+      }
+    ],
+    "validations": {
+      "regex": null,
+      "mandatory": {
+        "message": "commonSections.messages.requiredMessages.message1",
+        "value": true
+      },
+      "minValue": null,
+      "maxValue": null,
+      "maxLength": null,
+      "minLength": null
+    },
+    "optionsListApi": {
+      "online": {
+        "url": "/master/pre-residency",
+        "type": "GET",
+        "params": [
+          {
+            "key": "cultureCode",
+            "type": "SESSION",
+            "value": "app_culture_code",
+            "mandatory": false
+          },
+          {
+            "key": "client",
+            "type": "SESSION",
+            "value": "tenent",
+            "mandatory": false
+          }
+        ],
+        "displayKey": "residencyName",
+        "valueKey": "residencyCode"
+      }
+    },
+    "accessibility": {
+      "domain": {
+        "value": "online"
+      },
+      "eligibility": {
+        "key": "visaCategoryId",
+        "value": "ALL"
+      }
+    }
+  },
+  "destination": {
+    "readOnly": false,
+    "logicalName": "missionCode",
+    "fieldType": "searchable-dropdown",
+    "hidden": false,
+    "displayName": "eligibilityCriteria.formLabel.label5",
+    "defaultValueLookup": null,
+    "defaultValueOptionSet": null,
+    "placeholder": "",
+    "onChangeEvent": [
+      {
+        "functionName": "saveLoginIds",
+        "params": []
+      }
+    ],
+    "validations": {
+      "regex": null,
+      "mandatory": {
+        "message": "commonSections.messages.requiredMessages.message1",
+        "value": true
+      },
+      "minValue": null,
+      "maxValue": null,
+      "maxLength": null,
+      "minLength": null
+    },
+    "optionsListApi": {
+      "online": {
+        "url": "/master/pre-destination",
+        "type": "GET",
+        "params": [
+          {
+            "key": "cultureCode",
+            "type": "SESSION",
+            "value": "app_culture_code",
+            "mandatory": false
+          },
+          {
+            "key": "client",
+            "type": "SESSION",
+            "value": "tenent",
+            "mandatory": false
+          },
+          {
+            "key": "residencyCode",
+            "type": "FORM_VALUE",
+            "value": "residencyCode",
+            "mandatory": false
+          }
+        ],
+        "displayKey": "destinationName",
+        "valueKey": "destinationCode"
+      }
+    },
+    "changeEmitterFields": [
+      {
+        "targetFieldLogicalName": "residencyCode",
+        "functionName": "updateListenerDropdownField",
+        "params": ["residencyCode"]
+      }
+    ],
+    "accessibility": {
+      "domain": {
+        "value": "online"
+      },
+      "eligibility": {
+        "key": "visaCategoryId",
+        "value": "ALL"
+      }
+    }
+  }
+}

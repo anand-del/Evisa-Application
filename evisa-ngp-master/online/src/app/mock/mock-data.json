@@ -1,0 +1,281 @@
+{
+  "documentUpload": {
+    "id": 4,
+    "displayName": "Accomodation Details",
+    "logicalName": "accomodationDetails",
+    "routeUrl": "accomodation-details",
+    "displayPosition": 4,
+    "controls": []
+  },
+  "passportDetailsData": {
+    "salutation": 2,
+    "firstName": "asd",
+    "middleName": "asd",
+    "surname": "asd",
+    "gender": 1,
+    "dateOfBirth": "2019-09-24T18:30:00.000Z",
+    "passportType": 1,
+    "passportNumber": "AB123",
+    "passportIssueDate": "2019-09-24T18:30:00.000Z",
+    "passportExpiryDate": "2019-09-25T18:30:00.000Z",
+    "placeOfIssue": 1,
+    "countryOfIssue": 1
+  },
+  "nationality": [
+    {
+      "id": "1",
+      "displayName": "INDIA",
+      "value": "IN"
+    },
+    {
+      "id": "2",
+      "displayName": "UNITED ARAB EMIRATES",
+      "value": "UAE"
+    }
+  ],
+  "countryCodes": [
+    {
+      "id": "1",
+      "displayName": "INDIA",
+      "value": "91"
+    },
+    {
+      "id": "2",
+      "displayName": "USA",
+      "value": "01"
+    }
+  ],
+  "arrivalFlightApplcants": [
+    {
+      "id": 1,
+      "displayName": "Applicant1"
+    },
+    {
+      "id": 2,
+      "displayName": "Applicant2"
+    }
+  ],
+  "countryCode": [
+    {
+      "id": "1",
+      "displayName": "INDIA",
+      "value": "91"
+    },
+    {
+      "id": "2",
+      "displayName": "USA",
+      "value": "01"
+    }
+  ],
+  "salutations": [
+    {
+      "id": 1,
+      "displayName": "Mr"
+    },
+    {
+      "id": 2,
+      "displayName": "Mrs"
+    },
+    {
+      "id": 3,
+      "displayName": "Miss"
+    }
+  ],
+  "gender": [
+    {
+      "id": 1,
+      "displayName": "Male"
+    },
+    {
+      "id": 2,
+      "displayName": "Female"
+    }
+  ],
+  "passportType": [
+    {
+      "id": 1,
+      "displayName": "Type1"
+    },
+    {
+      "id": 2,
+      "displayName": "Type2"
+    }
+  ],
+  "placeOfIssue": [
+    {
+      "id": 1,
+      "displayName": "Mumbai"
+    },
+    {
+      "id": 2,
+      "displayName": "Delhi"
+    },
+    {
+      "id": 3,
+      "displayName": "Chennai"
+    }
+  ],
+  "countryOfIssue": [
+    {
+      "id": 1,
+      "displayName": "India"
+    },
+    {
+      "id": 2,
+      "displayName": "USA"
+    },
+    {
+      "id": 3,
+      "displayName": "UK"
+    }
+  ],
+  "province": [
+    {
+      "id": 1,
+      "displayName": "Other"
+    },
+    {
+      "id": 2,
+      "displayName": "Ang Thong"
+    }
+  ],
+  "otherDistricts": [
+    {
+      "id": 1,
+      "displayName": "district - 1"
+    },
+    {
+      "id": 2,
+      "displayName": "district - 2"
+    }
+  ],
+  "angThongDistricts": [
+    {
+      "id": 1,
+      "displayName": "district - 3"
+    },
+    {
+      "id": 2,
+      "displayName": "district - 4"
+    }
+  ],
+  "visaCategory": [
+    {
+      "id": 1,
+      "displayName": "Tourism",
+      "value": "1"
+    },
+    {
+      "id": 2,
+      "displayName": "Business",
+      "value": "2"
+    },
+    {
+      "id": 3,
+      "displayName": "Visit to Family/Friends",
+      "value": "3"
+    }
+  ],
+  "purposeOfVisitForTourists": [
+    {
+      "id": 1,
+      "displayName": "Tourism",
+      "value": "1"
+    }
+  ],
+  "purposeOfVisitForTouristSingle": [
+    {
+      "id": 1,
+      "displayName": "Vacation",
+      "value": "1"
+    },
+    {
+      "id": 2,
+      "displayName": "Transit",
+      "value": "2"
+    },
+    {
+      "id": 3,
+      "displayName": "Business",
+      "value": "3"
+    }
+  ],
+  "visaTypes": [
+    {
+      "id": 1,
+      "VisaTypeName": "C Type",
+      "visaTypeId": 1
+    },
+    {
+      "id": 2,
+      "VisaTypeName": "D Type",
+      "visaTypeId": 2
+    }
+  ],
+  "residingCountry": [
+    {
+      "id": "1",
+      "displayName": "INDIA",
+      "value": "IN"
+    },
+    {
+      "id": "2",
+      "displayName": "UNITED ARAB EMIRATES",
+      "value": "UAE"
+    },
+    {
+      "id": "3",
+      "displayName": "UNITED STATES OF AMERICA",
+      "value": "USA"
+    },
+    {
+      "id": "4",
+      "displayName": "UNITED KINGDOM",
+      "value": "UK"
+    }
+  ],
+  "yesNoValue": [
+    {
+      "id": "1",
+      "displayName": "Yes",
+      "value": 1
+    },
+    {
+      "id": "2",
+      "displayName": "No",
+      "value": 0
+    }
+  ],
+  "costOfTravellingCoveredBy": [
+    {
+      "id": "1",
+      "displayName": "Cash",
+      "value": "cash"
+    },
+    {
+      "id": "2",
+      "displayName": "Traveller's cheques",
+      "value": "travellersCheques"
+    },
+    {
+      "id": "3",
+      "displayName": "Credit card",
+      "value": "creditCard"
+    },
+    {
+      "id": "4",
+      "displayName": "Prepaid accomodation",
+      "value": "prepaidAccomodation"
+    },
+    {
+      "id": "5",
+      "displayName": "Prepaid transport",
+      "value": "prepaidTransport"
+    },
+    {
+      "id": "6",
+      "displayName": "All expenses covered during the stay",
+      "value": "allExpensesCoveredDuringStay"
+    }
+  ]
+}

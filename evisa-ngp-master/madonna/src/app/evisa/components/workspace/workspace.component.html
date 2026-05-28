@@ -1,0 +1,288 @@
+<div class="sidenav-right" *ngIf="!showApplicationDetails && currentStatusPermissions">
+  <div class="sidenav-right-inner vh-100">
+    <!-- sidenav-right-header start from here -->
+    <div class="sidenav-right-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-12 col-xl">
+          <div class="row no-gutters align-items-start">
+            <div class="col-12 col-md mb-10">
+              <div class="advance-serach">
+                <form [formGroup]="searchForm" (ngSubmit)="advanceSearch(constant.functionKeys[2])">
+                  <div class="row no-gutters flex-nowrap">
+                    <div class="col mr-5">
+                      <div class="advance-serach-box">
+                        <mat-form-field appearance="outline" class="w-100">
+                          <mat-label>{{ 'boCommonSections.buttons.button3' | translate }} </mat-label>
+                          <input
+                            type="text"
+                            (change)="trimSearchValue()"
+                            placeholder="{{ 'boCommonSections.buttons.button3' | translate }}"
+                            matInput
+                            formControlName="searchValue"
+                            maxlength="50"
+                          />
+                        </mat-form-field>
+                        <div class="advance-serach-flags">
+                          <i
+                            class="fa fa-times position-absolute ml-n20 cursor-pointer"
+                            title="Clear"
+                            *ngIf="searchForm.get('searchValue').value"
+                            (click)="resetFilter()"
+                          ></i>
+                          <span class="mx-6">{{ 'boCommonSections.buttons.button4' | translate }}</span>
+                          <i class="fa fa-caret-down"></i>
+                          <mat-form-field appearance="outline">
+                            <mat-select formControlName="searchFields" multiple>
+                              <mat-option *ngFor="let field of searchFieldsList" [value]="field.formControlName">
+                                {{ field.displayName }}</mat-option
+                              >
+                            </mat-select>
+                          </mat-form-field>
+                        </div>
+                      </div>
+                      <mat-error *ngIf="!searchForm.value.searchValue && advanceSearchAttempt">
+                        {{ 'boCommonSections.messages.requiredMessages.message1' | translate }}
+                      </mat-error>
+                      <mat-error *ngIf="searchForm.controls['searchValue']?.errors?.pattern">
+                        {{ 'boCommonSections.messages.patternMessages.message4' | translate }}
+                      </mat-error>
+                    </div>
+                    <div class="col-auto">
+                      <button type="submit" mat-raised-button class="btn btn-brand-blue min-w-85 lh-40">
+                        {{ 'boCommonSections.buttons.button3' | translate }}
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <div
+              class="col-12 col-md mb-10 ml-md-5"
+              *ngIf="dataSource.length > 0 && showHideAssignReassignSection()"
+            >
+              <form [formGroup]="assignForm" (ngSubmit)="assignApplication()" autocomplete="off">
+                <div class="row align-items-end no-gutters flex-nowrap">
+                  <div class="col mr-5">
+                    <app-filter-dropdown [list]="filteredAppraisalList" [formGrp]="assignForm" controlName="appraiseeId">
+                      <span *ngIf="!isAdjudicator()">{{ 'workSpace.formLabel.label1' | translate }}</span>
+                      <span *ngIf="isAdjudicator()">{{ 'workSpace.formLabel.label9' | translate }}</span>
+                    </app-filter-dropdown>
+                  </div>
+                  <div class="col-auto">
+                    <button type="submit" mat-raised-button class="btn btn-brand-blue min-w-85 lh-40">
+                      {{ 'workSpace.buttons.' + (currentStatus.keyValue == constant.STATUS_LIST[0] ? 'button1' : 'button2') | translate }}
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="row no-gutters align-items-center">
+            <div class="col-12">
+              <form [formGroup]="customFilter" (ngSubmit)="changeCustomFilter()">
+                <div class="row no-gutters align-items-center">
+                  <div class="col">
+                    <div class="row no-gutters">
+                      <div class="col-auto mr-5 mb-10">
+                        <mat-form-field appearance="outline" class="max-w-85">
+                          <mat-label>{{ 'workSpace.formLabel.label2' | translate }}</mat-label>
+                          <mat-select
+                            formControlName="pageCount"
+                            (selectionChange)="changeCustomFilter()"
+                            placeholder="{{ 'workSpace.formLabel.label2' | translate }}"
+                          >
+                            <mat-option *ngFor="let limit of filterLimit" [value]="limit.value">
+                              {{ limit.viewValue }}
+                            </mat-option>
+                          </mat-select>
+                        </mat-form-field>
+                      </div>
+                      <div class="col mr-5 mb-10">
+                        <app-daterange-wrapper class="d-block" [formGrp]="customFilter" controlName="dateShared">
+                          {{ 'workSpace.formLabel.label3' | translate }}
+                        </app-daterange-wrapper>
+                      </div>
+                      <div class="col mr-5 mb-10">
+                        <app-filter-dropdown [list]="nationality" [formGrp]="customFilter" controlName="filterOne">
+                          {{ 'workSpace.formLabel.label5' | translate }}
+                        </app-filter-dropdown>
+                      </div>
+                    </div>
+                    <div class="row no-gutters">
+                      <div class="col mr-5 mb-10" *ngIf="!tenent && !brazilTenent">
+                        <app-filter-dropdown [list]="visaCategory" [formGrp]="customFilter" controlName="filterTwo">
+                          {{ 'workSpace.formLabel.label6' | translate }}
+                        </app-filter-dropdown>
+                      </div>
+                      <div class="col mr-5 mb-10" *ngIf="tenent">
+                        <app-filter-dropdown [list]="visaCategory" [formGrp]="customFilter" controlName="filterTwo">
+                          {{ 'workSpace.formLabel.label10' | translate }}
+                        </app-filter-dropdown>
+                      </div>
+                      <div class="col mr-5 mb-10" *ngIf="!tenent && !brazilTenent">
+                        <app-filter-dropdown [list]="visaType" [formGrp]="customFilter" controlName="filterFour">
+                          {{ 'workSpace.formLabel.label8' | translate }}
+                        </app-filter-dropdown>
+                      </div>
+                      <!-- **** For Brazil Tenant label changes ***-->
+                      <div class="col mr-5 mb-10" *ngIf="!tenent && brazilTenent">
+                        <app-filter-dropdown [list]="visaCategory" [formGrp]="customFilter" controlName="filterTwo">
+                          {{ 'workSpace.formLabel.label10' | translate }}
+                        </app-filter-dropdown>
+                      </div>
+                      <div class="col mr-5 mb-10" *ngIf="!tenent && brazilTenent">
+                        <app-filter-dropdown [list]="visaType" [formGrp]="customFilter" controlName="filterFour">
+                          {{ 'workSpace.formLabel.label11' | translate }}
+                        </app-filter-dropdown>
+                      </div>
+                      <!-- **** For Brazil Tenant label changes ENDS***-->
+                      <div class="col mr-5 mb-10" *ngIf="tenent">
+                        <app-filter-dropdown [list]="visaType" [formGrp]="customFilter" controlName="filterFour">
+                          {{ 'workSpace.formLabel.label11' | translate }}
+                        </app-filter-dropdown>
+                      </div>
+                      <div class="col mr-5 mb-10">
+                        <app-filter-dropdown [list]="statusList" [formGrp]="customFilter" controlName="filterThree">
+                          {{ 'workSpace.formLabel.label7' | translate }}
+                        </app-filter-dropdown>
+                      </div>
+                      <div class="col mr-5 mb-10" *ngIf="tenent">
+                        <app-filter-dropdown [list]="isVisaExpress" [formGrp]="customFilter" controlName="filterFive">
+                          {{ 'workSpace.formLabel.label9' | translate }}
+                        </app-filter-dropdown>
+                      </div> 
+
+                    </div>
+                  </div>
+                  <div class="col-auto">
+                    <button type="submit" mat-raised-button (click)="resetFilter()" class="btn btn-block btn-brand-blue min-w-85 lh-40">
+                      {{ 'boCommonSections.buttons.button2' | translate }}
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="row align-items-center">
+            <div class="col mr-5 c-brand-light-grey fw-600">
+              {{ 'workSpace.formLabel.label4' | translate }}
+              <span class="c-white d-inline-block fs-16 fw-600 pt-2 px-8 rounded-5 status-bg-new">
+                {{ filteredCount }}
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-auto mt-15 mt-xl-0">
+          <ul class="nav vs-nav status-nav">
+            <ng-container *ngFor="let status of applicationStatusList; let i = index">
+              <li class="nav-item" *ngIf="status?.dataCount > 0">
+                <a
+                  class="nav-link"
+                  [ngClass]="[
+                    status.name ? 'status-bg-' + status.name.toLowerCase() : '',
+                    currentStatus.name == status.name ? 'active' : ''
+                  ]"
+                  (click)="selectStatus(status)"
+                >
+                  <span class="vs-nav-count">{{ status?.dataCount }}</span>
+                  <span class="vs-nav-name">{{ status?.name }}</span>
+                </a>
+              </li>
+            </ng-container>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <infinite-scroll 
+        class="table-responsive" 
+        style="max-height: calc(100vh - 220px)" 
+        (scrolled)="scrollEvent()"
+        [scrollWindow]="false"
+      >
+        <table
+          mat-table
+          matSort
+          [dataSource]="dataSource"
+          multiTemplateDataRows
+          class="ff-400 w-100"
+          [style.width]="'165%'"
+          (matSortChange)="sortData($event)"
+        >
+          <ng-container matColumnDef="{{ column }}" *ngFor="let column of columnsToDisplay; let ind = index">
+            <ng-container *ngIf="utilityService.compareValues(column, 'selectboxi')">
+              <th
+                class="chk-box-space left-sticky bg-light"
+                mat-header-cell
+                *matHeaderCellDef
+                [ngClass]="!!showHideAssignReassignSection() ? 'ch-space' : ''"
+              >
+                <mat-checkbox
+                  *ngIf="showHideAssignReassignSection()"
+                  (change)="$event ? masterToggle() : null; filterAppraisalList()"
+                  [checked]="selection.hasValue() && isAllSelected()"
+                  [indeterminate]="selection.hasValue() && !isAllSelected()"
+                  [aria-label]="checkboxLabel()"
+                >
+                </mat-checkbox>
+              </th>
+              <td
+                class="chk-box-space left-sticky"
+                *matCellDef="let row"
+                [id]="row.applicationAlphId"
+                [ngClass]="[row.colorCode < 5 ? 'priority' + row.colorCode : '', !showHideAssignReassignSection() ? 'ch-space' : '']"
+              >
+                <mat-checkbox
+                  *ngIf="showHideChechbox(row)"
+                  (click)="$event.stopPropagation()"
+                  (change)="$event ? selection.toggle(row) : null; filterAppraisalList()"
+                  [checked]="selection.isSelected(row)"
+                  [aria-label]="checkboxLabel(row)"
+                >
+                </mat-checkbox>
+              </td>
+            </ng-container>
+            <ng-container
+              *ngIf="
+                utilityService.compareValues(column, 'Arrival Date') || utilityService.compareValues(column, 'Preferred Appointment Date')
+              "
+            >
+              <td class="left-sticky" *matCellDef="let element">
+                {{ utilityService.ifDate(element[column]) ? (element[column] | date: 'dd/MM/yyyy') : element[column] }}
+              </td>
+            </ng-container>
+            <ng-container>
+              <th class="left-sticky bg-light" mat-sort-header="{{ column }}" mat-header-cell *matHeaderCellDef>
+                {{ column | uppercase }}
+              </th>
+              <td class="left-sticky" *matCellDef="let element">
+                {{ utilityService.ifDate(element[column]) ? (element[column] | date: 'dd/MM/yyyy,h:mm a':'UTC') : element[column] }}
+              </td>
+            </ng-container>
+          </ng-container>
+          <tr mat-header-row *matHeaderRowDef="columnsToDisplay; sticky: true"></tr>
+          <tr
+            mat-row
+            *matRowDef="let row; let odd = odd; columns: columnsToDisplay"
+            [ngClass]="{ '': odd }"
+            (dblclick)="gotoApplicationDetails(row)"
+            class="example-element-row cursor-pointer"
+          ></tr>
+        </table>
+      </infinite-scroll>
+      <div class="p-10 bg-light c-black text-center rounded-5" *ngIf="!dataSource?.length && !httpReq">
+        {{ 'boCommonSections.messages.successMessages.message2' | translate }}
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Application details starts -->
+<!-- <app-application-details *ngIf="showApplicationDetails" [application]="currentApplication"> </app-application-details> -->
+<app-workspace-detail-layout
+  *ngIf="showApplicationDetails"
+  [application]="currentApplication"
+  [applicationTabPermission]="currentStatusPermissions"
+>
+</app-workspace-detail-layout>
+<!-- Application details ends -->

@@ -1,0 +1,2 @@
+- Temporary documents of PDF generation would be stored here.
+- Don't try to delete this folder

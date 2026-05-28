@@ -1,0 +1,88 @@
+{
+  "clients": [
+    {
+      "name": "vnm",
+      "databaseConfiguration": {
+        "user": "MicroServices",
+        "password": "79195477e5579cb70af83e913468bf1e",
+        "server": "172.19.8.222",
+        "database": "EVISA_VIETNAM",
+        "port": 1433,
+        "options": {
+          "encrypt": false
+        },
+        "connectionTimeout": 180000,
+        "requestTimeout": 180000,
+        "pool": {
+          "max": 1000,
+          "min": 500,
+          "idleTimeoutMillis": 30000,
+          "connectionLimit": 10000
+        }
+      }
+    },
+    {
+      "name": "precheck",
+      "databaseConfiguration": {
+        "user": "DB_PCK_APPLOGIN",
+        "password": "3c90537b06b5a3f9bdbb2194543ee7d5",
+        "server": "172.19.8.222",
+        "database": "PRE_CHECK",
+        "port": 1433,
+        "options": {
+          "encrypt": false
+        },
+        "connectionTimeout": 180000,
+        "requestTimeout": 180000,
+        "pool": {
+          "max": 1000,
+          "min": 500,
+          "idleTimeoutMillis": 30000,
+          "connectionLimit": 10000
+        }
+      }
+    },
+    {
+      "name": "idn",
+      "databaseConfiguration": {
+        "user": "DB_IDN_APPLOGIN",
+        "password": "82e74af6a95de73bb79edec9beab1d7afd2713d4ba41cd66d4d769bb270b8309",
+        "server": "172.19.8.222",
+        "database": "EVISA_INDONESIA",
+        "port": 1433,
+        "options": {
+          "encrypt": false
+        },
+        "connectionTimeout": 180000,
+        "requestTimeout": 180000,
+        "pool": {
+          "max": 1000,
+          "min": 500,
+          "idleTimeoutMillis": 30000,
+          "connectionLimit": 10000
+        }
+      }
+    },
+    {
+      "name": "forms",
+      "databaseConfiguration": {
+        "user": "DB_FRM_APPLOGIN",
+        "password": "3d547e7679e11c3f243eaa169ad48601",
+        "server": "172.19.8.222",
+        "database": "FORMS",
+        "port": 1433,
+        "options": {
+          "encrypt": false
+        },
+        "connectionTimeout": 180000,
+        "requestTimeout": 180000,
+        "pool": {
+          "max": 1000,
+          "min": 500,
+          "idleTimeoutMillis": 30000,
+          "connectionLimit": 10000
+        }
+      }
+    }
+  ]
+}

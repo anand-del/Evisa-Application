@@ -1,0 +1,332 @@
+{
+  "GrantVisaSchema":{
+    "id": 1,
+    "displayName": null,
+    "logicalName": null,
+    "routeUrl": null,
+    "displayPosition": 1,
+    "apis": {
+      "online": [],
+      "backoffice": []
+    },
+    "controls": [
+      {
+        "row": 1,
+        "mandatory": true,
+        "fields": [
+          {
+            "readOnly": true,
+            "logicalName": "visaTypeId",
+            "fieldType": "searchable-dropdown",
+            "hidden": false,
+            "displayName": "travelDetails.formLabel.label7",
+            "defaultValueOptionSet": null,
+            "placeholder": "",
+            "toggleHideShow": [],
+            "onChangeEvent": [
+              {
+                "functionName": "enableVisaCategory",
+                "params": [
+                  {
+                    "type": "SESSION",
+                    "value": "curr_appl_visa_cat_id",
+                    "key": "curr_appl_visa_cat_id"
+                  }
+                ]
+              }
+            ],
+            "validations": {
+              "regex": null,
+              "mandatory": {
+                "message": "commonSections.messages.requiredMessages.message1",
+                "value": true
+              },
+              "minValue": null,
+              "maxValue": null,
+              "maxLength": null,
+              "minLength": null
+            },
+            "defaultValueLookup": [
+              {
+                "type": "SESSION",
+                "key": "curr_appl_visa_cat_id",
+                "value": "curr_appl_visa_cat_id"
+              }
+            ],
+            "optionsListApi": {
+              "online":{
+                "type": "GET",
+                "params": [
+                  {
+                    "type": "STATIC",
+                    "key": "residencyId",
+                    "value": "2"
+                  },
+                  {
+                    "type": "STATIC",
+                    "key": "nationalityId",
+                    "value": "4"
+                  },
+                  {
+                    "type": "SESSION",
+                    "key": "visaCategoryId",
+                    "value": "curr_appl_visa_cat_id"
+                  }
+                ],
+                "url": "/master/visa-categories",
+                "displayKey": "visaCategoryName",
+                "valueKey": "visaCategoryId"
+  
+            },
+              "backoffice": {
+                "type": "GET",
+                "params": [
+                  {
+                    "type": "STATIC",
+                    "key": "residencyId",
+                    "value": "2"
+                  },
+                  {
+                    "type": "STATIC",
+                    "key": "nationalityId",
+                    "value": "4"
+                  },
+                  {
+                    "type": "SESSION",
+                    "key": "visaCategoryId",
+                    "value": "curr_appl_visa_cat_id"
+                  }
+                ],
+                "url": "/master/visa-categories",
+                "displayKey": "visaCategoryName",
+                "valueKey": "visaCategoryId"
+              }
+            },
+            "accessibility": {
+              "domain": {
+                "value": "ALL"
+              },
+              "eligibility": {
+                "key": "visaCategoryId",
+                "value": "ALL"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "row": 2,
+        "mandatory": true,
+        "fields": [
+          {
+            "readOnly": true,
+            "logicalName": "visaCategoryId",
+            "fieldType": "searchable-dropdown",
+            "hidden": false,
+            "displayName": "travelDetails.formLabel.label9",
+            "defaultValueOptionSet": null,
+            "placeholder": "",
+            "toggleHideShow": [],
+            "onChangeEvent": [],
+            "validations": {
+              "regex": null,
+              "mandatory": {
+                "message": "commonSections.messages.requiredMessages.message1",
+                "value": true
+              },
+              "minValue": null,
+              "maxValue": null,
+              "maxLength": null,
+              "minLength": null
+            },
+            "defaultValueLookup": [
+              {
+                "type": "SESSION",
+                "key": "curr_appl_visa_cat_id",
+                "value": "curr_appl_visa_cat_id"
+              }
+            ],
+            "optionsListApi": {
+              "online": {
+                "type": "GET",
+                "params": [
+                  {
+                    "type": "STATIC",
+                    "key": "residencyId",
+                    "value": "2"
+                  },
+                  {
+                    "type": "STATIC",
+                    "key": "nationalityId",
+                    "value": "4"
+                  },
+                  {
+                    "type": "SESSION",
+                    "key": "visaCategoryId",
+                    "value": "curr_appl_visa_cat_id"
+                  }
+                ],
+                "url": "/master/visa-categories",
+                "displayKey": "visaCategoryName",
+                "valueKey": "visaCategoryId"
+            },
+              "backoffice": {
+                "type": "GET",
+                "params": [
+                  {
+                    "type": "STATIC",
+                    "key": "residencyId",
+                    "value": "2"
+                  },
+                  {
+                    "type": "STATIC",
+                    "key": "nationalityId",
+                    "value": "4"
+                  },
+                  {
+                    "type": "SESSION",
+                    "key": "visaCategoryId",
+                    "value": "curr_appl_visa_cat_id"
+                  }
+                ],
+                "url": "/master/visa-categories",
+                "displayKey": "visaCategoryName",
+                "valueKey": "visaCategoryId"
+              }
+            },
+            "accessibility": {
+              "domain": {
+                "value": "ALL"
+              },
+              "eligibility": {
+                "key": "visaCategoryId",
+                "value": "ALL"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "row": 3,
+        "mandatory": true,
+        "fields": [
+          {
+            "readOnly": false,
+            "logicalName": "visaExpiryId",
+            "fieldType": "searchable-dropdown",
+            "hidden": false,
+            "displayName": "travelDetails.formLabel.label10",
+            "defaultValueLookup": [],
+            "defaultValueOptionSet": null,
+            "placeholder": "",
+            "onChangeEvent": [],
+            "validations": {
+              "regex": null,
+              "mandatory": {
+                "message": "commonSections.messages.requiredMessages.message1",
+                "value": true
+              },
+              "minValue": null,
+              "maxValue": null,
+              "maxLength": null,
+              "minLength": null
+            },
+            "optionsListApi": {
+              "online": {},
+              "backoffice": {
+                "url": "/master/visaexpiry",
+                "type": "GET",
+                "params": [],
+                "displayKey": "name",
+                "valueKey": "id"
+              }
+            },
+            "accessibility": {
+              "domain": {
+                "value": "backoffice"
+              },
+              "eligibility": {
+                "key": "visaCategoryId",
+                "value": "ALL"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "row": 4,
+        "mandatory": false,
+        "fields": [
+          {
+            "displayName": "eligibilityCriteria.formLabel.label6",
+            "logicalName": "otherPurposeOfVisit",
+            "defaultValueOptionSet": null,
+            "readOnly": false,
+            "placeholder": "",
+            "fieldType": "textbox",
+            "validations": {
+              "regex": {
+                "value": "^[a-zA-Z]+(([,. -/()][a-zA-Z])?[a-zA-Z]*)*$",
+                "message": "commonSections.messages.patternMessages.message50"
+              },
+              "mandatory": {
+                "message": "commonSections.messages.requiredMessages.message1",
+                "value": true
+              },
+              "minValue": null,
+              "maxValue": null,
+              "maxLength": {
+                "message": "commonSections.messages.patternMessages.message50",
+                "value": 50
+              },
+              "minLength": {
+                "message": "commonSections.messages.patternMessages.message50",
+                "value": 1
+              }
+            },
+            "defaultValueLookup": [
+              {
+                "type": "FUNCTION",
+                "key": "fetchOtherPurposeOfVisit",
+                "value": "otherPurposeOfVisit"
+              }
+            ],
+            "hidden": false,
+            "onChangeEvent": [],
+            "toggleHideShow": [
+              {
+                "key": "visaTypeId",
+                "type": "FORM_VALUE",
+                "params": [],
+                "value": [
+                  17,
+                  19,
+                  20,
+                  22
+                ]
+              }
+            ],
+            "accessibility": {
+              "domain": {
+                "value": "ALL"
+              },
+              "eligibility": {
+                "key": "visaCategoryId",
+                "value": "ALL"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "formLayoutType": {
+      "online": "type-2",
+      "backoffice": "type-3"
+    },
+    "accessibility": {
+      "domain": {
+        "value": "ALL"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "dob":  {
+    "displayName": "trackApplication.formLabel.label8",
+    "logicalName": "dateOfBirth",
+    "defaultValueLookup": "",
+    "readOnly": false,
+    "placeholder": "commonSections.formLabel.label3",
+    "fieldType": "datepicker",
+    "validations": {
+      "regex": {},
+      "mandatory": {
+        "message": "commonSections.messages.requiredMessages.message1",
+        "value": false
+      },
+      "maxValue": {
+        "isActive": true,
+        "value": null,
+        "message": "commonSections.messages.errorMessages.message17",
+        "params": [],
+        "type": "CURRENT",
+        "boundaryValue": "-1"
+      },
+      "minValue": null,
+      "maxLength": null,
+      "minLength": null,
+      "invalid": "commonSections.messages.errorMessages.message19"
+    },
+    "hidden": false,
+    "onChangeEvent": [],
+    "accessibility": {
+      "domain": {
+        "value": "ALL"
+      },
+      "eligibility": {
+        "key": "visaCategoryId",
+        "value": "ALL"
+      }
+    },
+    "changeEmitterFields": [],
+    "toggleDisableField": [],
+    "toggleHideShow": [],
+    "isInputDisabled": true,
+    "disableOnValues": []
+  }
+}

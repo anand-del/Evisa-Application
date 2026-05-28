@@ -1,0 +1,210 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Brazil E-Visa</title>
+    <style>
+    @media screen, print {
+       html {
+           
+        }
+
+        p {
+            font-size: 14px;
+            font-family: Open Sans;
+        }
+
+        .heading {
+            font-family: "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .heading_0 {
+            font-family: "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .heading_1 {
+            font-family: "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .heading_3 {
+            font-family: "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+            font-size: 19px;
+            font-weight: bold;
+        }
+
+        .heading_2 {
+            font-family: "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+
+        .bcolor {
+            border: 3px solid #000000;
+            margin: 5%;
+        }
+
+        hr {
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+            border: 0;
+            border-top: 2px solid #000000;
+        }
+
+        .innerDiv {
+            padding: 20px;
+            /*margin-left: 10% ;
+            margin-right:10%;*/
+        }
+
+        .visaSticker {
+            text-align: center;
+            border: 3px solid #000000;
+        }
+
+        .tg {
+            border-collapse: collapse;
+            border-spacing: 0;
+            width: 100%;
+        }
+
+            .tg td {
+                font-family: "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+                font-size: 20px;
+                padding: 5px 5px;
+                overflow: hidden;
+                word-break: normal;
+            }
+
+            .tg th {
+                font-family: Arial, sans-serif;
+                font-family: "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+                font-size: 20px;
+                font-weight: normal;
+                padding: 10px 5px;
+                border-style: solid;
+                border-width: 1px;
+                overflow: hidden;
+                word-break: normal;
+            }
+
+            .tg .tg-yw4l {
+                vertical-align: top;
+            }
+
+        .baseFont_1 {
+            font-family: "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+            /*font-family: Arial, sans-serif;*/
+
+            font-size:17px
+        }
+
+        .baseFont_2 {
+            font-family: "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+            /*font-family: Arial, sans-serif;*/
+            font-size: 14px;
+
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <br />
+    <div class="bcolor">
+        <div class="innerDiv">
+            <table class="tg" style="width:100%">
+                <tr>
+                    <td style="width:25%">
+                        <img src="@MistryTopLeftLogo" style="height: 150px; width: 150px" />
+                    </td>
+                    <td style="width:50%;font-size: 24px;" align="center"> <b>eVisa Federative Republic of Brazil</b>
+                    <td style="width:25%" align="Right">
+                        <img src="@MistryTopRightLogo" style="height: 150px; width: 150px; " />
+                    </td>
+                </tr>
+            </table>
+
+            <hr />
+
+            <table class="tg" style="width:100%">
+                <tr>
+                    <td class="tg-yw4l" style="width:25%">eVisa Number : </td>
+                    <td class="tg-yw4l" style="width:25%;font-size: 20px"><b>@VisaNumber</b></td>
+                    <td class="tg-yw4l" rowspan="10" align="center"><img src="@QrCodePath" style="height:300px;width:300px" /></td>
+                </tr>
+                <tr>
+                    <td class="tg-yw4l">Date of Issue : </td>
+                    <td class="tg-yw4l" style="font-size: 20px; "><b>@VisaDOI</b></td>
+                </tr>
+                <tr>
+                    <td class="tg-yw4l">Sex : </td>
+                    <td class="tg-yw4l" style="font-size: 20px; "><b>@Gender</b></td>
+                </tr>
+                <tr>
+                    <td class="tg-yw4l">Full Name : </td>
+                    <td class="tg-yw4l" style="font-size: 20px; "><b>@FullName</b></td>
+                </tr>
+                <tr>
+                    <td class="tg-yw4l">Date Of Birth : </td>
+                    <td class="tg-yw4l" style="font-size: 20px; "><b>@DOB</b></td>
+                </tr>
+                <tr>
+                    <td class="tg-yw4l">Nationality : </td>
+                    <td class="tg-yw4l" style="font-size: 20px; "><b>@Nationality</b></td>
+                </tr>
+                <tr>
+                    <td class="tg-yw4l">Passport Number : </td>
+                    <td class="tg-yw4l" style="font-size: 20px; "><b>@PPNumber</b></td>
+                </tr>
+                <tr>
+                    <td class="tg-yw4l">Passport Issue : </td>
+                    <td class="tg-yw4l" style="font-size: 20px; "><b>@PPDOI</b></td>
+                </tr>
+                <tr>
+                    <td class="tg-yw4l">Passport Expiry : </td>
+                    <td class="tg-yw4l" style="font-size: 20px; "><b>@PPDOE</b></td>
+                </tr>
+                <tr>
+                    <td class="tg-yw4l">Visa Expiration Date : </td>
+                    <td class="tg-yw4l" style="font-size: 20px; "><b>@VisaDOE</b></td>
+                </tr>
+            </table>
+            <hr />
+            <div class="visaSticker" style="margin: 2%; ">
+                <img style="height: 430px; width: 90%;" src="@VisaStickerPath" />
+            </div>
+
+            <hr />
+
+
+            <p class="baseFont_1">
+                <u class="heading_3">IMPORTANT NOTICE:</u><strong>
+                    It is MANDATORY to print a copy of your eVisa and carry it with you when you travel.You will not be allowed to board the flight or enter Brazilian territory unless you present the printed version of your visa to the Airline and Border Control Agent.
+                </strong>
+            </p>
+
+
+            <hr />
+
+
+            <div class="heading_2">DISCLAIMER</div>
+
+            <p class="baseFont_2">
+                The eVisa travel authorization system performs checks against Brazil law enforcement databases. National from Australia, Canada, Japan and USA seeking admission to Brazil are required to obtain an electronic visa using this system prior to entrance to Brazil. If your eVisa application is approved, it stablishes that you are eligible to travel, but does not guarantee that you are entitled to enter Brazil. Upon arrival to Brazil, you will be inspected by a Brazilian immigration Officer, who may determine that you are inadmissible for any reason under Brazilian law. All information provided by you or on your behalf, by a designated third party, must be true and accurate. An eVisa may be revoked at any time for any reason such as new information influencing eligibility. You may be subject to administrative or criminal penalties if you knowingly and willfully make a materially false, fictitious, or fraudulent statement on representation any. For more information, please visit www.brazilevisa.com
+            </p>
+
+
+            <div class="visaSticker">
+                <img src="@MistryBottomLogo" style="width:400px;height:75px" />
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

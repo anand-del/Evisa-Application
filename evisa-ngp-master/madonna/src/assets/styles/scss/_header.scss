@@ -1,0 +1,22 @@
+@import "prefix/dmv";
+
+/* header-main */
+.header-main {
+    &+.main-container {
+        padding-top: 78px;
+    }
+
+    .navbar {
+        padding: 10px 0px;
+        @include box-shadow(0px 0px 3px rgba(204, 204, 204, 0.5490196078431373));
+
+        &-brand {
+            padding: 0;
+            margin-right: 0;
+
+            img {
+                width: 180px;
+            }
+        }
+    }
+}

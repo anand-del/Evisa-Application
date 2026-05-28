@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Schengen Visa Application Form</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @font-face {
+      font-family: customFont;
+      src: url(assets/fonts/times-new-roman.ttf)
+    }
+
+    @page {
+        size: 8in 11.50in;
+        margin: 15mm 10mm;
+    }
+
+    @page: first {
+        margin: 0cm;
+    }
+
+    @page: last {
+        margin: 5cm;
+    }
+
+    @page: left {
+        margin: 2cm 1.5cm 2cm 2cm;
+    }
+
+    @page: right {
+        margin: 2cm 2cm 2cm 1.5cm;
+    }
+
+    html {
+      zoom: 0.0;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #ccc;
+      margin: 0.5%;
+      color: #031b30;
+      font-family: customFont;
+      font-size: 11px;
+      line-height: 12px;
+    }
+
+    .A4 {
+      position: relative;
+      margin: 0 auto;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      min-height: 99vh;
+      max-width: 750px;
+      background-color: #ffffff;
+    }
+
+    .fw-bold {
+      font-weight: bold !important;
+    }
+
+    .text-left {
+      text-align: left !important;
+    }
+
+    .text-center {
+      text-align: center !important;
+    }
+
+    .text-right {
+      text-align: right !important;
+    }
+
+    .p-0 {
+      padding: 0 !important;
+    }
+
+    .mb-5 {
+      margin-bottom: 5px !important;
+    }
+
+    .mb-10 {
+      margin-bottom: 10px !important;
+    }
+
+    .mb-15 {
+      margin-bottom: 15px !important;
+    }
+
+    .mb-20 {
+      margin-bottom: 20px !important;
+    }
+
+    table {
+      width: 100%;
+      max-width: 100%;
+      border: 0;
+      border-collapse: collapse;
+    }
+
+    table tbody tr>td {
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td {
+      border: 1px solid #000000;
+      padding: 5px;
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td>table {
+      margin: -1px -1px -1px -1px;
+      width: calc(100% + 2px);
+      max-width: calc(100% + 2px);
+    }
+
+    .col-w {
+      width: 60px;
+    }
+
+    .num-padding {
+      position: relative;
+      padding-left: 18px !important;
+    }
+
+    .num-padding.num-padding-2 {
+      padding-left: 25px !important;
+    }
+
+    .num-padding.num-padding-3 {
+      padding-left: 30px !important;
+    }
+
+    .num-padding .numbers {
+      position: absolute;
+      left: 6px
+    }
+
+    .list-square {
+      list-style-type: none;
+      padding-left: 16px;
+      margin-top: 0;
+    }
+
+    .list-square li {
+      position: relative;
+    }
+
+    .list-square li:first-child {
+      margin-top: 0;
+    }
+
+    .list-square li::before {
+      content: '';
+      position: absolute;
+      left: -16px;
+      top: 1px;
+      width: 12px;
+      height: 12px;
+      border: 1px solid #000000;
+    }
+
+    .list-square li.active::after {
+      content: '\2713';
+      position: absolute;
+      left: -14px;
+      top: 1px;
+      font-weight: bold;
+    }
+
+    .list-square li {
+      margin: 5px 0;
+    }
+
+    .list-square.list-square-inline li {
+      display: inline-block;
+      margin: 0 25px 5px 0;
+    }
+
+    .test {
+      display: inline-block;
+      margin: 0 25px 5px 0;
+    }
+
+    .brd-bottom-none {
+      border-bottom: none !important;
+    }
+
+    .brd-bottom-1 {
+      border-bottom: 1px solid #000000 !important;
+    }
+
+    .brd-dotted {
+      border-bottom: 1px dotted #000000;
+    }
+
+    .border-none {
+      border: none !important;
+    }
+
+    .vh-100 {
+      height: 100vh;
+    }
+
+    .bottom-line {
+      margin-top: auto;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="A4">
+    <table>
+      <tr>
+        <td>
+          <table class="table-bordered">
+            <tr>
+              <td class="p-0">
+                <table>
+                  <tr>
+                    <td class="num-padding num-padding-2 p-0" colspan="2">
+                      <table>
+                        <tr>
+                          <td class="border-none" colspan="2">
+                            <span class="numbers">28.</span>
+                            <span class="fw-bold">Dříve odebrané otisky prstů za účelem žádosti o udělení schengenského víza:</span>
+                            <div>Отпечатки пальцев, предоставленные ранее с целю получения шенгенской визы:</div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="border-none" colspan="2">
+                            <ol class="list-square list-square-inline" style="margin-bottom: 0;">
+                              {{#ifCond fingerprintsCollected 'false' }}
+                              <li class="active">
+                                <span class="fw-bold">Ne</span><br>
+                                <span>Нет</span>
+                              </li>
+                              {{else}}
+                              <li>
+                                <span class="fw-bold">Ne</span><br>
+                                <span>Нет</span>
+                              </li>
+                              {{/ifCond}}
+                              {{#ifCond fingerprintsCollected 'true' }}
+                              <li class="active">
+                                <span class="fw-bold">Ano</span><br>
+                                <span>Да</span>
+                              </li>
+                              {{else}}
+                              <li>
+                                <span class="fw-bold">Ano</span><br>
+                                <span>Да</span>
+                              </li>
+                              {{/ifCond}}
+                            </ol>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="border-none">
+                            <table>
+                              <tr>
+                                <td class="border-none">
+                                  <div class="fw-bold">Datum, je-li známé </div>
+                                  <div>Дата (если известна)</div>
+                                </td>
+                                <td class="border-none">
+                                  {{#if dateOfCollection }}
+                                    <span class="brd-dotted">{{ dateOfCollection }}</span>
+                                  {{else}}
+                                    <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                                  {{/if}}
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                          <td class="border-none">
+                            <table>
+                              <tr>
+                                <td class="border-none">
+                                  <div class="fw-bold">Číslo vízového štítku, je-li známé </div>
+                                  <div>Номер визовой наклейки (если известен)</div>
+                                </td>
+                                <td class="border-none">
+                                  {{#if visaStickerNumber }}
+                                    <span class="brd-dotted">{{ visaStickerNumber }}</span>
+                                  {{else}}
+                                    <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                                  {{/if}}
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="num-padding num-padding-2 p-0" colspan="2">
+                      <table>
+                        <tr>
+                          <td class="border-none" colspan="2">
+                            <span class="numbers">29.</span>
+                            <span class="fw-bold">Případné povolení ke vstupu do cílové země:</span>
+                            <div>Разрешение на въезд в страну конечного следования, если необходимо:</div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="border-none">
+                            <table>
+                              <tr>
+                                <td class="border-none">
+                                  <div class="fw-bold">Udělil(a)</div>
+                                  <div>Кем выдано</div>
+                                </td>
+                                <td class="border-none">
+                                  {{#if issuedByEntryPermit }}
+                                    <span class="brd-dotted">{{ issuedByEntryPermit }}</span>
+                                  {{else}}
+                                    <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                                  {{/if}}
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                          <td class="border-none">
+                            <table>
+                              <tr>
+                                <td class="border-none">
+                                  <div class="fw-bold">Doba platnosti od</div>
+                                  <div>Действительно с</div>
+                                </td>
+                                <td class="border-none">
+                                  {{#if travelValidFrom }}
+                                    <span class="brd-dotted">{{ travelValidFrom }}</span>
+                                  {{else}}
+                                    <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                                  {{/if}}
+                                  <span style="display: inline-block;">
+                                    <span class="fw-bold">do</span><br>
+                                    <span>до</span>
+                                  </span>
+                                  {{#if travelValidUntil }}
+                                    <span class="brd-dotted">{{ travelValidUntil }}</span>
+                                  {{ else }}
+                                    <span class="brd-dotted">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                                  {{/if}}
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="num-padding num-padding-3" colspan="2">
+                      <div class="mb-15">
+                        <span class="numbers">*30.</span>
+                        <span class="fw-bold">Příjmení a jméno zvoucí osoby (osob) v členském státě (státech). Pokud nejsou, uveďte jméno hotelu (hotelů) nebo adresu (adresy) dočasného ubytování v členském státě (státech):</span>
+                        <div>Фамилия/-и и имя лица/лиц, приглашающего в государство/-а  Шенгенского соглашения. В случае отсутствия таковых – название гостиницы/гостиниц или адрес /-а временного пребывания на территории государств-участников Шенгенского соглашения:</div>
+                        <div>{{ accommodationOrOwnerName }}</div>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="fw-bold">Adresa a e-mailová adresa zvoucí osoby (osob) / hotelu (hotelů)/dočasného ubytování:</span> <br>
+                      <span>Адрес и адрес электронной почты приглашающего/-их лица/ лиц/гостиниц (-ы) или мест (-а) временного пребывания:</span>
+                      <div>{{ emailOfInvitingPerson }} {{ streetAddress }}</div>
+                    </td>
+                    <td>
+                      <span class="fw-bold">Telefonní číslo:</span><br> 
+                      <span>Номер телефона:</span>
+                      <div>{{ phoneNumberOfInvitingPerson }}</div>
+                    </td>
+                  </tr>
+                </table>
+                <table>
+                  <tr>
+                    <td class="num-padding num-padding-3" colspan="2">
+                      <span class="numbers">*31.</span>
+                      <span class="fw-bold">Název a adresa zvoucí společnosti/organizace:</span><br>
+                      <span>Название и адрес приглашающей компании /организации:</span>
+                      <div>{{ nameAndAddressOfInvitingOrganisation }}</div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td width="50%">
+                      <span class="fw-bold">Příjmení, jméno, adresa, telefonní číslo a e-mailová adresa kontaktní osoby ve zvoucí společnosti/organizaci:</span><br>
+                      <span>Фамилия, имя, адрес, номер телефона и адрес электронной почты контактного лица компании /организации:</span>
+                      <div>{{ surNameOfContactPerson }} {{ firstNameOfContactPerson }} {{ addressOfContactPerson }} {{ phoneNumberOfContactPerson }} {{ emailOfContactPerson }}</div>
+                    </td>
+                    <td>
+                      <span class="fw-bold">Telefonní číslo společnosti/organizace:</span><br> 
+                      <span>Номер телефона компании/организации:</span>
+                      <div>{{ isdCodeOfInvitingOrganisation }}-{{ phoneNumberOfInvitingOrganisation }}</div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="num-padding num-padding-3" colspan="2">
+                      <span class="numbers">*32.</span><span class="fw-bold">Náklady spojené s cestou a s pobytem žadatele hradí:<br> Расходы заявителя на проезд и проживание оплачивает:</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    {{#ifCond costOfTravelling 'BY_THE_APPLICANT' }}
+                    <td>
+                      <ol class="list-square">
+                        <li class="active"><span class="fw-bold">žadatel sám</span>/сам заявитель</li>
+                      </ol>
+                      <div class="mb-15"><span class="fw-bold">Prostředky podpory</span>/Средства:</div>
+                      <ol class="list-square">
+                        {{#ifCond meansOfSupport 'Cash' }}<li class="active"><span class="fw-bold">hotovost</span>/ наличные деньги</li>{{else}}<li><span class="fw-bold">hotovost</span>/ наличные деньги</li>{{/ifCond}}
+                        {{#ifCond meansOfSupport "Traveller's Cheque" }}<li class="active"><span class="fw-bold">cestovní šeky</span>/ дорожные чеки</li>{{else}}<li><span class="fw-bold">cestovní šeky</span>/ дорожные чеки</li>{{/ifCond}}
+                        {{#ifCond meansOfSupport 'Credit Card' }}<li class="active"><span class="fw-bold">kreditní karta</span>/ кредитная карта</li>{{else}}<li><span class="fw-bold">kreditní karta</span>/ кредитная карта</li>{{/ifCond}}
+                        {{#ifCond meansOfSupport 'Pre-Paid Accommodation' }}<li class="active"><span class="fw-bold">předplacené ubytování</span>/место проживания  предоплачено</li>{{else}}<li><span class="fw-bold">předplacené ubytování</span>/место проживания  предоплачено</li>{{/ifCond}}
+                        {{#ifCond meansOfSupport 'Pre-Paid Transport' }}<li class="active"><span class="fw-bold">předplacená doprava</span>/транспорт  предоплачен</li>{{else}}<li><span class="fw-bold">předplacená doprava</span>/транспорт  предоплачен</li>{{/ifCond}}
+                        {{#includes meansOfSupport "%7B%22data%22%3A%5B%22Cash%22%2C%22Traveller%27s%20Cheque%22%2C%22Credit%20Card%22%2C%22Pre-Paid%20Accommodation%22%2C%22Pre-Paid%20Transport%22%5D%7D" }}<li><span class="fw-bold">jiné (prosím upřesněte):</span>иные (указать):</li>{{else}}<li class="active"><span class="fw-bold">jiné (prosím upřesněte):</span>иные (указать):: {{ otherMeansOfSupport }}</li>{{/includes}}
+                      </ol>
+                    </td>
+                    {{else}}
+                    <td>
+                      <ol class="list-square">
+                        <li><span class="fw-bold">žadatel sám</span>/сам заявитель</li>
+                      </ol>
+                      <div class="mb-15">Prostředky podpory</span>/Средства:</div>
+                      <ol class="list-square">
+                        <li><span class="fw-bold">hotovost</span>/ наличные деньги</li>
+                        <li><span class="fw-bold">cestovní šeky</span>/ дорожные чеки</li>
+                        <li><span class="fw-bold">kreditní karta</span>/ кредитная карта</li>
+                        <li><span class="fw-bold">předplacené ubytování</span>/место проживания  предоплачено</li>
+                        <li><span class="fw-bold">předplacená doprava</span>/транспорт  предоплачен</li>
+                        <li><span class="fw-bold">jiné (prosím upřesněte):</span>иные (указать):</li>
+                      </ol>
+                    </td>
+                    {{/ifCond}}
+                    {{#ifCond costOfTravelling 'BY_A_APPLICANT' }}
+                    <td>
+                      <ol class="list-square">
+                        <li class="active"><span class="fw-bold">sponzor (zvoucí osoba, společnost, organizace), prosím upřesněte:</span><br> спонсор (приглашающее лицо, компания, организация), указать:</li>
+                      </ol>
+                      <div>
+                        <ol class="list-square list-square-inline" style="display: inline-block;">
+                          <li style="margin-right: 0;"><span class="fw-bold">uvedený v poli 30 nebo 31 </span>/упомянутые в п.30 или 31</li>
+                        </ol>
+                        <ol class="list-square list-square-inline" style="display: inline-block;">
+                          <li class="active"><span class="fw-bold">jiný (upřesněte):</span> иные (указать):</li> <span>{{ sponser }}</span>
+                        </ol>
+                      </div>
+                      <div class="mb-15"><span class="fw-bold">Prostředky podpory</span>/Средства:</div>
+                      <ol class="list-square">
+                        {{#ifCond meansOfSupport 'Cash' }}<li class="active"><span class="fw-bold">hotovost </span>/ наличные  деньги</li>{{else}}<li><span class="fw-bold">hotovost </span>/ наличные  деньги</li>{{/ifCond}}
+                        {{#ifCond meansOfSupport 'Accommodation provided' }}<li class="active"><span class="fw-bold">poskytnutí ubytování</span> / обеспечивается место проживания</li>{{else}}<li><span class="fw-bold">poskytnutí ubytování</span> / обеспечивается место проживания</li>{{/ifCond}}
+                        {{#ifCond meansOfSupport 'All expenses covered during the stay' }}<li class="active"><span class="fw-bold">pokrytí všech nákladů během pobytu </span>/ оплачиваются все расходы во время пребывания</li>{{else}}<li><span class="fw-bold">pokrytí všech nákladů během pobytu </span>/ оплачиваются все расходы во время пребывания</li>{{/ifCond}}
+                        {{#ifCond meansOfSupport 'Pre-paid transport' }}<li class="active"><span class="fw-bold">předplacená doprava </span> / транспорт  предоплачен</li>{{else}}<li>P<span class="fw-bold">předplacená doprava </span> / транспорт  предоплачен</li>{{/ifCond}}
+                        {{#includes meansOfSupport "%7B%22data%22%3A%5B%22Cash%22%2C%22Accommodation%20provided%22%2C%22All%20expenses%20covered%20during%20the%20stay%22%2C%22Pre-paid%20transport%22%5D%7D" }}<li><span class="fw-bold">jiné (prosím upřesněte):</span> / иные (указать):</li>{{else}}<li class="active"><span class="fw-bold">jiné (prosím upřesněte):</span> / иные (указать):: {{ otherMeansOfSupport }}</li>{{/includes}}
+                      </ol>
+                    </td>
+                    {{else}}
+                    <td>
+                      <ol class="list-square">
+                        <li><span class="fw-bold">sponzor (zvoucí osoba, společnost, organizace), prosím upřesněte:</span><br> спонсор (приглашающее лицо, компания, организация), указать:</li>
+                      </ol>
+                      <div>
+                        <ol class="list-square list-square-inline" style="display: inline-block;">
+                          <li style="margin-right: 0;"><span class="fw-bold">uvedený v poli 30 nebo 31 </span>/упомянутые в п.30 или 31</li>
+                        </ol>
+                        <ol class="list-square list-square-inline" style="display: inline-block;">
+                          <li><span class="fw-bold">jiný (upřesněte):</span> иные (указать):</li>
+                        </ol>
+                      </div>
+                      <div class="mb-15"><span class="fw-bold">Prostředky podpory</span>/Средства:</div>
+                      <ol class="list-square">
+                        <li><span class="fw-bold">hotovost </span>/ наличные  деньги</li>
+                        <li><span class="fw-bold">poskytnutí ubytování</span> / обеспечивается место проживания</li>
+                        <li><span class="fw-bold">pokrytí všech nákladů během pobytu </span>/ оплачиваются все расходы во время пребывания</li>
+                        <li><span class="fw-bold">předplacená doprava </span> / транспорт  предоплачен</li>
+                        <li><span class="fw-bold">jiné (prosím upřesněte):</span> / иные (указать):</li>
+                      </ol>
+                    </td>
+                    {{/ifCond}}
+                  </tr>
+                </table>
+              </td>
+              <td class="col-w">&nbsp;</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <div class="bottom-line">
+      <div class="brd-bottom-1" style="padding: 10px 0;">
+      </div>
+      <div class="text-right">3</div>
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Schengen Visa Application Form</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @font-face {
+      font-family: customFont;
+      src: url(assets/fonts/times-new-roman.ttf)
+    }
+
+    @page {
+        size: 8in 11.50in;
+        margin: 15mm 10mm;
+    }
+
+    @page: first {
+        margin: 0cm;
+    }
+
+    @page: last {
+        margin: 5cm;
+    }
+
+    @page: left {
+        margin: 2cm 1.5cm 2cm 2cm;
+    }
+
+    @page: right {
+        margin: 2cm 2cm 2cm 1.5cm;
+    }
+
+    html {
+      zoom: 0.0;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #ccc;
+      margin: 0.5%;
+      color: #031b30;
+      font-size: 11px;
+      font-family: customFont;
+      line-height: 12px;
+    }
+
+    .A4 {
+      position: relative;
+      margin: 0 auto;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      min-height: 99vh;
+      max-width: 750px;
+      background-color: #ffffff;
+    }
+
+    .fw-bold {
+      font-weight: bold !important;
+    }
+
+    .text-left {
+      text-align: left !important;
+    }
+
+    .text-center {
+      text-align: center !important;
+    }
+
+    .text-right {
+      text-align: right !important;
+    }
+
+    .p-0 {
+      padding: 0 !important;
+    }
+
+    .mb-5 {
+      margin-bottom: 5px !important;
+    }
+
+    .mb-10 {
+      margin-bottom: 10px !important;
+    }
+
+    .mb-15 {
+      margin-bottom: 15px !important;
+    }
+
+    .mb-20 {
+      margin-bottom: 20px !important;
+    }
+
+    table {
+      width: 100%;
+      max-width: 100%;
+      border: 0;
+      border-collapse: collapse;
+    }
+
+    table tbody tr>td {
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td {
+      border: 1px solid #000000;
+      padding: 5px;
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td>table {
+      margin: -1px -1px -1px -1px;
+      width: calc(100% + 2px);
+      max-width: calc(100% + 2px);
+    }
+
+    .col-w {
+      width: 120px;
+    }
+
+    .num-padding {
+      position: relative;
+      padding-left: 18px !important;
+    }
+
+    .num-padding.num-padding-2 {
+      padding-left: 25px !important;
+    }
+
+    .num-padding.num-padding-3 {
+      padding-left: 30px !important;
+    }
+
+    .num-padding .numbers {
+      position: absolute;
+      left: 6px
+    }
+
+    .list-square {
+      list-style-type: none;
+      padding-left: 16px;
+      margin-top: 0;
+    }
+
+    .list-square li {
+      position: relative;
+    }
+
+    .list-square li:first-child {
+      margin-top: 0;
+    }
+
+    .list-square li::before {
+      content: '';
+      position: absolute;
+      left: -16px;
+      top: 1px;
+      width: 12px;
+      height: 12px;
+      border: 1px solid #000000;
+    }
+
+    .list-square li.active::after {
+      content: '\2713';
+      position: absolute;
+      left: -14px;
+      top: 1px;
+      font-weight: bold;
+    }
+
+    .list-square li {
+      margin: 5px 0;
+    }
+
+    .list-square.list-square-inline li {
+      display: inline-block;
+      margin: 0 25px 5px 0;
+    }
+
+    .test {
+      display: inline-block;
+      margin: 0 25px 5px 0;
+    }
+
+    .brd-bottom-none {
+      border-bottom: none !important;
+    }
+
+    .brd-bottom-1 {
+      border-bottom: 1px solid #000000 !important;
+    }
+
+    .brd-dotted {
+      border-bottom: 1px dotted #000000;
+    }
+
+    .border-none {
+      border: none !important;
+    }
+
+    .vh-100 {
+      height: 100vh;
+    }
+
+    .bottom-line {
+      margin-top: auto;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="A4">
+    <table>
+      <tr>
+        <td>
+          <table>
+            <tr>
+              <td width="120">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABYCAMAAAAgPf4UAAAAYFBMVEUAAJz/zgAeGIgOC5K9mSUuJn3etBL4yAQ+M3TwwghOP2qOc0KujS5aSmHPpxwWEo01K3l+ZkzGoSCegDnnuw1GOW4mH4NfTGBuWlZ2YFGlhjTVrRe2kyqWeT5mU1qGbEcreo6+AAADM0lEQVRo3u3a2Y6jMBAF0Hu92+xbFrL0///lOKGTmUgzakGAyQPnxSCMVIiiChmw2Ww2m83PMokPJHyJD5QwwecpW9afcBe7Eg+hVyonba5UL/BQBqxPqi88lb3ljVUlnvoz1ne05mXXMzoWeOqMlViVEAI1qaUQxTNKRvs/JvRkuE9Yi2jUOSHZNEplGKRk07KRuCmSOMGTKk6osBqZeN55h2++dtDps3RVLQcZ1lTmjM4a33SGm8MziiJldNJYlTaMUvzTEFYusKo9fdOwDfgXR6YJ7QGr6tvulkAJ/uXLZhKZqbEGWeBOHEtE3b/DOnSI9BfWcKwwjThiOaKuMU2wAoupLAUmSblM8ksngPzeXpzGWM6wkVhC5vktzzCGTpUypK+VumjMTlw8I5vK0S2Ug6TAEpKhso/nGPkDFqHN1Da3502CRVxpOt1yfIUseppjyxyLSM4C2F3OGEufYq6X/UKlS+POYazuikh2DpvN3wi8S2J+Ii3wpuqK2SV0eJNJMbfSv12lA9uAGe2ccw2ZuwiTyHIndEpehNjp2cK6eA7MYWJY19oYS1pj8oDZuNoyeuN9SfQtI9uXmFFlGe3whpTRWWBONW1uecR0+sS2pdGYkaRPRMN3Stfe++xquMeMQqpvF5yXmCw9a0Cm/QKNRxaYLOBOC2w2f6Hl9Oxcjkz3mMblWM7RNpjmixqLOdFjktLwiCXoqtoHklmoKocxhHMusVTBuVJibs7w20FiDKksBz6eOTtZeUa1w1id4oKr4dpMXeAIjNqARRzI2k/6lpnQGrLBIpTNZGFMwFi7vK1w8S2WsEs6ACKpMFZWl7c7qQSWIF8G/PhY7fYYiAI3UmJ53emnRlQZrO/8UwqLnCXWJj3NTy/vPGBNZapUTlIp1Wg8ZcXvzXjIkyYOXxJrkanlXS7xJBjwFHIOqgIr6jyjw2u1bV5aFSMT8Jb3V9q1eV2yT74bzqp6tsmJ9bNY8MF3j8rOU2qZYE2iVjsU/anDYFc9fmZxGASb7HDNDdYUMjkMeMjM688s+/shUQn8V3t/Dwsf5mxNltp6h8/ia4ciYcBHERluwoeFtdlsNiv6BRocH36mHi13AAAAAElFTkSuQmCC" width="110" alt="schengen-flag">
+              </td>
+              <td class="text-center">
+                <div class="fw-bold mb-5" style="font-size: 13px;">Jednotný formulář žádosti/ Единая форма заявления</div>
+                <div class="fw-bold mb-5" style="font-size: 18px;">Žádost o udělení schengenského víza</div>
+                <div class="fw-bold mb-10" style="font-size: 18px;">Заявление на получение шенгенской визы</div>
+                <div><i>Tento formulář žádosti je zdarma/ Бесплатная анкета</i></div>
+                <table class="table-bordered mb-10" style="margin: auto; width:90%;">
+                  <tr>
+                    <td style="height: 25px;"></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                  </tr>
+                </table>
+              </td>
+              <td rowspan="2" class="text-center" width="120" style="font-size: 13px; border: 1px solid #000; vertical-align: middle;">
+                <img src={{photoBuffer}} width="110" height="110" alt="FOTOGRAFIE 
+                  Фотография">
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                <div class="fw-bold">Rodinní příslušníci občanů EU, EHP a Švýcarska nevyplňují pole č. 21, 22, 30, 31 a 32 (označená*)
+                </div>Члены семьи граждан ЕС, ЕЭЗ и Швейцарии не заполняют поля 21, 22, 30, 31 и 32 (помеченные знаком «*»)
+                <div class="fw-bold">Pole 1–3 je třeba vyplnit v souladu s údaji v cestovním dokladu.
+                </div>Поля 1-3 заполняются в соответствии с данными проездного документа
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style="padding-top: 10px;">
+          <table class="table-bordered">
+            <tr>
+              <td class="p-0">
+                <table>
+                  <tr>
+                    <td class="num-padding p-0">
+                      <table>
+                        <tr>
+                          <td class="border-none" style="width: 60px;"><span class="numbers">1.</span><div class="fw-bold">Příjmení:</div><div>Фамилия: </div></td>
+                          <td class="border-none"><span>{{ surName }}</span></td>
+                        </tr>
+                      </table>
+                      <!--<span class="numbers">1.</span><div>Příjmení:</div> <br>(Фамилия:): <span>{{ surName }}</span>-->
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="num-padding p-0">
+                      <table>
+                        <tr>
+                          <td class="border-none" style="width: 270px;"><span class="numbers">2.</span><div class="fw-bold">Rodné příjmení (dříve užívané(á) příjmení):</div><div>Фамилия при рождении (предыдущая/-ие фамилия/-и):</div></td>
+                          <td class="border-none"><span>{{ surNameAtBirth }}</span></td>
+                        </tr>
+                      </table>
+                      <!--<td class="num-padding">-->
+                      <!--<span class="numbers">2.</span>Surname at birth (Former family name(s)): <span>{{ surNameAtBirth }}</span>-->
+                      <!--</td>-->
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="num-padding p-0 brd-bottom-none">
+                      <!--<span class="numbers">3.</span>First name(s) (Given name(s)): <span>{{ givenName }}</span>-->
+                      <table>
+                        <tr>
+                          <td class="border-none" style="width: 85px;"><span class="numbers">3.</span><div class="fw-bold">Jméno (jména):</div><div>Имя/имена: </div></td>
+                          <td class="border-none"><span>{{ givenName }}</span></td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+              <td rowspan="4" class="col-w">
+                <div class="fw-bold">ČÁST VYHRAZENÁ ÚŘADŮM</div>
+                <div class="mb-15">ДЛЯ СЛУЖЕБНЫХ ОТМЕТОК</div>
+                <div class="mb-15">Datum podání:</div>
+                <div class="mb-15">Číslo žádosti:</div>
+                <div class="mb-15">Místo podání žádosti:</div>
+                <ol class="list-square">
+                  <li>velvyslanectví/ konzulát</li>
+                  <li>poskytovatel služeb</li>
+                  <li>obchodní zprostředkovatel</li>
+                  <li>
+                    hranice (název):
+                    <div>....................</div>
+                  </li>
+                  <li>jinde:</li>
+                </ol>
+                <div class="mb-15">Spis zpracoval(a):</div>
+                <div class="mb-5">Podpůrné doklady:</div>
+                <ol class="list-square">
+                  <li>cestovní doklad</li>
+                  <li>prostředky k obživě</li>
+                  <li>pozvání</li>
+                  <li>cestovní zdravotní pojištění (TMI)</li>
+                  <li>dopravní prostředek</li>
+                  <li>jiné:</li>
+                </ol>
+                <div class="mb-5">Rozhodnutí o vízu:</div>
+                <ol class="list-square">
+                  <li>zamítnuto</li>
+                  <li>uděleno:</li>
+                  <li>A</li>
+                  <li>C</li>
+                  <li class="mb-15">LTV <br><br></li>
+                  <li>Platnost:
+                    <div>Od:</div>
+                    <div>Do:</div>
+                  </li>
+                </ol>
+                <div class="mb-5">Počet vstupů:</div>
+                <ol class="list-square list-square-inline">
+                  <li>1</li>
+                  <li>2</li>
+                  <li>více</li>
+                </ol>
+                <div class="mb-15">Počet dnů:</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="p-0">
+                <table style="height: 400px;">
+                  <tr>
+                    <td class="num-padding" width="220">
+                      <span class="numbers">4.</span><span class="fw-bold">Datum narození (den–měsíc–rok):</span>   <br>Дата рождения      (день-месяц-год):
+                      <div>{{ dateOfBirth  }}</div>
+                    </td>
+                    <td class="num-padding">
+                      <div class="mb-15">
+                        <!--<span class="numbers">5.</span>Place of birth: <span>{{ placeOfBirth }}</span>-->
+                        <!--<table>-->
+                          <!--<tr>-->
+                            <!--<td class="border-none"><span class="numbers">5.</span><div>Místo narození:</div><div>Место рождения:</div></td>-->
+                            <!--<td class="border-none"><span>{{ placeOfBirth }}</span></td>-->
+                          <!--</tr>-->
+                        <!--</table>-->
+                        <span class="numbers">5.</span><div class="fw-bold">Místo narození:</div><div>Место рождения:</div>
+                        <div>{{ placeOfBirth  }}</div>
+
+                      </div>
+                      <div>
+                        <!--<span class="numbers">6.</span>Country of birth: <span>{{ birthCountry }}</span>-->
+                        <!--<table>-->
+                          <!--<tr>-->
+                            <!--<td class="border-none"><span class="numbers">6.</span><div>Země narození:</div><div>Страна рождения:</div></td>-->
+                            <!--<td class="border-none"><span>{{ birthCountry }}</span></td>-->
+                          <!--</tr>-->
+                        <!--</table>-->
+                        <span class="numbers">6.</span><div class="fw-bold">Země narození:</div><div>Страна рождения:</div>
+                        <div>{{ birthCountry  }}</div>
+                      </div>
+                    </td>
+                    <td class="num-padding">
+                      <div class="mb-15">
+                        <!--<span class="numbers">7.</span>Current nationality: <span>{{ currentNationality }}</span>-->
+                        <span class="numbers">7.</span> <span class="fw-bold">Současná státní příslušnost: </span>  <br>Гражданство в настоящее время:
+                        <div>{{ currentNationality  }}</div>
+                      </div>
+                      <div class="mb-15">
+                        <span class="fw-bold">Státní příslušnost při narození,pokud se liší: </span><br> Гражданство при рождении, если отличается:<br><span>{{ birthCountry }}</span>
+                      </div>
+                      <div><span class="fw-bold">Další státní příslušnosti:</span><br>Иное гражданство:<br></div> <span>{{ otherNationality }}</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="num-padding brd-bottom-none">
+                      <div class="mb-15">
+                        <span class="numbers">8.</span><span class="fw-bold">Pohlaví:</span><br> Пол:
+                      </div>
+                      <ol class="list-square">
+                        {{#ifCond gender 'Male' }}<li class="active mb-15"><span class="fw-bold">muž</span><br>мужской </li>{{else}}<li class="mb-15"><span class="fw-bold">muž</span><br>мужской </li>{{/ifCond}}
+                        {{#ifCond gender 'Female' }}<li class="active"><span class="fw-bold">žena</span><br>женский</li>{{else}}<li><span class="fw-bold">žena</span><br>женский</li>{{/ifCond}}
+                      </ol>
+                    </td>
+                    <td class="num-padding brd-bottom-none" colspan="2">
+                      <div class="mb-15">
+                        <span class="numbers">9.</span>
+                        <span class="fw-bold">Rodinný stav:</span> Семейное положение:
+                      </div>
+                      <ol class="list-square list-square-inline">
+                        {{#ifCond civilStatus 'Single' }}<li class="active"><span class="fw-bold">svobodný/svobodná </span>    холост/не замужем </li>{{else}}<li><span class="fw-bold">svobodný/svobodná  </span>   холост/не замужем </li>{{/ifCond}}
+                        {{#ifCond civilStatus 'Married' }}<li class="active"><span class="fw-bold">ženatý/vdaná </span>    женат/замужем</li>{{else}}<li><span class="fw-bold">ženatý/vdaná  </span>   женат/замужем</li>{{/ifCond}}
+                        {{#ifCond civilStatus 'Registered Partnership' }}<li class="active"><span class="fw-bold">v registrovaném partnerství </span>     в зарегистрированном партнерстве </li>{{else}}<li><span class="fw-bold">v registrovaném partnerství  </span>    в зарегистрированном партнерстве </li>{{/ifCond}}
+                        {{#ifCond civilStatus 'Separated' }}<li class="active"><span class="fw-bold">žijící odděleně </span>    не проживает с супругом/-ой </li>{{else}}<li><span class="fw-bold">žijící odděleně  </span>   не проживает с супругом/-ой </li>{{/ifCond}}
+                        {{#ifCond civilStatus 'Divorced' }}<li class="active"><span class="fw-bold">rozvedený/rozvedená </span>    разведен /разведена </li>{{else}}<li><span class="fw-bold">rozvedený/rozvedená </span>    разведен /разведена </li>{{/ifCond}}
+                        {{#ifCond civilStatus 'Widow(er)' }}<li class="active"><span class="fw-bold">vdovec/vdova   </span>   вдовец/вдова </li>{{else}}<li><span class="fw-bold">Wvdovec/vdova </span>     вдовец/вдова </li>{{/ifCond}}
+                        {{#includes civilStatus "%7B%22data%22%3A%5B%22Single%22%2C%22Married%22%2C%22Registered%20Partnership%22%2C%22Separated%22%2C%22Divorced%22%2C%22Widow%28er%29%22%5D%7D" }}<li><span class="fw-bold">jiný (prosím upřesněte):  </span>  иное (уточнить):</li>{{else}}<li class="active"><span class="fw-bold">jiný (prosím upřesněte):</span>    иное (уточнить): {{ otherCivilStatus }}</li>{{/includes}}
+                      </ol>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td class="num-padding num-padding-2">
+                <span class="numbers">10.</span>
+                <span class="fw-bold">Vykonavatel rodičovské odpovědnosti (v případě nezletilých osob)/poručník nebo opatrovník (příjmení, jméno, adresa, pokud se liší od adresy žadatele, telefonní číslo, e-mailová adresa a státní příslušnost):</span><br>
+                Для несовершеннолетних: фамилия, имя, адрес (если отличается от адреса заявителя), номер телефона, адрес электронной почты и гражданство лица с полномочияами родителей/законного представителя: : <br>
+                <span>{{ guardianSurName }} {{ guardianFirstName }} {{ guardianAddress }}</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="p-0">
+                <table>
+                  <tbody>
+                    <tr>
+                      <td class="num-padding num-padding-2 p-0">
+                        <table>
+                          <tr>
+                            <td class="border-none" style="width: 220px;">
+                              <span class="numbers">11.</span>
+                              <div class="fw-bold">Případně národní identifikační číslo:</div>
+                              <div>Идентификационный номер (если имеется):</div>
+                            </td>
+                            <td class="border-none">{{ nationalIdentityNo }}</td>
+                          </tr>
+                        </table>
+                        <!-- <span class="numbers">11.</span> <span class="fw-bold">Případně národní identifikační číslo:</span><br>
+                        Идентификационный номер (если имеется):
+                        <span>{{ nationalIdentityNo }}</span> -->
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="num-padding num-padding-2 brd-bottom-none">
+                        <div class="mb-15">
+                          <span class="numbers">12.</span><span class="fw-bold">Druh cestovního dokladu: </span>  Тип проездного документа:
+                        </div>
+                        <ol class="list-square list-square-inline">
+                          {{#ifCond travelDocument 'Ordinary Passport' }}<li class="active"><span class="fw-bold">běžný cestovní pas</span><br>обычный паспорт</li>{{else}}<li><span class="fw-bold">běžný cestovní pas</span><br>обычный паспорт</li>{{/ifCond}}
+                          {{#ifCond travelDocument 'Diplomatic Passport' }}<li class="active"><span class="fw-bold">diplomatický pas</span><br>дипломатический паспорт</li>{{else}}<li><span class="fw-bold">diplomatický pas</span><br>дипломатический паспорт</li>{{/ifCond}}
+                          {{#ifCond travelDocument 'Service Passport' }}<li class="active"><span class="fw-bold">služební pas</span><br> служебный паспорт</li>{{else}}<li><span class="fw-bold">služební pas</span><br> служебный паспорт</li>{{/ifCond}}
+                          {{#ifCond travelDocument 'Official Passport' }}<li class="active"><span class="fw-bold">úřední pas</span><br>официальный паспорт</li>{{else}}<li><span class="fw-bold">úřední pas</span><br>официальный паспорт</li>{{/ifCond}}
+                          {{#ifCond travelDocument 'Special Passport' }}<li class="active"><span class="fw-bold">zvláštní pas</span><br>особый паспорт{{else}}<li><span class="fw-bold">zvláštní pas</span><br>особый паспорт</li>{{/ifCond}}
+                          {{#includes travelDocument "%7B%22data%22%3A%5B%22Ordinary%20Passport%22%2C%22Diplomatic%20Passport%22%2C%22Service%20Passport%22%2C%22Official%20Passport%22%2C%22Special%20Passport%22%5D%7D" }}<li><span class="fw-bold">jiný cestovní doklad (prosím upřesněte):</span><br>иной проездной документ (указать):</li>{{else}}<li class="active"><span class="fw-bold">jiný cestovní doklad (prosím upřesněte):</span><br>иной проездной документ (указать): {{ otherTravelDocument }}</li>{{/includes}}
+                        </ol>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <div class="bottom-line">
+      <div class="brd-bottom-1" style="padding: 5px 0 10px;">
+        <span style="margin-right: 15px;">1</span><span class="fw-bold">Logo nepožadováno pro Norsko, Island, Lichtenštejnsko a Švýcarsko.</span> Для Норвегии, Исландии, Лихтенштейна и Швейцарии логотип не требуется.
+      </div>
+    </div>
+  </div>
+</body>
+</html>

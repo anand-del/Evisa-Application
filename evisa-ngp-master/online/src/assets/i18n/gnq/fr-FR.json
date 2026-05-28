@@ -1,0 +1,922 @@
+{
+    "header": {
+      "headerLabel": {
+        "label1": "Tableau de bord",
+        "label2": "Tableau de bord",
+        "label3": "Déconnexion",
+        "label4": "Détails du document",
+        "label5": "Détails du passeport",
+        "label6": "Détails du voyage",
+        "label7": "Informations sur l'employeur",
+        "label8": "Examen et paiement",
+        "label9": "Critères d'éligibilité",
+        "label10": "Informations complémentaires"
+      },
+      "pageDetails": {
+        "pageTitle1": "Guinée équatoriale | VFS mondial | Partenaire officiel du Gouvernement"
+      }
+    },
+    "footer": {
+      "pageDetails": {
+        "para2": "Heure locale en",
+        "para1": "AR-",
+        "para3": "Groupe VFS Global. Tous droits réservés. Informations conformes à la norme ISO 23026"
+      }
+    },
+    "login": {
+      "headerLabel": {
+        "label1": "Connexion"
+      },
+      "formLabel": {
+        "label1": "Courriel",
+        "label2": "OTP"
+      },
+      "pageDetails": {
+        "para1": "Connectez-vous avec votre identifiant de messagerie enregistré en générant un mot de passe à usage unique (OTP) sur votre identifiant de messagerie enregistré",
+        "para2": "Vous n'êtes pas encore inscrit ?",
+        "para3": ""
+      },
+      "buttons": {
+        "button1": "Envoyer OTP",
+        "button2": "Renvoyer OTP",
+        "button3": "Générer OTP",
+        "button4": "Régénérer OTP",
+        "button5": "Mot de passe oublié",
+        "button6": "Suivre l'état"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "S'il vous plait, vérifiez votre connexion internet"
+        },
+        "infoMessages": {
+          "message1": "Vous pouvez vous reconnecter à votre application en utilisant votre adresse e-mail et OTP, qui seront envoyés à votre adresse e-mail enregistrée",
+          "message2": "Vous avez dépassé le nombre maximal de tentatives d'OTP. Veuillez attendre les 30 prochaines minutes et réessayer."
+        },
+        "apiErrorMessages": {
+          "message1": "Vous n'êtes pas inscrit. Cliquez s'il vous plait ",
+          "message2": "S'inscrire",
+          "message3": "pour enregistrer cette adresse e-mail",
+          "message4": "Veuillez entrer un OTP envoyé sur votre identifiant de messagerie enregistré",
+          "message5": "Vous n'êtes pas inscrit. Veuillez cliquer sur S'inscrire pour enregistrer cette adresse e-mail",
+          "message6": "OTP/Mot de passe invalide"
+        }
+      }
+    },
+    "onBoarding": {
+      "headerLabel": {
+        "label1": "Inscription et démarrage de l'application",
+        "label2": "Détails du candidat secondaire",
+        "label3": "Détails supplémentaires sur le candidat"
+      },
+      "formLabel": {
+        "label1": "Adresse e-mail",
+        "label2": "Numéro de portable",
+        "label3": "Candidat principal",
+        "label4": "Candidat secondaire",
+        "label5": "Prénom",
+        "label6": "Nom de famille",
+        "label7": "OTP"
+      },
+      "pageDetails": {
+        "para1": "Aidez-nous à vous guider dans le processus de demande de visa qui vous convient !",
+        "para2": "En cliquant sur inscription, vous acceptez les conditions de VFS Global <a class='c-brand-orange text-decoration-underline' href='{{href}}/terms-and-conditions?language={{langCode}}' target='_blank'>Termes et conditions</a>, <a class='c-brand-orange text-decoration-underline' href='{{href}}/privacy-policy?language={{langCode}}' target='_blank'>Politique de confidentialité</a> et <a class='c-brand-orange text-decoration-underline' href='{{href}}/cookie-policy?language={{langCode}}' target='_blank'>Politique relative aux cookies</a>",
+        "para3": "Vous avez déjà un compte?"
+      },
+      "buttons": {
+        "button1": "Envoyer OTP",
+        "button2": "Renvoyer OTP",
+        "button3": "Générer OTP",
+        "button4": "Régénérer OTP"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "l'email existe déjà",
+          "message2": "L'utilisateur existe déjà"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {
+          "message1": "L'utilisateur existe déjà. Veuillez vous connecter via votre identifiant de messagerie enregistré",
+          "message2": "Vous pouvez vous connecter à votre application à tout moment à l'avenir via un OTP qui sera envoyé sur votre identifiant de messagerie enregistré"
+        }
+      }
+    },
+    "trackApplication": {
+      "headerLabel": {
+        "label1": "Demande de suivi",
+        "label2": "Détails de la demande",
+        "label3": "Système de suivi EVisa de Guinée équatoriale"
+      },
+      "formLabel": {
+        "label1": "Numéro de référence Web",
+        "label2": "numéro de commande",
+        "label3": "Identifiant du groupe",
+        "label4": "Catégorie de visa",
+        "label5": "Type de visa",
+        "label6": "Statut",
+        "label7": "Numéro de passeport",
+        "label8": "Date de naissance",
+        "label9": "Nom du demandeur",
+        "label10": "Date de délivrance du visa",
+        "label11": "Numéro de visa",
+        "label12": "Date d’expiration du visa",
+        "label13": "Nombre d’entrées",
+        "label14": "Date d’entrée",
+        "label15": "Date de sortie"
+      },
+      "pageDetails": {
+        "para1": "Veuillez entrer les détails ci-dessous pour suivre votre candidature.",
+        "para2": "Pour consulter votre candidature"
+      },
+      "buttons": {
+        "button1": "Nous faire parvenir",
+        "button2": "Suivre une autre application"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "patternMessages": {
+          "webrefno": "Veuillez saisir un numéro de référence de commande valide"
+        }
+      }
+    },
+    "eligibilityCriteria": {
+      "headerLabel": {
+        "label1": "Critères d'éligibilité"
+      },
+      "formLabel": {
+        "label1": "Nationalité actuelle",
+        "label2": "Type de Visa",
+        "label3": "Motif du voyage",
+        "label4": "ID de résidence",
+        "label5": "ID de catégorie de visa",
+        "label6": "Avez-vous d’autres visas qui vous ont été délivrés au cours des 3 derniers mois?"
+      },
+      "pageDetails": {
+        "para1": "",
+        "para2": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+        }
+      }
+    },
+    "documentUpload": {
+      "headerLabel": {
+        "label1": "Télécharger un document",
+        "label2": "Supprimer le document",
+        "label3": "Remplacer le document",
+        "label4": "Aperçu",
+        "label5": "Aperçu du document"
+      },
+      "formLabel": {
+        "label1": "Passeport Bio Page",
+        "label2": "Couverture de passeport",
+        "label3": "Photo",
+        "label4": "Vol d'arrivée",
+        "label5": "Vol de départ",
+        "label6": "Hébergement",
+        "label7": "Copier les informations de"
+      },
+      "pageDetails": {
+        "para1": "Veuillez télécharger les documents requis",
+        "para2": "{{fileTypes}} fichiers jusqu'à {{allowedMaxFileSize}} MB",
+        "para3": "Fichiers PDF jusqu'à {{filesize}} MB",
+        "para4": "Si vos billets d'arrivée et de départ se trouvent dans le même fichier PDF, veuillez cocher la case.",
+        "para5": "Cliquez pour voir le fichier exemple",
+        "para6": "Voulez-vous vraiment supprimer le document?",
+        "para7": "Voulez-vous vraiment remplacer le document?",
+        "para8": "Êtes-vous sûr de vouloir télécharger un document de départ différent",
+        "para9": "Êtes-vous sûr de vouloir télécharger un document d'arrivée différent",
+        "para10": "<span>j'ai lu le </span><span class=''c-brand-orange text-decoration-underline cursor-pointer''>des instructions</span> propre à chacun\n       type de demande."
+      },
+      "buttons": {
+        "button1": "Choisir le fichier",
+        "button2": "Remplacer le fichier",
+        "button3": "Ajouter plus de fichiers"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": "Document téléchargé avec succès."
+        },
+        "errorMessages": {
+          "message1": "Veuillez sélectionner le document de {{fileTypes}} type et de taille jusqu'à {{allowedMaxFileSize}} MB",
+          "message2": "Veuillez choisir un seul fichier.",
+          "message3": "Document déjà téléchargé. Veuillez d'abord supprimer le document existant.",
+          "message4": "Nom de fichier non valide",
+          "message5": "Veuillez télécharger le document avant de continuer",
+          "message6": "Veuillez sélectionner un seul document à télécharger"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {
+          "message1": "Impossible de traiter le document"
+        }
+      }
+    },
+    "passportDetails": {
+      "headerLabel": {
+        "label1": "Détails du passeport"
+      },
+      "formLabel": {
+        "label1": "Nom (Nom de famille)",
+        "label2": "Nom à la naissance (Ancien nom de famille)",
+        "label3": "Prénom",
+        "label4": "Date de naissance",
+        "label5": "Lieu de naissance",
+        "label6": "Nationalité de naissance (si différente)",
+        "label7": "Sexe",
+        "label8": "Statut matrimonial",
+        "label9": "Nom complet du père",
+        "label10": "Nom complet de la mère",
+        "label11": "Nom du conjoint",
+        "label12": "Nom de jeune fille de l'épouse (si applicable)",
+        "label13": "Prénom de l'époux/se",
+        "label14": "Date de naissance de l'époux/se",
+        "label15": "Lieu de naissance de l'époux/se",
+        "label16": "Adresse du domicile du demandeur",
+        "label17": "Type de document de voyage",
+        "label18": "Numéro de passeport",
+        "label19": "Pays de naissance",
+        "label20":"Date de délivrance",
+        "label21":"Date d'expiration",
+        "label22":"Délivré par",
+        "label23": "État civil Autres",
+        "label24": "Document de voyage Autres"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "Veuillez entrer la date d'expiration du passeport valide"
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "travelDetails": {
+      "headerLabel": {
+        "label1": "Détails du vol"
+      },
+      "formLabel": {
+        "label1": "Date d’arrivée en Guinée équatoriale",
+        "label2": "Date de départ de Guinée équatoriale",
+        "label3": "Frontières de la première entrée",
+        "label4": "Port d’entrée"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "La date de départ ne peut pas être supérieure à 15 jours à compter de la date d'arrivée",
+          "message2": "La date de départ doit être postérieure à la date d'arrivée et ne peut pas être supérieure à 90 jours à compter de la date d'arrivée",
+          "message3": "La date de départ doit être la date actuelle ou après la date actuelle",
+          "message4": "La date d'arrivée doit être 30 jours avant la date d'expiration du passeport",
+          "message5": "La date d'entrée ne peut pas être antérieure à la date de délivrance du visa",
+          "message6": "Vous pouvez demander un visa si vous voyagez dans les 30 jours",
+          "message7": "La durée du séjour ne peut pas être nulle",
+          "message8": "Veuillez sélectionner une date valide",
+          "message9": "La date d'arrivée doit être identique ou antérieure à la date de départ",
+          "message10": "La date d'entrée doit être 6 mois avant la date d'expiration du passeport et jusqu'à 1 an à compter de la date actuelle",
+          "message11": "La durée maximale du séjour peut être supérieure à 30 jours"
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "reviewAndPayment": {
+      "headerLabel": {
+        "label1": "Examen et paiement",
+        "label2": "Tous les services disponibles",
+        "label3": "Résumé de la demande",
+        "label4": "Services complémentaires",
+        "label5": "Vos prestations",
+        "label6": "Termes et conditions",
+        "label7": ""
+      },
+      "formLabel": {
+        "label1": "Prestations de service",
+        "label2": "Coût unitaire",
+        "label3": "Total",
+        "label4": "Coût total",
+        "label5": "Service de visa express",
+        "label6": "Service SMS",
+        "label7": "Demandeur-",
+        "label8": "Examiner ma candidature",
+        "label10": "Frais de service VFS",
+        "label11": "Services complémentaires",
+        "label12": "Total",
+        "label13": "No de passeport:",
+        "label14": "Date de départ",
+        "label15": "Service de visa express",
+        "label16": "Détails du SVA",
+        "label17": "par personne",
+        "label18": "Service SMS",
+        "label19": "THB",
+        "label20": "Date d'arrivée",
+        "label21": "Y compris"
+      },
+      "pageDetails": {
+        "para1": "Le service fournit une décision de visa plus rapide - Approbation du visa dans les 24 heures",
+        "para2": "Le service informera les utilisateurs de l'état de leur demande de visa",
+        "para3": "Le détail des prestations..",
+        "para4": "Il a déjà été ajouté pour vous ; Si vous souhaitez le supprimer, veuillez le modifier dans la section Résumé de l'application",
+        "para5": "Veuillez noter que vous devez l'ajouter pour tous les candidats de votre groupe",
+        "para14": "J'accepte le",
+        "para15": "\"Je suis conscient et j'accepte ce qui suit : toutes les données personnelles me concernant qui apparaissent sur ce formulaire de demande de visa seront fournies aux autorités compétentes en Guinée équatoriale et traitées par ces autorités, si nécessaire, aux fins d'une décision sur Ma demande de visa Je déclare qu'à ma connaissance, toutes les informations fournies par moi sont correctes et complètes. Je suis conscient que toute fausse déclaration entraînera le rejet de ma demande ou l'annulation d'un visa déjà accordé et pourra également m'exposer à des poursuites en vertu de la loi de l'État équato-guinéen qui traite la demande. Je m'engage à quitter le territoire de la Guinée équatoriale à l'expiration du visa, s'il m'est accordé. J'ai été informé que la possession d'un visa n'est qu'une des conditions préalables à l'entrée sur le territoire de la Guinée équatoriale. Le simple fait qu'un visa m'ait été accordé ne signifie pas que j'aurai droit à une indemnisation si je ne respecte pas les dispositions pertinentes des lois de la Guinée équatoriale. Les conditions d'entrée seront à nouveau vérifiées à l'entrée sur le territoire de la Guinée équatoriale\"",
+        "para16": "Je suis d'accord",
+        "para17": "Veuillez remplir les informations obligatoires pour tous les candidats",
+        "para18": "Je confirme que toutes les informations fournies sur la demande de visa ont été vérifiées par moi et sont correctes.",
+        "para19": "Conformément à la loi 1/2016 sur la protection des données personnelles et à la loi 2/2016 sur la conservation des données dans les communications électroniques et les réseaux de communication, les droits et libertés des personnes, notamment en ce qui concerne le traitement des données personnelles fournies ."
+      },
+      "buttons": {
+        "button1": "Remove",
+        "button2": "Ajouter",
+        "button3": "Suivant",
+        "button4": "Accepter",
+        "button5": "Lire la suite",
+        "button6": "Continuer vers Paiement",
+        "button7": "Modifier les services"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "Veuillez télécharger tous les documents et cliquer sur le bouton 'Enregistrer et continuer'"
+        },
+        "infoMessages": {
+          "message1": "Ceci comprend",
+          "message2": "Visa Express",
+          "message3": "&",
+          "message4": "Service SMS",
+          "message5": "Cela comprend les taxes de",
+          "message6": "Comprend le service de visa express",
+          "message7": "Inclut le service SMS",
+          "message8": "Inclut le service Visa express et SMS"
+        },
+        "apiErrorMessages": {
+          "message1": "L'heure limite pour le visa du jour même est terminée. Veuillez sélectionner Next Day Visa ou Regular Visa",
+          "message2": "La date d'entrée ne peut pas être antérieure à la date de délivrance du visa"
+        }
+      }
+    },
+    "additionalDetails": {
+      "headerLabel": {
+        "label1": "Informations complémentaires"
+      },
+      "formLabel": {
+        "label1": "Numéro de téléphone",
+        "label2": "Lieu de la demande",
+        "label3": "Si vous résidez dans un pays autre que votre pays d’origine, avez-vous la permission de retourner dans ce pays?",
+        "label4": "Numéro de permis de résidence",
+        "label5": "Destination finale en Guinée équatoriale",
+        "label6": "Visa pour",
+        "label7": "Nombre d’entrées demandées",
+        "label8": "Durée du séjour",
+        "label9": "Autres visas (délivrés au cours des deux dernières années) et leur validité",
+        "label10": "Dans le cas du transit, avez-vous un permis d’entrée pour le pays de destination finale?",
+        "label11": "Séjour précédent en Guinée équatoriale",
+        "label12": "Nom de l’hôte ou de l’entreprise hôte en Guinée équatoriale et la personne contact dans l’entreprise hôte. Si non applicable, indiquez le nom de l’hôtel ou votre adresse temporaire en Guinée équatoriale.",
+        "label13": "Qui paie vos frais de voyage et vos frais de subsistance pendant votre séjour",
+        "label14": "Indiquez qui, comment et présenter la documentation correspondante",
+        "label15":"Moyens de subsistance pendant votre séjour",
+        "label16":"Informations personnelles du citoyen équato-guinéen ou du résident légal dont vous dépendez",
+        "label17":"Nom",
+        "label18":"Prénom",
+        "label19":"Date de naissance",
+        "label20":"Nationalité",
+        "label21":"Numéro de passeport",
+        "label22":"Liens avec la ou les personnes hôtes",
+        "label23":"Numéro de téléphone",
+        "label24":"Veuillez fournir des précisions",
+        "label25": "Autres moyens de soutien",
+        "label26": "Nom du pays du permis d'entrée",
+        "label27": "Validité à partir de",
+        "label28": "Validité jusqu'à",
+        "label29": "Visa valable du",
+        "label30": "Visa valable jusqu'au",
+        "label31": "Autre pays de visa 1",
+        "label32": "Autre destination finale",
+        "label33": "Autre pays de visa 2",
+        "label34": "Autre pays de visa 3",
+        "label35": "Autre pays de visa 4",
+        "label36": "Autre pays de visa 5",
+        "label37": "Veuillez sélectionner le montant en espèces (en USD) que vous transporterez (Max 6000 $)",
+        "label38": "Nom de la personne-ressource en cas d’urgence 1",
+        "label39": "Numéro de téléphone d’urgence 1",
+        "label40": "Nom de la personne-ressource d’urgence 2",
+        "label41": "Numéro de téléphone d’urgence 2",
+        "label42": "Compte de médias sociaux dans",
+        "label43": "ID de compte de médias sociaux"
+      },
+      "pageDetails": {
+      },
+      "buttons": {
+        "button1": "Ajouter un candidat",
+        "button2": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {
+        }
+      }
+    },
+    "reviewDetails": {
+      "headerLabel": {
+        "label1": "Résumé du candidat",
+        "label2": "Détails du contact"
+      },
+      "formLabel": {
+        "label1": ""
+      },
+      "pageDetails": {
+        "para1": "",
+        "para2": ""
+      },
+      "buttons": {
+        "button1": "Éditer",
+        "button2": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "dashboard": {
+      "headerLabel": {
+        "label1": "Bienvenue dans votre panneau de contrôle électronique des visas pour la République de Guinée équatoriale",
+        "label2": "Candidature(s) en cours",
+        "label3": "Candidature(s) active(s)",
+        "label4": "Demande(s) précédente(s)",
+        "label5": "Supprimer le candidat"
+      },
+      "formLabel": {
+        "label1": "En cours",
+        "label2": "Numéro de réference",
+        "label3": "Candidats",
+        "label5": "{{findStatusIndex}} de {{totalModules}} étapes terminées",
+        "label6": "Demandeur-",
+        "label7": "Numéro de réservation",
+        "label8": "Identifiant du groupe de candidats",
+        "label9": "Réf Web Non"
+      },
+      "pageDetails": {
+        "para1": "Compléter",
+        "para2": "Approuvé par l'EVOA",
+        "para3": "Document en attente",
+        "para5": "Paiement en attente",
+        "para6": "Voulez-vous vraiment supprimer ce candidat?",
+        "para7": "Télécharger le reçu de paiement",
+        "para8": "Télécharger le visa électronique",
+        "para9": "Voulez-vous commencer une nouvelle réservation?",
+        "para10": "Télécharger les documents",
+        "para11": "Télécharger VAF",
+        "para12": "Veuillez confirmer que tous les détails sont conformes aux informations partagées par vous",
+        "para13": "Etes-vous sûr que vous voulez supprimer"
+      },
+      "buttons": {
+        "button1": "Effacer",
+        "button2": "Commencer une nouvelle demande"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": "Aucune application trouvée."
+        }
+      }
+    },
+    "paymentConfirmation": {
+      "headerLabel": {
+        "label1": ""
+      },
+      "formLabel": {
+        "label1": "Détails de paiement",
+        "label2": "Numéro de demande de visa électronique :",
+        "label3": "Identifiant de transaction:",
+        "label4": "Montant total de la transaction : "
+      },
+      "pageDetails": {
+        "para1": "Votre paiement a réussi",
+        "para2": "Merci d'avoir terminé le processus de demande de visa électronique. Vous recevrez sous peu un e-mail de confirmation",
+        "para3": "Nous vous enverrons par e-mail les résultats de votre candidature dans les prochains jours. Vous pouvez également vérifier l'état de la demande à tout moment",
+        "para4": "ici",
+        "para5": "Si vous avez des questions ou des préoccupations, veuillez",
+        "para6": " Nous contacter.",
+        "para7": "S'il vous plaît à",
+        "para8": "proche",
+        "para9": "Cliquez ici",
+        "para19": "donnez nous votre avis",
+        "para20": "Si vous avez des questions ou des préoccupations, veuillez<a class='c-brand-orange text-decoration-underline' href='{{href}}/contact-us' target='_self'>Nous contacter</a>"
+      },
+      "buttons": {
+        "button1": "Veuillez réessayer",
+        "button2": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": "Nous avons le regret de vous informer que votre transaction de paiement en ligne n'a pas pu être complétée avec succès."
+        }
+      }
+    },
+    "paymentGateway": {
+      "headerLabel": {
+        "label1": "Adresse de facturation",
+        "label2": "Paiement"
+      },
+      "formLabel": {
+        "label1": "Numéro de contact",
+        "label2": "Adresse e-mail",
+        "label3": "Adresse de la rue",
+        "label4": "De campagne",
+        "label5": "Code postal/NIP",
+        "label6": "État",
+        "label7": "Ville / Village"
+      },
+      "tabLabel": {
+        "label1": "Carte de crédit / débit",
+        "label2": "Carte de débit",
+        "label3": "Services bancaires sur Internet",
+        "label4": "Portefeuilles"
+      },
+      "tabFormLabel": {
+        "label1": "Numéro de carte",
+        "label2": "Entrez le numéro de carte",
+        "label3": "Expiration de la carte",
+        "label4": "MM",
+        "label5": "AA",
+        "label6": "Numéro CVV",
+        "label7": "Trois derniers chiffres derrière la carte",
+        "label8": "Nom du titulaire de la carte",
+        "label9": "Entrez le nom sur la carte"
+      },
+      "messages": {
+        "errorMessages": {
+          "message1": "S'il vous plaît entrez un numéro de carte valide",
+          "message2": "Veuillez entrer une date d'expiration valide",
+          "message3": "Veuillez entrer un code cvv valide"
+        }
+      }
+    },
+    "commonSections": {
+      "headerLabel": {
+        "label1": "Votre session est sur le point d'expirer!",
+        "label2": "Confirmation"
+      },
+      "formLabel": {
+        "label1": "Sélectionner",
+        "label2": "Entrez la valeur",
+        "label3": "JJ/MM/AAAA",
+        "label4": "Sélectionnez lecode pays"
+      },
+      "placeHolder": {
+        "label1": "entrez votre prénom",
+        "label2": "Entrer le nom de famille",
+        "label3": "Entrez l'identifiant de messagerie",
+        "label4": "+91",
+        "label5": "Numéro de portable",
+        "label6": "Nationalité",
+        "label7": "Pays de résidence",
+        "label8": "Pays de candidature",
+        "label9": "Catégorie de visa",
+        "label10": "Type de visa",
+        "label11": "Échantillon de passeport",
+        "label12": "Entrez le prénom",
+        "label13": "Entrez le nom de famille",
+        "label14": "Le genre",
+        "label15": "Date de naissance",
+        "label16": "Pays de naissance",
+        "label17": "Nationalité à la naissance",
+        "label18": "Nationalité",
+        "label19": "Type de passeport",
+        "label20": "Entrez le numéro de passeport",
+        "label21": "Date d'expiration du passeport",
+        "label22": "Autorité de délivrance",
+        "label23": "Entrez l'adresse permanente",
+        "label24": "Date d'entrée proposée",
+        "label25": "Entrez la durée de séjour proposée (en jours)",
+        "label26": "Entrez l'adresse temporaire proposée",
+        "label27": "Entrez l'organisation d'hébergement ou l'individu à Dubaï",
+        "label28": "Entrez le nom de l'organisation d'accueil",
+        "label29": "Entrez l'adresse de l'organisation d'accueil/de la personne",
+        "label30": "Entrez l'hébergeur (Nom complet)",
+        "label31": "Entrer la relation avec le demandeur",
+        "label32": "Objet de l'entrée",
+        "label33": "As tu déjà visité",
+        "label34": "Entrez le nom et l'adresse de l'employeur",
+        "label35": "Religion",
+        "label38": "Entrez l'occupation/profession actuelle",
+        "label39": "Entrez OTP",
+        "label40": "Entrez le numéro de référence Web",
+        "label41": "Code Postal"
+      },
+      "pageDetails": {
+        "para1": "Votre session expire bientôt.",
+        "para2": "Etes-vous sûr que vous voulez supprimer?",
+        "para3": "Oops! Page non trouvée",
+        "para4": "Copier les informations de {{applicantName}}",
+        "para5": "Veuillez remplir tous les champs en anglais uniquement"
+      },
+      "buttons": {
+        "button1": "Rester connecté",
+        "button2": "Déconnexion",
+        "button3": "Annuler",
+        "button4": "Confirmer",
+        "button5": "Connexion",
+        "button6": "Se connecter",
+        "button7": "S’inscrire",
+        "button8": "Retour",
+        "button9": "Sauvegarder et continuer",
+        "button10": "Sauvegardez et continuez plus tard",
+        "button11": "Enregistrer et ajouter un candidat",
+        "button12": "Enregistrer comme brouillon",
+        "button13": "Enregistrer la candidature comme brouillon",
+        "button14": "Oui",
+        "button15": "Non",
+        "button16": "Sauver",
+        "button17": "Vue",
+        "button18": "Remplacer",
+        "button19": "Continuer",
+        "button20": "Aperçu",
+        "button21": "Appliquer maintenant",
+        "button22": "Procéder au paiement",
+        "button23": "Veuillez réessayer",
+        "button24": "D'accord",
+        "button25": "Cliquez ici pour télécharger les documents en attente",
+        "button27": "Let's get started",
+        "button28": "Commençons"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": "Application enregistrée avec succès en tant que brouillon"
+        },
+        "errorMessages": {
+          "message1": "La date de délivrance du passeport doit être inférieure à la date d'expiration du passeport",
+          "message2": "L'e-Visa peut être appliqué pour un séjour jusqu'à 15 jours",
+          "message3": "L'heure de départ doit être postérieure à l'heure d'arrivée",
+          "message4": "Please complete mandatory details for all applicants",
+          "message5": "La longueur de l’OTP doit être de 6 chiffres",
+          "message6": "OTP doit être un nombre",
+          "message7": "La date d’arrivée et l’heure de tous les candidats doivent être égales ou supérieures à la date actuelle.",
+          "message8": "L’heure d’arrivée doit être égale ou postérieure à l’heure actuelle",
+          "message9": "La date d'expiration du passeport doit être un mois après la date d'arrivée",
+          "message10": "La date de naissance doit être antérieure à la date actuelle",
+          "message11": "La date de délivrance du passeport doit être après la date de naissance et avant la date actuelle",
+          "message12": "La date de naissance doit être antérieure à la date de délivrance du passeport",
+          "message13": "L'âge mineur ne peut pas être supérieur à 18 ans",
+          "message14": "La date d’expiration du passeport doit être postérieure à la date de délivrance du passeport",
+          "message15": "La date d’expiration du passeport doit être au moins 6 mois après la date actuelle.",
+          "message16": "La date de délivrance du passeport doit être antérieure à la date actuelle",
+          "message17": "La date de naissance doit être antérieure à la date actuelle",
+          "message18": "Veuillez corriger les informations",
+          "message19": "Entrez une date de naissance valide",
+          "message20": "Veuillez saisir une date d'entrée proposée valide",
+          "message21": "Veuillez entrer une date d’expiration valide du passeport",
+          "message22": "La date d'expiration du passeport doit être de 6 mois après la date de sortie possible",
+          "message23": "Veuillez entrer une date valide au-dessus de 18 ans",
+          "message24": "Veuillez saisir un nom de famille valide",
+          "message25": "Veuillez entrer un lieu de naissance valide",
+          "message26": "Veuillez saisir le nom d’un père valide",
+          "message27": "Veuillez entrer le nom d’une mère validee",
+          "message28": "Veuillez entrer le nom d’un conjoint valide",
+          "message29": "Veuillez entrer un nom de jeune fille valide du conjoint",
+          "message30": "Veuillez entrer le prénom valide du conjoint",
+          "message31": "Veuillez entrer la date de naissance d’un conjoint valide",
+          "message32": "Veuillez entrer le lieu de naissance valide d’un conjoint",
+          "message33": "Veuillez saisir une adresse valide",
+          "message34": "Veuillez saisir un",
+          "message35": "Veuillez saisir une profession valide",
+          "message36": "Veuillez entrer un nom d’employeur valide",
+          "message37": "Veuillez entrer une adresse d’employeur valide",
+          "message38": "Veuillez entrer un numéro de permis valide",
+          "message39": "Veuillez entrer une raison valide",
+          "message40": "Veuillez entrer un nom de personne à contacter en cas d’urgence valide – 1",	
+          "message41": "Veuillez entrer un numéro de téléphone d’urgence valide 1",	
+          "message42": "Veuillez entrer un nom de contact d’urgence valide - 2",	
+          "message43": "Veuillez entrer un numéro de téléphone d’urgence valide 2"
+        },
+        "infoMessages": {
+          "message1": "",
+          "message2": "Veuillez cliquer sur Enregistrer et continuer pour enregistrer les informations"
+        },
+        "patternMessages": {
+          "message1": "Veuillez saisir un identifiant de messagerie valide",
+          "message2": "Veuillez saisir une adresse personnelle valide",
+          "message3": "Veuillez entrer un état ou une ville valide",
+          "message4": "Veuillez saisir un prénom valide",
+          "message5": "Veuillez saisir un nom et une adresse valides",
+          "message6": "Veuillez saisir un lieu de naissance valide",
+          "message7": "Veuillez saisir un numéro de mobile valide",
+          "message8": "Veuillez entrer un nom de mère valide",
+          "message9": "Veuillez saisir un ancien prénom valide",
+          "message10": "Veuillez saisir un deuxième prénom valide",
+          "message11": "Veuillez saisir un lieu de naissance valide",
+          "message12": "Veuillez saisir un nom de famille valide",
+          "message13": "Veuillez saisir un ancien nom de famille valide",
+          "message14": "Veuillez saisir un lieu d'émission valide",
+          "message15": "Veuillez entrer ou sélectionner une date d'émission de passeport valide",
+          "message16": "Veuillez saisir ou sélectionner une date d'expiration du passeport valide",
+          "message17": "Veuillez entrer un numéro de passeport valide",
+          "message18": "Veuillez entrer une formation valide",
+          "message19": "Veuillez entrer une prochaine ville valide",
+          "message20": "Veuillez entrer une donnée valide",
+          "message21": "Veuillez saisir un code PIN valide",
+          "message22": "La valeur saisie peut contenir jusqu'à 30 caractères",
+          "message23": "La valeur saisie doit comporter plus d'un caractère",
+          "message24": "La valeur saisie peut contenir jusqu'à 50 caractères",
+          "message25": "La valeur saisie peut contenir jusqu'à 12 chiffres",
+          "message26": "La valeur saisie doit comporter plus de 4 caractères",
+          "message27": "La valeur saisie doit comporter plus de 7 caractères",
+          "message28": "Seules les valeurs numériques sont autorisées",
+          "message29": "Veuillez saisir un lieu de délivrance du passeport valide",
+          "message30": "La valeur saisie peut comporter au maximum 9 caractères",
+          "message31": "La valeur saisie peut contenir jusqu'à 12 chiffres",
+          "message32": "La valeur saisie doit comporter plus de 7 caractères",
+          "message33": "S'il vous plait entrez un numéro de téléphone valide",
+          "message34": "Veuillez saisir une adresse valide",
+          "message35": "Veuillez saisir une adresse temporaire proposée valide à Dubaï",
+          "message36": "Veuillez entrer une adresse valide de l'organisation d'accueil/de l'individu",
+          "message37": "Merci d'entrer un nom valide",
+          "message38": "Veuillez saisir un nom d'organisation d'accueil valide",
+          "message39": "Veuillez entrer une relation valide",
+          "message40": "Veuillez saisir une durée de séjour valide",
+          "message41": "Veuillez saisir une occupation/profession actuelle valide",
+          "message42": "Veuillez entrer un code de pays valide",
+          "message43": "Veuillez saisir un pays valide",
+          "message44": "Veuillez saisir un état valide",
+          "message45": "Veuillez saisir une ville valide",
+          "message46": "Veuillez entrer un OTP valide",
+          "message47": "Veuillez entrer un nom de père valide",
+          "message48": "Veuillez saisir un nom d'époux valide",
+          "message49": "Veuillez saisir un état civil valide",
+          "message50": "Veuillez entrer un document de voyage valide",
+          "message51": "Veuillez saisir un numéro d'appartement/villa valide.",
+          "message52": "Veuillez saisir un étage valide",
+          "message53": "Veuillez entrer un bâtiment/villa valide",
+          "message54": "Veuillez saisir une adresse postale valide",
+          "message55": "SVP, saisir le nom d'une ville qui existe",
+          "message56": "La valeur saisie peut contenir jusqu'à 100 caractères",
+          "message57": "Veuillez entrer un prénom valide",
+          "message58": "Veuillez saisir un nom de jeune fille valide",
+          "message59": "Veuillez saisir une date de naissance valide pour votre conjoint",
+          "message60": "Veuillez entrer un nom d'employeur valide",
+          "message61": "Veuillez entrer une adresse d'employeur valide",
+          "message62": "Veuillez entrer un moyen de soutien valide",
+          "message63": "Veuillez sélectionner le code du pays",
+          "message64": "Veuillez entrer un numéro de téléphone valide",
+          "message65": "Veuillez entrer des détails valides"
+        },
+        "requiredMessages": {
+          "message1": "Le champ obligatoire ne peut pas être laissé vide",
+          "message2": "Veuillez sélectionner Nationalité",
+          "message3": "Please select country of application",
+          "message4": "Veuillez sélectionner le pays de résidence",
+          "message5": "Veuillez sélectionner le but de la visite",
+          "message6": "Veuillez sélectionner la profession",
+          "message7": "Veuillez sélectionner le revenu annuel",
+          "message8": "Veuillez sélectionner le sexe",
+          "message9": "Veuillez sélectionner la date de naissance",
+          "message10": "Veuillez sélectionner une date de délivrance de passeport valide",
+          "message11": "Veuillez sélectionner la date d’expiration valide du passeport",
+          "message12": "Veuillez remplir tous les détails obligatoires pour continuer"
+        },
+        "apiErrorMessages": {
+          "message1": "Oups! un problème s’est produit, veuillez réessayer ou contacter l’administrateur.",
+          "message2": "Le compte a été verrouillé. Un e-mail a été envoyé à votre identifiant e-mail enregistré",
+          "message3": "Votre compte a été activé. Veuillez vous connecter",
+          "message4": "Compte déjà activé"
+        }
+      }
+    },
+    "employerDetails": {
+      "headerLabel": {
+        "label1": "Informations sur l'employeur"
+      },
+      "formLabel": {
+        "label1": "Occupation actuelle",
+        "label2": "Nom de l'employeur",
+        "label3": "Adresse de l’employeur OU pour les étudiants nom et adresse de l’établissement scolaire",
+        "label4": "Numéro de téléphone de l'employeur",
+        "label5": "Code postal",
+        "label6": "Courriel des employeurs"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "accommodationDetails": {
+       "headerLabel": {
+            "label1": "Informations sur l'employeur"
+        },
+        "formLabel": {
+            "label1": "Occupation actuelle",
+            "label2": "Nom de l'employeur",
+            "label3": "Adresse de l’employeur OU pour les étudiants nom et adresse de l’établissement scolaire",
+            "label4": "Numéro de téléphone de l'employeur"
+       },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "additionalDocument": {
+      "messages": {
+        "errorMessages": {
+          "message1": "Veuillez télécharger les documents en attente demandés comme indiqué dans l'e-mail qui vous a été envoyé"
+        }
+      }
+    }
+  }
+  

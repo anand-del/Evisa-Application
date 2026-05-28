@@ -1,0 +1,318 @@
+version: "3.2"
+
+services:
+
+  api:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-api
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.gateway
+      PORT: 3000
+    depends_on:
+      - nats
+      - redis
+    labels:
+      - "traefik.enable=true"
+      - "traefik.backend=api"
+      - "traefik.port=3000"
+      - "traefik.frontend.entryPoints=http"
+      - "traefik.frontend.rule=PathPrefix:/"
+    networks:
+      - internal
+
+  accommodationService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-accommodationService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.accommodation
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+  
+  additionalDetailsService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-additionalDetailsService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.additionalDetails
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal    
+
+  applicantDetailsService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-applicantDetailsService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.applicantDetails
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal    
+
+  applicationService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-applicationService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.application
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal    
+
+  authService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-authService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.auth
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal    
+
+  dashboardService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-dashboardService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.dashboard
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal    
+
+  documentService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-documentService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.document
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal        
+
+  evisaService:
+    build:
+      context: .
+    image: Online
+    container_name: Online-evisaService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.evisa
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal 
+
+  evoaService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-evoaService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.evoa
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal        
+  
+  extractionService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-extractionService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.extraction
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal            
+
+  masterService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-masterService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.master
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal                
+
+  notificationService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-notificationService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.notification
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal                
+
+  passportService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-passportService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.passport
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal               
+
+  paymentService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-paymentService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.payment
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  travelService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-travelService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.travel
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  validationService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.6-dev
+    container_name: Online-validationService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.validation
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+nats:
+    image: nats
+    labels:
+      - "traefik.enable=false"
+    networks:
+      - internal
+
+  redis:
+    image: redis:alpine
+    labels:
+      - "traefik.enable=false"
+    networks:
+      - internal
+
+  traefik:
+    image: traefik:1.7
+    container_name: traefik
+    command:
+      - "--api"
+      - "--docker"
+      - "--docker.watch"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.backend=traefik"
+      - "traefik.port=8080"
+    ports:
+      - 3000:80
+      - 3001:8080
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /dev/null:/traefik.toml
+    networks:
+      - internal
+      - default
+
+networks:
+  internal:

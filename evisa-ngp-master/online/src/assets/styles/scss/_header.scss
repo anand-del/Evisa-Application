@@ -1,0 +1,365 @@
+@import "prefix/dmv";
+
+/* header-main */
+$logo-name: "header-logo.png";
+
+.header-main {
+    .navbar {
+        padding: 10px 0px;
+        @include box-shadow(0px 0px 3px rgba(204, 204, 204, 0.5490196078431373));
+
+        &-brand {
+            padding: 0px;
+            margin-right: 0px;
+            height: 40px;
+
+            @media ($min-sm) { 
+                height: 60px;
+            }
+
+            img {
+                position: relative;
+                top: 50%;
+                @include translateY(-50%);
+                width: 120px;
+
+                @media ($min-sm) {
+                    width: 180px;
+                }
+
+                &[src*='vnm/#{$logo-name}'] { //vietname
+                    width: 240px;
+
+                    @media ($min-sm) {
+                        width: 450px;
+                    }
+
+                    @media ($min-md) {
+                        width: 530px;
+                    }
+                }
+
+                &[src*='idn/#{$logo-name}'] { // indonesia
+                    width: 160px;
+
+                    @media ($min-sm) {
+                        width: 244px;
+                    }
+                }
+
+                &[src*='are/#{$logo-name}'] { // dubai
+                    width: 160px;
+
+                    @media ($min-sm) {
+                        width: 248px;
+                    }
+                }
+
+                &[src*='aze/#{$logo-name}'] { // azerbaijan
+                    width: 160px;
+                
+                    @media ($min-sm) {
+                        width: 250px;
+                    }
+                }
+
+                &[src*='zaf/#{$logo-name}'] { // south-africa
+                    width: 220px;
+                
+                    @media ($min-sm) {
+                        width: 230px;
+                    }
+                }
+
+                &[src*='thai/#{$logo-name}'] { // thai
+                    width: 180px;
+                
+                    @media ($min-sm) {
+                        width: 210px;
+                    }
+                }
+            }
+        }
+
+        &-toggler {
+            width: 30px;
+            min-height: 20px;
+            border: none;
+            background: no-repeat center;
+            @include focus-none;
+
+            &[aria-expanded='false'] {
+                background-image: url('#{$static-img}/hamburger-menu.png');
+            }
+
+            &[aria-expanded='true'] {
+                background-image: url('#{$static-img}/close-icon.png');
+            }
+        }
+
+        &-collapse {
+            @media ($max-xs) {
+                margin: 15px -15px 0px;
+                padding: 0px 15px;
+            }
+        }
+
+        .dropdown-item {
+            &:active {
+                color: inherit;
+                background-color: $brand-divider-line;
+            }
+        }
+    }
+
+    .email-length {
+        max-width: 275px;
+
+        @media ($min-md) {
+            max-width: 250px;
+        }
+    }
+
+    &+.main-container {
+        padding-top: 60px;
+
+        @media ($min-sm) {
+            padding-top: 80px;
+        }
+    }
+
+    &.logged-in {
+        &+.main-container {
+            padding-top: 115px;
+
+            @media ($min-sm) {
+                padding-top: 135px;
+            }
+
+            @media ($min-lg) {
+                padding-top: 150px;
+            }
+
+        }
+
+        &.add-user {
+            &+.main-container {
+                padding-top: 156px;
+
+                @media ($min-sm) {
+                    padding-top: 176px;
+                }
+
+                @media ($min-lg) {
+                    padding-top: 191px;
+                }
+
+                @media ($min-xl) {
+                    padding-top: 150px;
+                }
+            }
+        }
+    }
+}
+
+/* service-menu */
+.steps {
+    @include box-shadow(0px 1px 6px 0px rgba(204, 204, 204, 0.5490196078431373));
+
+    &-nav {
+        display: table;
+        width: 100%;
+
+        &>.nav {
+            &-item {
+                display: table-cell;
+                vertical-align: middle;
+
+                & .nav-link {
+                    position: relative;
+                    min-height: 55px;
+                    color: inherit;
+                    white-space: nowrap;
+
+                    @media ($min-lg) {
+                        padding: 15px 30px 10px 30px;
+                        line-height: 20px;
+                    }
+
+                    &:hover {
+                        background-color: transparent;
+                    }
+
+                    & .sr-num,
+                    & .check-mark {
+                        position: absolute;
+                        border: 1px solid rgba(98, 112, 124, 0.16);
+                        left: 50%;
+                        top: 50%;
+                        font-size: 14px;
+                        line-height: 26px;
+                        text-align: center;
+                        @include square(28px);
+                        @include border-radius(50%);
+                        @include translate(-50%, -50%);
+
+                        @media ($min-lg) {
+                            left: 0px;
+                            top: 12px;
+                            font-size: 12px;
+                            line-height: 24px;
+                            @include square(24px);
+                            @include translate(0, 0);
+                        }
+                    }
+
+                    & .check-mark {
+                        display: none;
+                    }
+
+                    & .name {
+                        display: inline-block;
+                        overflow: hidden;
+
+                        @media ($max-md) {
+                            display: none;
+                        }
+                    }
+
+                }
+
+                &.active {
+                    &>.nav-link {
+                        background-color: transparent;
+
+                        & .sr-num {
+                            border: 1px solid $brand-dark-bg;
+                            background-color: $brand-dark-bg;
+                            color: #fff;
+                        }
+
+                        &.active {
+                            & .sr-num {
+                                display: none;
+                            }
+
+                            & .check-mark {
+                                display: block;
+                                border: 1px solid $brand-green-bg;
+                                background-color: $brand-green-bg;
+                                font-size: 16px;
+                                color: #fff;
+                                z-index: 1;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* nav-add-user */
+.nav-add-user {
+    overflow: hidden;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    @include box-shadow(0 1px 6px 0 rgba(98, 112, 124, .16));
+
+    @media ($min-xl) {
+        position: absolute;
+        top: 178px;
+        left: 0px;
+        width: 14%;
+        max-height: calc(100vh - 252px);
+        overflow-y: auto;
+        background-color: #fff;
+        border: 1px solid $brand-divider-line;
+        border-left: none;
+        @include box-shadow(none);
+    }
+
+    &.nav {
+        @media ($min-xl) {
+            display: block;
+        }
+    }
+
+    .nav {
+        &-item {
+            position: relative;
+
+            @media ($max-lg) {
+                border-right: 1px solid $brand-divider-line;
+            }
+
+            &:last-child {
+                border-right: none;
+
+                .nav-link {
+                    @media ($min-xl) {
+                        border-bottom: none;
+                    }
+                }
+            }
+
+            & .fa-trash {
+                position: absolute;
+                top: 8px;
+                right: 8px;
+                font-size: 22px;
+                color: $brand-dark-bg;
+                cursor: pointer;
+
+                @media ($min-xl) {
+                    top: 16px;
+                }
+            }
+        }
+
+        &-link {
+            border-bottom: 3px solid transparent;
+            padding-right: 35px;
+            white-space: nowrap;
+            text-transform: capitalize;
+            cursor: pointer;
+            @include border-radius(0px);
+
+            @media ($min-xl) {
+                padding-top: 15px;
+                padding-bottom: 15px;
+                border-left: 4px solid transparent;
+                border-bottom: 1px solid $brand-divider-line;
+                text-align: left;
+                @include text-overflow;
+            }
+
+            &:hover {
+                border-bottom-color: $brand-divider-line;
+
+                @media ($min-xl) {
+                    border-left-color: $brand-divider-line;
+                }
+            }
+
+            &.active {
+
+                &,
+                &:hover {
+                    background-color: transparent;
+                    border-bottom-color: $brand-orange-text;
+                    color: $brand-orange-text;
+
+                    @media ($min-xl) {
+                        border-left-color: $brand-orange-text;
+                        border-bottom-color: $brand-divider-line;
+                    }
+                }
+            }
+
+            &.disabled {
+                color: $brand-divider-line;
+            }
+        }
+    }
+}

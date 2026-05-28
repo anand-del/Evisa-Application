@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&family=Open+Sans:wght@300;400&display=swap');
+
+:host::ng-deep .mat-form-field {
+    display: block;
+ }
+ .admiSlotwrap{ margin: 25px;}
+ .admiSlotwrap .container{ padding: 0; margin: 0;}
+ .admiSlotwrap .mainHeading{font-family: 'Open Sans', sans-serif; margin-bottom: 20px;}
+ mat-form-field.mat-form-field {
+    font-size: 16px; font-family: 'Open Sans', sans-serif; color: #000;
+  }
+.mat-form-field-appearance-outline .mat-form-field-infix {
+    padding: 2.5px 0 10px; font-size: 16px; font-family: 'Open Sans', sans-serif;
+}
+button.btn{ padding:5px 0; font-size: 16px; font-family: 'Open Sans', sans-serif; }
+.no-gutters>.col, .no-gutters>[class*=col-]{ width: 31%;}
+
+/**************** Mobile Responsive Css Start Here *************/
+
+@media screen and ( max-width:650px){
+    .mobileGrid{ display: grid;}
+    .no-gutters>.col, .no-gutters>[class*=col-]{ width: 100%;}
+    .mobileGrid div:nth-child(2n){ margin-left: 0 !important; margin-right:0 !important;}
+}
+@media screen and ( max-width:550px){
+    .mobileGrid1{ display: grid;}
+    .mobileGrid1 div:nth-child(2n){ margin-left: 0 !important; margin-right:0 !important;}
+    .admiSlotwrap .mainHeading{ font-size: 20px;}
+}
+ 

@@ -1,0 +1,8 @@
+{
+  "baseUrl" : "37de591d8d84de24670fbc4d54ea3e58",
+  "externalDevApiUrl" : "http://localhost:8000/v1/api/evisa/notification",
+  "externalUatApiUrl":"https://qauat-api-app.vfsevisa.com/v1/api/evisa/notification",
+  "externalProdApiUrl":"https://online.mustaqel.qa/v1/api/evisa/notification",
+  "actionStatus":{ "invalidXml": 106 },
+  "mofaResStatus":{ "VisaGranted":1 }
+}

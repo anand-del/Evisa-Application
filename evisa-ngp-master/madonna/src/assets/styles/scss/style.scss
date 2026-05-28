@@ -1,0 +1,143 @@
+@charset "utf-8";
+@import "prefix/dmv/variables";
+
+:root {
+    --body-c-text: #000;
+    --sidebar-bg-c: #f6f6f7;
+    --sidebar-text-c: #6c757d;
+    --sidebar-menu-hover: #e5e6e8;
+    --body-bg-c: #fff;
+    --header-bg: var(--body-bg-c);
+    --header-box-shadow-in: #dadce0;
+    --mat-label-bg: transparent;
+    --brand-orange-text: #8E1537;
+    --brand-orange-text-hover: #8E1537;
+    --brand-dark-text: #19255B;
+    --brand-dark-text-hover: #19255B;
+    --brand-error-text: #b10e1e;
+    --status-c-grey: #757575;
+    --status-c-blue: #4285F4;
+    --status-c-green: #0F9D58;
+    --status-c-orange: #8E1537;
+    --status-c-red: #DB4437;
+    --status-c-yellow: #F4B400;
+    --status-c-black: #1F2020;
+}
+
+/* Body */
+@font-face {
+    font-family: $base-font-family;
+    font-style: normal;
+    font-weight: 400;
+    src: url("#{$base-font-url}/Inter-UI-400.woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: $ff-500;
+    font-style: normal;
+    font-weight: 500;
+    src: url("#{$base-font-url}/Inter-UI-500.woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: $ff-700;
+    font-style: normal;
+    font-weight: 700;
+    src: url("#{$base-font-url}/Inter-UI-700.woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: $ff-900;
+    font-style: normal;
+    font-weight: 900;
+    src: url("#{$base-font-url}/Inter-UI-900.woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Material Icons';
+    font-style: normal;
+    font-weight: 400;
+    src: url('#{$base-font-url}/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2') format('woff2');
+}
+
+.material-icons {
+    font-family: 'Material Icons';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+}
+
+@-ms-viewport {
+    width: device-width;
+}
+
+@-ms-viewport {
+    width: auto !important;
+}
+
+html,
+body {
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+    height: 100% !important;
+    background-color: var(--body-bg-c);
+}
+
+body {
+    position: relative;
+    font-family: $base-font-family;
+    color: var(--body-c-text);
+    font-size: $base-font-size;
+    font-weight: $base-font-weight;
+    line-height: $base-line-height; // 20/14
+}
+
+// Most Common files
+@import "prefix/generic";
+@import "prefix/responsive";
+
+// Components files
+@import "login";
+@import "sidebar-left";
+@import "common-components";
+
+// Custom files
+@import "header";
+@import "footer";
+
+.page-not-found {
+    background: url('#{$static-img}/404.jpg') no-repeat center;
+    background-size: cover;
+    height: 100vh;
+
+    &-title {
+        padding-top: 65px;
+        font-size: 220px;
+        color: #fff;
+        text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.4);
+
+        @media ($max-xs) {
+            font-size: 110px;
+        }
+    }
+
+    &-container {
+        padding: 5px 15px;
+        color: #fff;
+        @include rgba-black(0.7);
+    }
+}

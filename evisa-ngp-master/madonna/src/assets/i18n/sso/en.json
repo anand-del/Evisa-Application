@@ -1,0 +1,207 @@
+{
+  "header": {
+    "headerLabel": { "label1": "Mission List" },
+    "pageDetails": {
+      "pageTitle1": "VFS | SSO | VISA Application Management Platform"
+    }
+  },
+  "footer": {
+    "pageDetails": {
+      "para1": "VFS Global Group. All Rights Reserved."
+    }
+  },
+  "sideBar": {
+    "pageLabels": {
+      "label1": "Change Password",
+      "label2": "Logout",
+      "label3": "Change Theme"
+    }
+  },
+  "login": {
+    "headerLabel": {
+      "label1": "SIGN IN"
+    },
+    "formLabel": {
+      "label1": "Username",
+      "label2": "Password"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Sign In",
+      "button2": "Forgot password"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "forgotPassword": {
+    "headerLabel": {
+      "label1": "Forgot Password"
+    },
+    "formLabel": {
+      "label1": "Username",
+      "label2": "Email Id"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Sign in"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "resetPassword": {
+    "headerLabel": {
+      "label1": "Reset Password"
+    },
+    "formLabel": {
+      "label1": "New Password",
+      "label2": "Re-type Password"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Sign in now"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "changePassword": {
+    "headerLabel": {
+      "label1": "Change Password"
+    },
+    "formLabel": {
+      "label1": "Current Password",
+      "label2": "New Password",
+      "label3": "Re-type Password"
+    },
+    "pageDetails": {
+      "para1": "Change your password regularly for better Security.Your password must be at least 8 characters with at least one Upper case letter, one Special character and one Number"
+    },
+    "buttons": {
+      "button1": "Sign in now"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "sessionManagement": {
+    "headerLabel": {
+      "label1": "Your Session is About to Expire!"
+    },
+    "formLabel": {},
+    "pageDetails": {
+      "para1": "Your session is expiring soon."
+    },
+    "buttons": {
+      "button1": "Stay Connected",
+      "button2": "Logout"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "boCommonSections": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "I'm not a robot",
+      "label2": "Description"
+    },
+    "pageDetails": {
+      "para1": "Your session is expiring soon."
+    },
+    "buttons": {
+      "button1": "Submit",
+      "button2": "Reset",
+      "button3": "Search",
+      "button4": "Flags",
+      "button5": "Cancel",
+      "button6": "Upload EVOA"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "No More Data Found.",
+        "message2": "No Record Found",
+        "message3": "Reset Password Link sent successfully on the email."
+      },
+      "errorMessages": {
+        "message1": "Please check your internet connection",
+        "message2": "Password MisMatch.",
+        "message3": "Must be at least 8 characters!",
+        "message4": " Must contain at least 1 number!",
+        "message5": "Must contain at least 1 in Capital Case!",
+        "message6": "Must contain at least 1 Letter in Small Case!",
+        "message7": "Must contain at least 1 Special Character!",
+        "message8": "Please enter some valid data to proceed.",
+        "message9": "Date range should be up to today, not future date",
+        "message10": "Length should be less than ",
+        "message11": "Length greater be less than "
+      },
+      "infoMessages": {
+        "message1": "Please select report to execute"
+      },
+      "patternMessages": {
+        "message1": "Please enter valid email format",
+        "message2": "Please enter a valid username",
+        "message3": "Please enter a valid password",
+        "message4": "Please enter a valid search",
+        "message5": "Please enter a valid description",
+        "message6": "Please enter a valid comment"
+      },
+      "requiredMessages": {
+        "message1": "Mandatory field cannot be left blank"
+      },
+      "apiErrorMessages": {
+        "message1": "Download fail try again later"
+      }
+    },
+    "placeHolder": {
+      "label1": "Filter"
+    }
+  }
+}

@@ -1,0 +1,180 @@
+<section class="container py-15 py-md-30">
+  <mat-card class="form-card">
+    <!-- ------------------------------------- Current Appliciants List ------------------ -->
+    <ng-container *ngIf="sessionService?.loginStatus">
+      <h1 class="fs-24 fs-sm-42 mb-20">{{ 'onBoarding.headerLabel.label3' | translate }}</h1>
+      <div class="card mb-15" *ngFor="let applicant of currentApplications; trackBy: trackByFn">
+        <div class="card-header pl-60 pr-lg-30">
+          <div class="row">
+            <div class="col-12 position-relative">
+              <div class="bg-brand-green text-white text-center fs-18 max-w-25 w-100 position-absolute left-n25 rounded-circle">✓</div>
+              <div class="c-brand-grey-para">
+                {{ (applicant?.isPrimary ? 'onBoarding.formLabel.label3' : 'onBoarding.formLabel.label4') | translate }}
+              </div>
+              <div class="fs-18">
+                {{ applicant?.applicantName }}, {{ applicant?.countryCode }} {{ applicant?.mobileNumber }}, <br />{{ applicant?.email }}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h2 class="fs-18 fs-sm-24 mt-30 mb-20">{{ 'onBoarding.headerLabel.label2' | translate }}</h2>
+    </ng-container>
+
+    <!-- ------------------------------------- DYNAMIC BLOCK ----------------------------- -->
+    <div class="d-none d-block" *ngIf="fields.length > 0">
+      <form class="row" [formGroup]="currentFormGroup">
+        <div class="col-md-8 col-lg-9">
+          <ng-container *ngIf="!sessionService?.loginStatus">
+            <h1 class="fs-24 fs-sm-32 fs-md-42 mb-20">{{ 'onBoarding.headerLabel.label1' | translate }}</h1>
+          </ng-container>
+          <ng-container *ngIf="!sessionService?.loginStatus">
+            <p class="c-brand-grey-para">{{ 'onBoarding.pageDetails.para1' | translate }}</p>
+          </ng-container>
+          <!-- TODO: PASS FormGroup created in base component to below directive instead of fields -->
+          <app-dynamic-form [scope]="scope" [schema]="currentModule" (formGroupCopy)="postPageLoadActivities($event, false)">
+          </app-dynamic-form>
+           <!-- Begin New fields added for Qatar -->
+           <div *ngIf="this.sessionService.tenent == 'qat'">
+              <form [formGroup]="personalDetailsForm">
+           <div class="row">
+            <div class="col-12">{{ 'onBoarding.formLabel.label5' | translate }}<span class="asterisk">*</span></div>
+            <div class="col-12 col-sm">
+              <div *ngIf="personalDetailsForm.controls['firstName']?.errors && personalDetailsForm.controls['firstName']?.touched" class="c-brand-error">
+                <span *ngIf="personalDetailsForm.controls['firstName'].errors['required']">
+                  {{ 'commonSections.messages.requiredMessages.message1' | translate }}
+                </span>
+              </div>
+              <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                <input matInput [formControlName]="'firstName'" type="text" maxlength="20" />
+              </mat-form-field>
+            </div>
+          </div><br>
+          <div class="row">
+            <div class="col-12">{{ 'onBoarding.formLabel.label6' | translate }}<span class="asterisk">*</span></div>
+            <div class="col-12 col-sm">
+              <div *ngIf="personalDetailsForm.controls['lastName']?.errors && personalDetailsForm.controls['lastName']?.touched" class="c-brand-error">
+                <span *ngIf="personalDetailsForm.controls['lastName'].errors['required']">
+                  {{ 'commonSections.messages.requiredMessages.message1' | translate }}
+                </span>
+              </div>
+              <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                <input matInput [formControlName]="'lastName'" type="text" maxlength="20"  />
+              </mat-form-field>
+            </div>
+          </div><br>
+          <div class="row">
+            <div class="col-12">{{ 'onBoarding.formLabel.label8' | translate }}<span class="asterisk">*</span></div>
+            <div class="col-12 col-sm">
+              <div *ngIf="personalDetailsForm.controls['DateofBirth']?.errors && personalDetailsForm.controls['DateofBirth']?.touched" class="c-brand-error">
+                <span *ngIf="personalDetailsForm.controls['DateofBirth'].errors['required']">
+                  {{ 'commonSections.messages.requiredMessages.message1' | translate }}
+                </span>
+              </div>
+              <div class="c-brand-error">
+                <span *ngIf="errorMsg">
+                  {{ 'commonSections.messages.errorMessages.message19' | translate }}
+                </span>
+              </div>
+              <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                <input matInput [formControlName]="'DateofBirth'" type="date" [min]="minDate" [max]="maxDate" (change)="dateValidate()" />
+              </mat-form-field>
+            </div>
+          </div><br>
+        </form>
+        </div>
+          <!-- End New fields added for Qatar -->
+          <div *ngIf="showOtp && !sessionService?.loginStatus">
+            <form class="row align-items-end form-group example-form" [formGroup]="otpForm">
+              <div class="col-12">{{ 'login.formLabel.label2' | translate }}<span class="asterisk">*</span></div>
+              <div class="col-12 col-sm">
+                <div *ngIf="otpForm.controls['OTP']?.errors && otpForm.controls['OTP']?.touched" class="c-brand-error">
+                  <span *ngIf="otpForm.controls['OTP'].errors['required']">
+                    {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+                  >
+                  <span
+                    *ngIf="
+                      otpForm.controls['OTP'].errors['pattern'] ||
+                      otpForm.controls['OTP'].errors?.minlength ||
+                      otpForm.controls['OTP'].errors?.maxlength
+                    "
+                  >
+                    {{ 'commonSections.messages.patternMessages.message46' | translate }}</span
+                  >
+                </div>
+
+                <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                  <input matInput [formControlName]="'OTP'" type="password" />
+                </mat-form-field>
+              </div>
+              <div class="col-12 col-sm-auto pl-sm-0 mt-sm-0 mt-15">
+                <button
+                  mat-raised-button
+                  class="btn mat-btn-lg btn-block btn-brand-orange min-sm-w-130"
+                  [disabled]="isSendOtpDisabled"
+                  type="button"
+                  (click)="validateAndSendOTP()"
+                >
+                  <span *ngIf="!showResendBtn">{{ 'onBoarding.buttons.button1' | translate }}</span>
+                  <span *ngIf="showResendBtn">{{ 'onBoarding.buttons.button2' | translate }}</span>
+                </button>
+              </div>
+            </form>
+          </div>
+          <app-dynamic-form
+            *ngIf="!sessionService?.loginStatus"
+            matTooltip="{{ 'login.messages.infoMessages.message1' | translate }}"
+            [scope]="scope"
+            [schema]="currentModuleButtons"
+          >
+          </app-dynamic-form>
+          <div class="row" *ngIf="sessionService?.loginStatus">
+            <div class="col-12 col-sm mt-20">
+              <button mat-stroked-button class="btn mat-btn-lg btn-block btn-outline-brand-orange" type="button" (click)="goBack()">
+                {{ 'commonSections.buttons.button8' | translate }}
+              </button>
+            </div>
+            <div class="col-12 col-sm mt-20">
+              <button
+                mat-raised-button
+                class="btn mat-btn-lg btn-block btn-brand-orange"
+                type="button"
+                (click)="saveAndContinueToEligibility()"
+              >
+                {{ 'commonSections.buttons.button9' | translate }}
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-lg-3 pt-20" *ngIf="!sessionService?.loginStatus">
+          <span class="c-brand-grey-para d-inline-block d-md-block mb-md-15 mr-10 mr-md-0">{{
+            'onBoarding.pageDetails.para3' | translate
+          }}</span>
+          <a class="c-brand-orange text-decoration-underline cursor-pointer"  href="{{MISSION_LOGIN_URL}}" (click)="routeToSignIn()">{{
+            'commonSections.buttons.button5' | translate
+          }}</a>
+        </div>
+        <div class="col-md-4 col-lg-12 pt-20" *ngIf="!sessionService?.loginStatus">
+          <span
+            class="c-brand-grey-para d-inline-block d-md-block mb-md-15 mr-10 mr-md-0"
+            [innerHTML]=
+            "
+                'onBoarding.pageDetails.para2'
+                  | translate: { href: commonService.getLanguageCode(), langCode :commonService.getLanguageCodesym()  }
+              "
+          >
+          </span>
+        </div>
+      </form>
+    </div>
+    <!-- ------------------------------------------------------------------ -->
+  </mat-card>
+  <re-captcha
+    [ngClass]="captchaValue ? '' : 'd-none'"
+    #captchaRef="reCaptcha"
+    (resolved)="$event && resolveCaptcha($event)"
+    [siteKey]="siteKey"
+    size="invisible"
+  >
+  </re-captcha>
+</section>

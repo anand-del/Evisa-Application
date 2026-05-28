@@ -1,0 +1,1153 @@
+{
+    "header": {
+        "headerLabel": {
+            "label1": "الصفحة الرئيسية",
+            "label2": "الصفحة الرئيسية",
+            "label3": "تسجيل الخروج",
+            "label4": "تفاصيل الوثائق",
+            "label5": "تفاصيل جواز السفر",
+            "label6": "تفاصيل السفر",
+            "label7": "التفاصيل المهنية",
+            "label8": "المراجعة و الدفع",
+            "label9": "معايير الأهلية",
+            "label10": "تفاصيل إضافية"
+        },
+      "pageDetails": {
+        "pageTitle1": "جسور | قطر | منصة إدارة تطبيقات فيزا"
+      }
+    },
+    "footer": {
+      "pageDetails": {
+        "para1": "مجموعة جسور. كل الحقوق محفوظة."
+      }
+    },
+    "sideBar": {
+      "pageLabels": {
+        "label1": "تغيير كلمة المرور",
+        "label2": "تسجيل الخروج",
+        "label3": "تغيير السمة"
+      }
+    },
+    "login": {
+      "headerLabel": {
+        "label1": "تسجيل الدخول"
+      },
+      "formLabel": {
+        "label1": "اسم المستخدم",
+        "label2": "كلمة المرور"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "تسجيل الدخول",
+        "button2": "نسيت كلمة المرور"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "forgotPassword": {
+      "headerLabel": {
+        "label1": "نسيت كلمة المرور"
+      },
+      "formLabel": {
+        "label1": "اسم المستخدم",
+        "label2": "البريد الالكتروني"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "تسجيل الدخول"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "resetPassword": {
+      "headerLabel": {
+        "label1": "إعادة تعيين كلمة المرور"
+      },
+      "formLabel": {
+        "label1": "كلمة المرور الجديدة",
+        "label2": "أعد إدخال كلمة السر"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "قم بتسجيل دخولك الآن"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "changePassword": {
+      "headerLabel": {
+        "label1": "تغيير كلمة المرور"
+      },
+      "formLabel": {
+        "label1": "كلمة السر الحالية",
+        "label2": "كلمة المرور الجديدة",
+        "label3": "أعد إدخال كلمة السر"
+      },
+      "pageDetails": {
+        "para1": "قم بتغيير كلمة المرور الخاصة بك بانتظام للحصول على أمان أفضل. يجب أن تتكون كلمة المرور الخاصة بك من 8 أحرف على الأقل مع حرف كبير واحد على الأقل وحرف خاص واحد ورقم واحد"
+      },
+      "buttons": {
+        "button1": "قم بتسجيل دخولك الآن"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "sessionManagement": {
+      "headerLabel": {
+        "label1": "جلستك على وشك الانتهاء!"
+      },
+      "formLabel": {},
+      "pageDetails": {
+        "para1": "ستنتهي جلستك قريبًا."
+      },
+      "buttons": {
+        "button1": "ابق على اتصال",
+        "button2": "تسجيل الخروج"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "report": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "التقارير",
+        "label2": "اختر التاريخ",
+        "label3": "حدد العدد",
+        "label4": "الجنسية",
+        "label5": "نقاط البيع",
+        "label6": "نوع التأشيرة",
+        "label7": "فئة التأشيرة",
+        "label8": "رقم المرجع",
+        "label9": "مرحلة",
+        "label10": "توصية"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "تحميل PDF",
+        "button2": "تحميل اكسل"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "رقم المرجع غير صالح"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "graph": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "اختر التاريخ",
+        "label2": "حدد العدد"
+      },
+      "pageDetails": {},
+      "buttons": {},
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "workSpace": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "موظف التقييم",
+        "label2": "حدد العدد",
+        "label3": "اختر التاريخ",
+        "label4": "إجمالي عدد السجلات -",
+        "label5": "بلد  تقديم الطلب",
+        "label6": "فئة التأشيرة",
+        "label7": "مرحلة",
+        "label8": "نوع التأشيرة",
+        "label9": "ضابط تحكيم"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "تعيين",
+        "button2": "إعادة التعيين",
+        "button3": "الغاء",
+        "button4": "حذف"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "يرجى اختيار موظف التقييم وطلب واحد على الأقل"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {},
+        "confirmMessages": {
+          "message1": "هل أنت متأكد أنك تريد حذف "
+        }
+      }
+    },
+    "detailLayout": {
+      "headerLabel": {},
+      "pageLabel": {
+        "label1": "الرقم المرجعي",
+        "label2": "اسم مقدم الطلب",
+        "label3": "الرقم المرجعي",
+        "label4": "التفاصيل",
+        "label5": "الحالة",
+        "label6": "سجل الاحداث",
+        "label7": "السجل الميداني",
+        "label8": "نوع التأشيرة",
+        "label9": "فئة التأشيرة"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "تعديل",
+        "button2": "حفظ",
+        "button3": "الى الوراء",
+        "button4": "تحديث"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {},
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "applicationDetails": {
+      "headerLabel": {},
+      "pageLabel": {
+        "label1": "يرجى تحميل وثيقة ل",
+        "label2": "إيفيزا PDF"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "رفع",
+        "button2": "استبدال",
+        "button3": "تحميل كل المستندات",
+        "button4": "تحميل التأشيرة الإلكترونية",
+        "button5": "حذف المستند",
+        "button6": "تحميل VAF",
+        "button7": "إضافة المزيد من الملفات",
+        "button8": "عرض المستندات",
+        "button9": "حذف",
+        "button10": "يؤكد",
+        "button11": "تم التحقق",
+        "button12": "تنزيل الوثيقة"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "الرجاء تحديد وثيقة {{docType}} نوع وحجم يصل {{docSize}} ميغابايت"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "status": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "الحالة الحالية :",
+        "label2": "التاريخ :",
+        "label3": "يختار الحالة",
+        "label4": "التعليقات المحفوظة ل",
+        "label5": "التعليق",
+        "label6": "صالح من تاريخ",
+        "label7": "تاريخ الانتهاء",
+        "label8": "شروط",
+        "label9": "عدد الادخالات",
+        "label10": "مدة الإقامة",
+        "label12": "يرجى التحقق من كافة المستندات",
+        "label13": "تاريخ الدخول",
+        "label14": "رقم التأشيرة/ الموافقة على تغيير الكفالة"
+      },
+      "pageDetails": {},
+      "buttons": {},
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {},
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "master": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "حدد الوحدة النمطية"
+      },
+      "pageDetails": {},
+      "buttons": {},
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {},
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "checkList": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "حدد الحالة",
+        "label2": "التحقق من وصف القائمة"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "تعديل",
+        "button2": "حفظ",
+        "button3": "الغاء",
+        "button4": "يضيف"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {},
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "mstTable": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "حدد الجدول",
+        "label2": "الرمز الرئيسي",
+        "label3": "وصف",
+        "label4": "اسم العرض",
+        "label5": "رقم التسلسل",
+        "label6": "مفتاح وزارة الخارجية"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "تعديل",
+        "button2": "حفظ",
+        "button3": "الغاء",
+        "button4": "يضيف"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "ملف json غير صالح"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "lstTable": {
+      "headerLabel": {},
+      "formLabel": {
+         "label1": "حدد الجدول",
+        "label2": "الرمز الرئيسي",
+        "label3": "وصف",
+        "label4": "اسم العرض",
+        "label5": "رقم التسلسل",
+        "label6": "مفتاح وزارة الخارجية"
+      },
+      "pageDetails": {},
+      "buttons": {
+        "button1": "تعديل",
+        "button2": "حفظ",
+        "button3": "الغاء",
+        "button4": "يضيف"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+            "message1": "ملف json غير صالح"
+        },
+        "infoMessages": {
+          "message1": ""
+        },
+        "apiErrorMessages": {}
+      }
+    },
+    "boCommonSections": {
+      "headerLabel": {},
+      "formLabel": {
+        "label1": "أنا لست روبوتا",
+        "label2": "وصف"
+      },
+      "pageDetails": {
+        "para1": "ستنتهي جلستك قريبًا."
+      },
+      "buttons": {
+        "button1": "تقديم ",
+        "button2": "إعادة الضبط",
+        "button3": "بحث",
+        "button4": "الأعلام",
+        "button5": "الغاء",
+        "button6": "تحميل التأشيرة الإلكترونية",
+        "button7": "يدفع",
+        "button8": "معاينة",
+        "button9": "تحميل"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": "لم يتم العثور على المزيد من البيانات.",
+          "message2": "لا يوجد سجلات",
+          "message3": "تم إرسال رابط إعادة تعيين كلمة المرور بنجاح على البريد الإلكتروني."
+        },
+        "errorMessages": {
+          "message1": "Please check your internet connection",
+          "message2": "Password MisMatch.",
+          "message3": "Must be at least 8 characters!",
+          "message4": " Must contain at least 1 number!",
+          "message5": "Must contain at least 1 in Capital Case!",
+          "message6": "Must contain at least 1 Letter in Small Case!",
+          "message7": "Must contain at least 1 Special Character!",
+          "message8": "Please enter some valid data to proceed.",
+          "message9": "Date range should be up to today, not future date",
+          "message10": "Length should be less than ",
+          "message11": "Length greater be less than ",
+          "message12": "Invalid/Empty Date ",
+          "message13": "Invalid/Empty Transaction Number ",
+          "message14": "Please enter valid date above 18 years"
+        },
+        "infoMessages": {
+          "message1": "Please select report to execute"
+        },
+        "patternMessages": {
+          "message1": "Please enter valid email format",
+          "message2": "Please enter a valid username",
+          "message3": "Please enter a valid password",
+          "message4": "Please enter a valid search",
+          "message5": "Please enter a valid description",
+          "message6": "Please enter a valid comment"
+        },
+        "requiredMessages": {
+          "message1": "Mandatory field cannot be left blank"
+        },
+        "apiErrorMessages": {
+          "message1": "Download fail try again later"
+        }
+      },
+      "placeHolder": {
+        "label1": "منقي",
+        "label2": "اختر تاريخًا"
+      }
+    },
+    "applicantDetails": {
+      "headerLabel": {
+        "label1": "Applicant Details"
+      },
+      "formLabel": {
+        "label1": "Residence Address",
+        "label2": "Accommodation Address in Azerbaijan",
+        "label3": "Email",
+        "label4": "Phone Number",
+        "label5": "Occupation",
+        "label6": "Mobile Number",
+        "label7": "Passport Expiry Date",
+        "label8": "Birth Country",
+        "label9": "Birth Place",
+        "label10": "Visit to Karabakh",
+        "label11": "Reason of Visit to Karabakh",
+        "label12": "Purpose of Visit to Azerbaijan"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "accommodationDetails": {
+      "headerLabel": {
+        "label1": "التفاصيل المهنية"
+      },
+      "formLabel": {
+        "label1": "Name of Host/Hotel where you will stay in South Africa?",
+        "label2": "Address",
+        "label3": "Telephone Number"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": "إضافة مقدم الطلب"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "errorMessages": {
+      "required": "Mandatory field cannot be left blank",
+      "password": {
+        "pattern": "Please enter a valid password"
+      },
+      "username": {
+        "pattern": "Please enter a valid username"
+      },
+      "salutationId": {
+        "required": "Please select Salutation"
+      },
+      "sex": {
+        "required": "Please select sex"
+      },
+      "dateOfBirth": {
+        "required": "Please select date of birth"
+      },
+      "nationalityId": {
+        "required": "Please select Nationality"
+      },
+      "maritalStatus": {
+        "required": "Please select Civil Status"
+      },
+      "profession": {
+        "required": "Please select Profession"
+      },
+      "resCountryId": {
+        "required": "Please select country of residency"
+      },
+      "birthCountryId": {
+        "required": "Please select country of birth"
+      },
+      "isdCode": {
+        "required": "Please select ISD Code"
+      },
+      "occupationId": {
+        "required": "Please select occupation"
+      },
+      "incomeId": {
+        "required": "Please select yearly income"
+      },
+      "relationshipId": {
+        "required": "Please select Relationship"
+      },
+      "firstName": {
+        "pattern": "Please enter a valid first name",
+        "maxLength": "Name can be max 40 characters long"
+      },
+      "middleName": {
+        "pattern": "Please enter a valid middle name"
+      },
+      "surName": {
+        "pattern": "Please enter a valid surname",
+        "maxLength": "Surname can be max 40 characters long"
+      },
+      "address": {
+        "pattern": "Please enter a valid address",
+        "maxLength": "Address can be max 30 characters long"
+      },
+      "stateOrCity": {
+        "pattern": "Please enter a valid state or city"
+      },
+      "passportNumber": {
+        "pattern": "Please enter valid Passport Number"
+      },
+      "nationalIdNumber": {
+        "pattern": "Please enter valid National identity number"
+      },
+      "dateOfIssues": {
+        "pattern": " Please Enter or Select valid Passport issue date."
+      },
+      "email": {
+        "pattern": "Please enter a valid email",
+        "maxLength": "Email address can be max 120 characters long"
+      },
+      "mobile": {
+        "pattern": "Please enter a valid mobile number",
+        "maxLength": "Mobile number can be max 12 number long",
+        "minLength": "Mobile number should be more than 7 character long"
+      },
+      "placeOfIssue": {
+        "pattern": "Please enter a valid place of issue",
+        "maxLength": "Place of issue can be max 40 characters long"
+      },
+      "placeOfBirth": {
+        "pattern": "Please enter a valid place of birth",
+        "maxLength": "Place of birth can be max 40 characters long"
+      },
+      "number": {
+        "pattern": "Only numeric values are allowed"
+      },
+      "webRefNumber": {
+        "pattern": "Please enter a valid ref number"
+      },
+      "inwardNumber": {
+        "pattern": "Please enter a valid inward number"
+      },
+      "genericPattern": "Please enter a valid value",
+      "noDataFound": "No Application(s) Found.",
+      "assignerrorMessage": "Please select appraisal officer and minimum one application",
+      "noMoreDataFound": "No More Data Found.",
+      "noRecordFound": "No Record Found",
+      "minChar": "Must be at least 8 characters!",
+      "minOneNumber": " Must contain at least 1 number!",
+      "minOneCapital": "Must contain at least 1 in Capital Case!",
+      "minOneSmallCase": "Must contain at least 1 Letter in Small Case!",
+      "minOneSpecialChar": "Must contain at least 1 Special Character!",
+      "PasswordMisMatch": "Password MisMatch.",
+      "minOneParamMesg": "Please enter minimum one value for search.",
+      "internetConnectionMesg": "Please check your internet connection"
+    },
+    "commonSections": {
+      "headerLabel": {
+        "label1": "جلستك على وشك الانتهاء!",
+        "label2": "تأكيد"
+      },
+      "formLabel": {
+        "label1": "يختار",
+        "label2": "أدخل القيمة",
+        "label3": "اليوم/الشهر/السنة",
+        "label4": "حدد رمز البلد"
+      },
+      "placeHolder": {
+        "label1": "أدخل الاسم الأول",
+        "label2": "إدخال اسم آخر",
+        "label3": "أدخل معرف البريد الإلكتروني",
+        "label4": "+91",
+        "label5": "رقم الجوال ",
+        "label6": "الجنسية",
+        "label7": "بلد الإقامة",
+        "label8": "بلد التطبيق",
+        "label9": "فئة التأشيرة",
+        "label10": "نوع التأشيرة",
+        "label11": "عينة جواز السفر",
+        "label12": "أدخل الاسم المحدد",
+        "label13": "أدخل اللقب",
+        "label14": "الجنس ",
+        "label15": "تاريخ الميلاد",
+        "label16": "بلد الميلاد",
+        "label17": "الجنسية عند الولادة",
+        "label18": "الجنسية",
+        "label19": "نوع جواز السفر",
+        "label20": "أدخل رقم جواز السفر",
+        "label21": "تاريخ انتهاء جواز السفر",
+        "label22": "Issuing Authority",
+        "label23": "Enter permanent address",
+        "label24": "Proposed date of entry",
+        "label25": "Enter proposed Length of Stay (in days)",
+        "label26": "Enter proposed temporary address",
+        "label27": "Enter Hosting organization or individual in Dubai",
+        "label28": "Enter name of hosting organization",
+        "label29": "Enter address of hosting organization/individual",
+        "label30": "Enter hosting individual (Full Name)",
+        "label31": "Enter relationship to the applicant",
+        "label32": "Purpose of entry",
+        "label33": "Have you ever visited",
+        "label34": "Enter name and address of employer",
+        "label35": "Religion",
+        "label38": "أدخل المهنة/المهنة الحالية",
+        "label39": "Enter OTP",
+        "label40": "أدخل الرقم المرجعي",
+        "label41": "رمز البلد",
+        "label42": "الرقم"
+      },
+      "pageDetails": {
+        "para1": "ستنتهي جلستك قريبًا.",
+        "para2": "هل أنت متأكد أنك تريد حذف?",
+        "para3": "أُووبس! الصفحة غير موجودة",
+        "para4": "نسخ المعلومات من {{applicantName}}",
+        "para5": ""
+      },
+      "buttons": {
+        "button1": "ابق على اتصال",
+        "button2": "تسجيل الخروج",
+        "button3": "الغاء",
+        "button4": "يتأكد",
+        "button5": "تسجيل الدخول",
+        "button6": "تسجيل الدخول",
+        "button7": "فتح حساب",
+        "button8": "الرجوع للخلف",
+        "button9": "حفظ و متابعة",
+        "button10": "احفظ واستمر لاحقًا",
+        "button11": "حفظ وإضافة مقدم الطلب",
+        "button12": "حفظ كمسودة",
+        "button13": "حفظ التطبيق كمسودة",
+        "button14": "نعم ",
+        "button15": "لا",
+        "button16": "يحفظ",
+        "button17": "منظر",
+        "button18": "يستبدل",
+        "button19": "يكمل",
+        "button20": "معاينة",
+        "button21": "قدم الآن",
+        "button22": "المضي قدما في الدفع",
+        "button23": "الرجاء اعادة المحاولة",
+        "button24": "نعم",
+        "button25": "انقر هنا لتحميل المستندات المعلقة",
+        "button27": "هيا بنا نبدأ",
+        "button28": "يُقدِّم",
+        "button29": "التحقق من صحة الرمز"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": "تم حفظ التطبيق كمسودة بنجاح"
+        },
+        "errorMessages": {
+          "message1": "يجب أن يكون تاريخ إصدار جواز السفر أقل من تاريخ انتهاء صلاحية جواز السفر",
+          "message2": "يمكن طلب التأشيرة للإقامة لمدة تصل إلى 15 يومًا",
+          "message3": "يجب أن يكون وقت المغادرة بعد وقت الوصول",
+          "message4": "يرجى إكمال التفاصيل الإلزامية لجميع المتقدمين",
+          "message5": "يجب أن يكون طول كلمة المرور لمرة واحدة  6 أرقام (OTP)",
+          "message6": "يجب أن يكون OTP رقمًا",
+          "message7": "يجب أن يكون تاريخ الوصول لجميع المتقدمين مساويًا أو أكبر من التاريخ الحالي",
+          "message8": "يجب أن يكون وقت الوصول مساوياً للوقت الحالي أو بعده",
+          "message9": "يجب أن يكون تاريخ انتهاء جواز السفر بعد شهر واحد من تاريخ الوصول",
+          "message10": "يجب أن يكون تاريخ الميلاد قبل التاريخ الحالي",
+          "message11": "يجب أن يكون تاريخ إصدار جواز السفر بعد تاريخ الميلاد وقبل التاريخ الحالي",
+          "message12": "يجب أن يكون تاريخ الميلاد قبل تاريخ إصدار جواز السفر",
+          "message13": " ألا يزيد عمر القاصر عن 18 عامًا",
+          "message14": "يجب أن يكون تاريخ انتهاء جواز السفر بعد تاريخ إصدار جواز السفر",
+          "message15": "يجب أن يكون تاريخ انتهاء جواز السفر بعد 6 أشهر على الأقل من التاريخ الحالي",
+          "message16": "يجب أن يكون تاريخ إصدار جواز السفر قبل التاريخ الحالي",
+          "message17": "يجب أن يكون تاريخ الميلاد قبل التاريخ الحالي",
+          "message18": "يرجى تصحيح المعلومات",
+          "message19": "من فضلك ادخل تاريخ ميلاد صحيح",
+          "message20": "الرجاء إدخال تاريخ دخول مقترح صحيح",
+          "message21": "الرجاء إدخال تاريخ انتهاء صحيح لجواز السفر",
+          "message22": "يجب أن يكون تاريخ انتهاء جواز السفر بعد 6 أشهر من تاريخ الخروج المحتمل",
+          "message23": "الرجاء إدخال تاريخ صحيح فوق 18 عامًا",
+          "message24": "الرجاء إدخال اسم العائلة/اسم الأب صحيحًا",
+          "message25": "الرجاء إدخال مكان ميلاد صحيح",
+          "message26": "الرجاء إدخال اسم الأب الصحيح",
+          "message27": "الرجاء إدخال اسم الأم الصحيح",
+          "message28": "الرجاء إدخال اسم الزوج الصحيح",
+          "message29": "الرجاء إدخال اسم الزوج الصحيح",
+          "message30": "الرجاء إدخال الاسم الأول الصحيح للزوج",
+          "message31": "الرجاء إدخال تاريخ ميلاد صحيح للزوج",
+          "message32": "الرجاء إدخال مكان ميلاد الزوج الصحيح",
+          "message33": "يرجى إدخال عنوان صحيح",
+          "message34": "الرجاء إدخال صادر عن صحيحة",
+          "message35": "الرجاء إدخال مهنة صحيحة",
+          "message36": "الرجاء إدخال اسم صاحب عمل صحيح",
+          "message37": "الرجاء إدخال عنوان صاحب عمل صحيح",
+          "message38": "الرجاء إدخال رقم تصريح صحيح",
+          "message39": "الرجاء إدخال سبب صحيح",
+          "message40": "الرجاء إدخال اسم جهة اتصال صحيح للطوارئ - 1",
+          "message41": "الرجاء إدخال رقم اتصال صحيح للطوارئ 1",
+          "message42": "الرجاء إدخال اسم جهة اتصال صحيح للطوارئ - 2",
+          "message43": "الرجاء إدخال رقم اتصال صحيح للطوارئ 2",
+          "message44": "يرجى إدخال الجنسية الصحيحة",
+          "message45": "يرجى إدخال فئة التأشيرة الصحيحة",
+          "message46": "يرجى إدخال صحيح هل أنت مقيم في قطر؟",
+          "message47": "يرجى إدخال نوع تأشيرة المواهب الصحيحة",
+          "message48": "يرجى إدخال نوع تأشيرة رواد الأعمال الصحيحة",
+          "message49": "يرجى إدخال صحيح هل مقدم الطلب تحت كفالة شخصية أم كفالة شركة",
+          "message50": "يرجى إدخال صحيح لهل لديك شهادة تعليمية موثقة أو شهادة مصادقة؟",
+          "message51": "يرجى إدخال صحيح هل عقد العمل الأخير الخاص بك صحيح أم منتهي الصلاحية؟",
+          "message52": "يرجى إدخال اسم صحيح لخطة الأعمال",
+          "message53": "برجاء إدخال قطاع خطة الأعمال الصحيح",
+          "message54": "برجاء إدخال الميزانية التقديرية الصحيحة لقطاع الأعمال",
+          "message55": "يرجى إدخال وصف صحيح لخطة العمل",
+          "message56": "يرجى إدخال اسم جهة التمويل صحيحًا",
+          "message57": "يرجى إدخال بلد جهة التمويل الصحيح",
+          "message58": "يرجى إدخال سعر فائدة صحيح",
+          "message59": "يرجى إدخال المهنة/المهنة الصحيحة",
+          "message60": "يرجى إدخال اسم صحيح للمنظمة السابقة",
+          "message61": "يرجى إدخال عنوان صحيح للمؤسسة السابقة",
+          "message62": "يرجى إدخال رقم اتصال صحيح للمؤسسة السابقة",
+          "message63": "يرجى إدخال اسم صحيح للكفيل في قط",
+          "message64": "يرجى إدخال عنوان صحيح للكفيل في قطر",
+          "message65": "يرجى إدخال رقم اتصال صحيح للكفيل في قطر",
+          "message66": "يرجى إدخال ملخص صحيح عن الشركة وعروض المنتجات/الخدمات",
+          "message67": "يرجى إدخال القيمة المضافة الصحيحة التي يقدمها المشروع",
+          "message68": "يرجى إدخال استثمارات تجارية صحيحة",
+          "message69": "برجاء إدخال تكلفة إنشاء وتشغيل صحيحة",
+          "message70": "يرجى إدخال مصادر التمويل الصحيحة للمشروع",
+          "message71": "يرجى إدخال عنوان السكن الحالي رقم 1 الصحيح ",
+          "message72": "يرجى إدخال عنوان السكن الحالي رقم 2 الصحيح ",
+          "message73": "يرجى إدخال العنوان رقم 1 بقطر الصحيح",
+          "message74": "يرجى إدخال العنوان رقم 2 بقطر الصحيح",
+          "message75": "يرجى إدخال اسم صحيح لجهة الاتصال في قطر",
+          "message76": "يرجى إدخال عنوان صحيح للاتصال في قطر",
+          "message77": "يرجى إدخال رقم هاتف صحيح لجهة الاتصال في قطر",
+          "message78": "يرجى إدخال لغة صحيحة",
+          "message79": "يرجى إدخال بريد إلكتروني صحيح",
+          "message80": "يرجى إدخال بلد الإقامة الصحيح",
+          "message81": "يرجى إدخال تاريخ الإصدار الصحيح",
+          "message82": "يرجى إدخال اسم حاضنة الأعمال بشكل صحيح"
+        },
+        "infoMessages": {
+          "message1": "",
+          "message2": "الرجاء الضغط على حفظ ومتابعة لحفظ المعلومات"
+        },
+        "patternMessages": {
+          "message1":  "الرجاء إدخال  بريد إلكتروني صحيح",
+          "message2":  "الرجاء إدخال عنوان منزل صحيح",
+          "message3":  "الرجاء إدخال ولاية أو مدينة صحيحة",
+          "message4":  "الرجاء إدخال اسم معطى صحيح",
+          "message5":  "الرجاء إدخال اسم وعنوان صحيحين",
+          "message6":  "الرجاء إدخال مكان ميلاد صحيح",
+          "message7":  "الرجاء إدخال رقم جوال صحيح",
+          "message8":  "الرجاء إدخال اسم أم صحيح",
+          "message9":  "الرجاء إدخال اسم أول صحيح سابق",
+          "message10": "الرجاء إدخال اسم وسط صحيح",
+          "message11": "الرجاء إدخال مكان ميلاد صحيح",
+          "message12": "الرجاء إدخال اسم العائلة/اسم الأب صحيحًا",
+          "message13": "الرجاء إدخال لقب سابق صحيح",
+          "message14": "الرجاء إدخال مكان صحيح للإصدار",
+          "message15": "الرجاء إدخال أو تحديد تاريخ إصدار جواز السفر الصحيح",
+          "message16": "الرجاء إدخال أو تحديد تاريخ انتهاء صلاحية جواز السفر الصحيح",
+          "message17": "الرجاء إدخال رقم جواز سفر صحيح",
+          "message18": "الرجاء إدخال التعليم الصحيح",
+          "message19": "الرجاء إدخال المدينة التالية الصحيحة",
+          "message20": "الرجاء إدخال بيانات صحيحة",
+          "message21": "الرجاء إدخال رمز سري صحيح",
+          "message22": "يمكن أن يصل طول القيمة المدخلة إلى 30 حرفًا كحد أقصى",
+          "message23": "يجب أن تكون القيمة المدخلة أكثر من حرف واحد",
+          "message24": "يمكن أن يصل طول القيمة المدخلة إلى 50 حرفًا كحد أقصى",
+          "message25": "يمكن أن يصل طول القيمة المدخلة إلى 12 رقمًا كحد أقصى",
+          "message26": "يجب أن تكون القيمة المدخلة أكثر من 4 أحرف",
+          "message27": "يجب أن تكون القيمة المدخلة أكثر من 7 أحرف",
+          "message28": "يُسمح بالقيم الرقمية فقط",
+          "message29": "الرجاء إدخال مكان صحيح لإصدار جواز السفر",
+          "message30": "يمكن أن يصل طول القيمة المدخلة إلى 9 أحرف كحد أقصى",
+          "message31": "يمكن أن يصل طول القيمة المدخلة إلى 12 رقمًا كحد أقصى",
+          "message32": "يجب أن تكون القيمة المدخلة أكثر من 7 أحرف",
+          "message33": "الرجاء إدخال رقم هاتف صحيح",
+          "message34": "الرجاء إدخال تفاصيل عنوان صحيحة",
+          "message35": "الرجاء إدخال عنوان مؤقت مقترح صحيح في دبي",
+          "message36": "الرجاء إدخال عنوان صحيح للمنظمة/الفرد المستضيف",
+          "message37": "رجاء ادخل اسما صحيحا",
+          "message38": "الرجاء إدخال اسم صحيح لمنظمة الاستضافة",
+          "message39": "الرجاء إدخال علاقة صحيحة",
+          "message40": "الرجاء إدخال مدة إقامة صحيحة",
+          "message41": "الرجاء إدخال المهنة/المهنة الحالية الصحيحة",
+          "message42": "الرجاء إدخال رمز البلد الصحيح",
+          "message43": "الرجاء إدخال بلد صحيح",
+          "message44": "الرجاء إدخال دولة صحيحة",
+          "message45": "الرجاء إدخال مدينة / بلدة صحيحة",
+          "message46": "الرجاء إدخال كلمة المرور لمرة واحدة (OTP) صحيحة",
+          "message47": "الرجاء إدخال اسم أب صحيح",
+          "message48": "الرجاء إدخال اسم زوج صحيح",
+          "message49": "الرجاء إدخال حالة اجتماعية صحيحة",
+          "message50": "الرجاء إدخال وثيقة سفر صحيحة",
+          "message51": "الرجاء إدخال رقم صحيح للشقة/الفيلا.",
+          "message52": "الرجاء إدخال طابق صحيح",
+          "message53": "الرجاء إدخال مبنى / فيلا صحيحة",
+          "message54": "الرجاء إدخال عنوان شارع صحيح",
+          "message55": "الرجاء إدخال مدينة صحيحة",
+          "message56": "يمكن أن يصل طول القيمة المدخلة إلى 20 حرفًا كحد أقصى",
+          "message57": "الرجاء إدخال اسم أول صحيح",
+          "message58": "الرجاء إدخال اسم وسط صحيح",
+          "message59": "الرجاء إدخال تاريخ ميلاد صحيح للزوج",
+          "message60": "الرجاء إدخال اسم صاحب عمل صحيح",
+          "message61":"الرجاء إدخال عنوان صاحب عمل صحيح",
+          "message62":"الرجاء إدخال وسيلة دعم صحيحة",
+          "message63":"الرجاء تحديد رمز البلد",
+          "message64":"الرجاء إدخال رقم هاتف صحيح",
+          "message65":"الرجاء إدخال تفاصيل صحيحة",
+          "message66":"يمكن أن يصل طول القيمة المدخلة إلى 25 حرفًا كحد أقصى",
+          "message67":"يمكن أن يصل طول القيمة المدخلة إلى 11 رقمًا كحد أقصى",
+          "message68":"يمكن أن يصل طول القيمة المدخلة إلى 100 حرف كحد أقصى",
+          "message69":"الرجاء إدخال بطاقة هوية قطرية صحيحة"
+
+        },
+        "requiredMessages": {
+          "message1": "لا يمكن ترك الحقل الإلزامي فارغًا",
+          "message2": "الرجاء تحديد الجنسية",
+          "message3": "الرجاء اختيار بلد التقديم",
+          "message4": "يرجى اختيار بلد الإقامة",
+          "message5": "الرجاء تحديد الغرض من الزيارة",
+          "message6": "الرجاء تحديد المهنة",
+          "message7": "الرجاء تحديد الدخل السنوي",
+          "message8": "يرجى تحديد الجنس",
+          "message9": "الرجاء تحديد تاريخ الميلاد",
+          "message10": "الرجاء تحديد تاريخ صالح لإصدار جواز السفر",
+          "message11": "الرجاء تحديد تاريخ انتهاء صالح لجواز السفر",
+          "message12": "يرجى ملء جميع التفاصيل الإلزامية للمتابعة"
+        },
+        "apiErrorMessages": {
+          "message1": "أُووبس! حدث خطأ ما، يرجى المحاولة مرة أخرى أو الاتصال بالمسؤول.",
+          "message2": "تم قفل الحساب. تم إرسال بريد إلكتروني إلى معرف البريد الإلكتروني المسجل الخاص بك",
+          "message3": "تم تنشيط حسابك. الرجاء تسجيل الدخول",
+          "message4": "الحساب مفعل بالفعل"
+        }
+      }
+    },
+    "passportDetails": {
+      "headerLabel": {
+        "label1": "تفاصيل جواز السفر"
+      },
+      "formLabel": {
+        "label1": "نوع جواز السفر",
+        "label2": "رقم جواز السفر",
+        "label3": "تاريخ إصدار جواز السفر",
+        "label4": "تاريخ انتهاء صلاحية جواز السفر",
+        "label5": "مكان إصدار جواز السفر",
+        "label6": "الاسم الأول",
+        "label7": "الاسم الأوسط",
+        "label8": "Third Name",
+        "label9": "Fourth Name",
+        "label10": "اسم العائلة / اسم الأب",
+        "label11": "تاريخ الميلاد",
+        "label12": "بلد الميلاد",
+        "label13": "الجنس ",
+        "label14": "الحالة الاجتماعية"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "Please enter valid passport expiry date",
+          "message2": "The Passport Expiry Date should be 6 months after the Entry Date"
+        },
+        "infoMessages": {
+          "message1": "Valid passport which expires in no less than 30 days after expiry of the intended date of departure from the Republic in terms of regulation 9(1)(a)"
+        }
+      }
+    },
+    "travelDetails": {
+      "headerLabel": {
+        "label1": "Travel Details"
+      },
+      "formLabel": {
+        "label1": "Date of Arrival in Qatar",
+        "label2": "Date of Departure from Qatar",
+        "label3": "Border of first entry",
+        "label4": "Port Of Entry"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": "Date of Arrival should be after the current date",
+          "message2": "Departure Date should be after the Arrival date & cannot be more than 90 days from Arrival Date",
+          "message8": "Please select valid date",
+          "message9": "Arrival Date should be same or before departure date"
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "eligibilityCriteria": {
+      "headerLabel": {
+        "label1": "معايير الأهلية"
+      },
+      "formLabel": {
+        "label1": "الجنسية",
+        "label2": "فئة التأشيرة",
+        "label3": "هل أنت مقيم بقطر؟",
+        "label4": "تأشيرة المواهب",
+        "label5": "تأشيرة رواد أعمال",
+        "label6": "هل مقدم الطلب تحت كفالة شخصية أو كفالة شركة",
+        "label7": "هل عقد عملك الأخير صالح أم منتهي الصلاحية؟",
+        "label8": "هل لديك شهادة تعليمية مصدقة أو مصادقة على موهبتك من الجهات المعنية؟",
+        "label9": "هل مقدم الطلب تحت كفالة شخصية أو كفالة شركة",
+        "label10": "هل عقد عملك الأخير صالح أم منتهي الصلاحية؟",
+        "label11": "اسم النشاط",
+        "label12": "القطاع ",
+        "label13": "الميزانية التقديرية لخطة العمل (بالدولار الأمريكي)",
+        "label18": "اسم حاضنة الأعمال",
+        "label14": "وصف خطة العمل",
+        "label15": "اسم جهة التمويل",
+        "label16": "بلد جهة التمويل",
+        "label17": "سعر الفائدة (%)",
+        "label19": "الرجاء إدخال رقم الهوية القطرية الخاص بك",
+        "label20": "أدخل رمز المصادقة على ريادة الأعمال",
+        "label21": "أدخل رمز تأييد الموهبة الفريد"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+            "message1": "إنه الرمز الذي يتم إنشاؤه بواسطة بوابة جسور بمجرد حصولك على موافقة من حاضنة الأعمال في قطر",
+            "message2": "وهو الرمز الذي تنشئه بوابة جسور بمجرد حصولك على تأييد لموهبتك"
+        }
+      }
+    },
+    "additionalDetails": {
+      "headerLabel": {
+        "label1": "تفاصيل إضافية"
+      },
+      "formLabel": {
+        "label1": "عنوان البريد الالكتروني",
+        "label2": "التواصل",
+        "label3": "عنوان السكن الحالي 1",
+        "label4": "عنوان السكن الحالي 2",
+        "label5": "بلد الإقامة",
+        "label6": "العنوان في قطر الخط 1",
+        "label7": "العنوان في قطر الخط 2",
+        "label8": "اسم جهة الاتصال في قطر",
+        "label9": "عنوان الاتصال في قطر",
+        "label10": "رقم هاتف جهة الاتصال في قطر",
+        "label11":"اللغة"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": "إضافة مقدم الطلب"
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+            "message1": "يجب أن يكون صالحًا قبل أن يكون صالحًا حتى الآن",
+            "message2": "صالح يجب أن يكون بعد صالح من التاريخ"
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    },
+    "employerDetails": {
+      "headerLabel": {
+        "label1": "التفاصيل المهنية"
+      },
+      "formLabel": {
+        "label1": "ما هي مهنتك / وظيفتك",
+        "label2": "هل لديك خبرة عمل سابقة",
+        "label3": "اسم الشركة السابقة",
+        "label4": "عنوان الشركة السابقة",
+        "label5": "رقم التواصل مع الشركة السابقة",
+        "label6": "اسم المنظمة التي يتم تقديم عرض العمل منها؟",
+        "label7": "عنوان المنظمة",
+        "label8": "رقم الاتصال بالمنظمة",
+        "label9": "ما هو اسم المنظمة التي ستقوم بتأسيسها/الإنضمام إليها في قطر؟",
+        "label10": "عنوان المنظمة في قطر",
+        "label11": "رقم الاتصال بالمنظمة",
+        "label12": "اسم الراعي في قطر (إن وجد)",
+        "label13": "عنوان الراعي في قطر (إن وجد)",
+        "label14": "رقم الاتصال بالراعي في قطر (إن وجد)",
+        "label15": "اللغة",
+        "label16": "نبذة عن الشركة وعروض المنتجات/الخدمات",
+        "label17": "ما القيمة المضافة التي يقدمها مشروعك؟",
+        "label18": "هل لديكم استثمارات في دول أخرى غير بلد المنشأ؟",
+        "label19": "في أي عمل تتم هذه الاستثمارات؟",
+        "label20": "تكلفة التأسيس والتشغيل",
+        "label21": "من يقوم بتمويل مصادر المشروع"
+      },
+      "pageDetails": {
+        "para1": ""
+      },
+      "buttons": {
+        "button1": ""
+      },
+      "messages": {
+        "successMessages": {
+          "message1": ""
+        },
+        "errorMessages": {
+          "message1": ""
+        },
+        "infoMessages": {
+          "message1": ""
+        }
+      }
+    }
+  }
+  

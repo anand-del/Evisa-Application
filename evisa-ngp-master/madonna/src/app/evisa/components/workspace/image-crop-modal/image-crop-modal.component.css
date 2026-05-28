@@ -1,0 +1,38 @@
+.file-upload-wrapper {
+    margin-bottom: 5px;
+}
+  
+.file-browse {
+padding: 0px;
+color: #8E1537;
+background-color: transparent;
+border: none;
+text-decoration: underline;
+}
+  
+.file-browse, .file-browse:active:focus, .file-browse:focus {
+outline: none;
+box-shadow: none;
+-webkit-box-shadow: none;
+-moz-box-shadow: none;
+-ms-box-shadow: none;
+-o-box-shadow: none;
+}
+
+file-choose {
+    cursor: pointer;
+}
+a {
+    position: relative;
+    overflow: hidden;
+    color: #8E1537;
+}
+span:hover a {
+    color: #8E1537;
+}
+a + input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}

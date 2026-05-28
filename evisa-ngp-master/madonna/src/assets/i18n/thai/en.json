@@ -1,0 +1,1089 @@
+{
+  "header": {
+    "headerLabel": {
+      "label1": "My Account",
+      "label2": "Dashboard",
+      "label3": "Logout",
+      "label4": "Documents Details",
+      "label5": "Applicant Details",
+      "label6": "Travel Details",
+      "label7": "Accomodation Details",
+      "label8": "Additional Details",
+      "label9": "Eligibility Criteria",
+      "label10": "Review and Payment",
+      "label11": "Accomodation Details"
+    },
+    "pageDetails": {
+      "pageTitle1": "VFS | Thailand Ext | VISA Application Management Platform"
+    }
+  },
+  "footer": {
+    "pageDetails": {
+      "para1": "VFS Global Group. All Rights Reserved."
+    }
+  },
+  "sideBar": {
+    "pageLabels": {
+      "label1": "Change Password",
+      "label2": "Logout",
+      "label3": "Change Theme"
+    }
+  },
+  "login": {
+    "headerLabel": {
+      "label1": "SIGN IN"
+    },
+    "formLabel": {
+      "label1": "Username",
+      "label2": "Password"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Sign In",
+      "button2": "Forgot password"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "forgotPassword": {
+    "headerLabel": {
+      "label1": "Forgot Password"
+    },
+    "formLabel": {
+      "label1": "Username",
+      "label2": "Email Id"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Sign in"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "resetPassword": {
+    "headerLabel": {
+      "label1": "Reset Password"
+    },
+    "formLabel": {
+      "label1": "New Password",
+      "label2": "Re-type Password"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Sign in now"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "changePassword": {
+    "headerLabel": {
+      "label1": "Change Password"
+    },
+    "formLabel": {
+      "label1": "Current Password",
+      "label2": "New Password",
+      "label3": "Re-type Password"
+    },
+    "pageDetails": {
+      "para1": "Change your password regularly for better Security.Your password must be at least 8 characters with at least one Upper case letter, one Special character and one Number"
+    },
+    "buttons": {
+      "button1": "Sign in now"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "sessionManagement": {
+    "headerLabel": {
+      "label1": "Your Session is About to Expire!"
+    },
+    "formLabel": {},
+    "pageDetails": {
+      "para1": "Your session is expiring soon."
+    },
+    "buttons": {
+      "button1": "Stay Connected",
+      "button2": "Logout"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "report": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Report",
+      "label2": "Select Date",
+      "label3": "Select Count",
+      "label4": "Nationality",
+      "label5": "POS",
+      "label6": "Visa Type",
+      "label7": "Visa Category",
+      "label8": "Web Ref Number",
+      "label9": "Stage",
+      "label10": "Appraisal",
+      "label11": "Visa Category"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Download PDF",
+      "button2": "Download Excel"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Invalid Web Ref Number"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "graph": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Select Date",
+      "label2": "Select Count"
+    },
+    "pageDetails": {},
+    "buttons": {},
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "allocate-slot": {
+    "headerLabel": {
+      "label1": "Slot Admin"
+    },
+    "formLabel": {
+      "label1": "From Date",
+      "label2": "To Date",
+      "label3": "Reference Date",
+      "label4": "Visa Group",
+      "label5": "Allocation",
+      "label6": "Time band",
+      "label7": "Seats"
+    },
+    "placeHolder":{
+      "label1": "Enter Seats"
+    },
+    "buttons":{
+      "button1": "Submit",
+      "button2":"Reset"
+    }
+  },
+  "workSpace": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Appraisal Officer",
+      "label2": "Select Count",
+      "label3": "Select Date",
+      "label4": "Total Number of records -",
+      "label5": "Country of Application",
+      "label6": "Visa Type",
+      "label7": "Stage",
+      "label8": "Visa Category"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Assign",
+      "button2": "Reassign",
+      "button3": "Cancel",
+      "button4": "Delete"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Please select appraisal officer and minimum one application"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {},
+      "confirmMessages": {
+        "message1": "Are you sure you want to delete "
+      }
+    }
+  },
+  "detailLayout": {
+    "headerLabel": {},
+    "pageLabel": {
+      "label1": "Inward Number",
+      "label2": "Applicant Name",
+      "label3": "Reference Number",
+      "label4": "Detail",
+      "label5": "Status",
+      "label6": "Event History",
+      "label7": "Field history"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Edit",
+      "button2": "Save",
+      "button3": "Back",
+      "button4": "Refresh"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {},
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "applicationDetails": {
+    "headerLabel": {},
+    "pageLabel": {
+      "label1": "Please upload a document for"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Upload",
+      "button2": "Replace",
+      "button3": "Download All Document",
+      "button4": "Download eExt",
+      "button5": "Delete document",
+      "button6": "Download VAF",
+      "button7": "Add More Files",
+      "button8": "View Documents",
+      "button9": "Delete"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Please select document of {{docType}} type and of size upto {{docSize}} KB"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "status": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Current Status :",
+      "label2": "Date :",
+      "label3": "Select Status",
+      "label4": "Saved Comments for",
+      "label5": "Comment"
+    },
+    "pageDetails": {},
+    "buttons": {},
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {},
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "master": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Select module"
+    },
+    "pageDetails": {},
+    "buttons": {},
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {},
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "checkList": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Select Status",
+      "label2": "Check list description"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Edit",
+      "button2": "Save",
+      "button3": "Cancel",
+      "button4": "Add"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {},
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "mstTable": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Select Table",
+      "label2": "Master code",
+      "label3": "Description",
+      "label4": "Display name",
+      "label5": "Sequence number",
+      "label6": "MFA key"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Edit",
+      "button2": "Save",
+      "button3": "Cancel",
+      "button4": "Add"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Invalid json"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "lstTable": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Select Table",
+      "label2": "Master code",
+      "label3": "Description",
+      "label4": "Display name",
+      "label5": "Sequence number",
+      "label6": "MFA key"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Edit",
+      "button2": "Save",
+      "button3": "Cancel",
+      "button4": "Add"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Invalid json"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "boCommonSections": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "I'm not a robot",
+      "label2": "Description"
+    },
+    "pageDetails": {
+      "para1": "Your session is expiring soon."
+    },
+    "buttons": {
+      "button1": "Submit",
+      "button2": "Reset",
+      "button3": "Search",
+      "button4": "Flags",
+      "button5": "Cancel",
+      "button6": "Upload EVOA",
+      "button7": "ADMIN",
+      "button8": "VFS Receipt",
+      "button9": "immi Receipt"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "No More Data Found.",
+        "message2": "No Record Found",
+        "message3": "Reset Password Link sent successfully on the email."
+      },
+      "errorMessages": {
+        "message1": "Please check your internet connection",
+        "message2": "Password MisMatch.",
+        "message3": "Must be at least 8 characters!",
+        "message4": " Must contain at least 1 number!",
+        "message5": "Must contain at least 1 in Capital Case!",
+        "message6": "Must contain at least 1 Letter in Small Case!",
+        "message7": "Must contain at least 1 Special Character!",
+        "message8": "Please enter some valid data to proceed.",
+        "message9": "Date range should be up to today, not future date",
+        "message10": "Length should be less than ",
+        "message11": "Length greater be less than "
+      },
+      "infoMessages": {
+        "message1": "Please select report to execute"
+      },
+      "patternMessages": {
+        "message1": "Please enter valid email format",
+        "message2": "Please enter a valid username",
+        "message3": "Please enter a valid password",
+        "message4": "Please enter a valid search",
+        "message5": "Please enter a valid description",
+        "message6": "Please enter a valid comment"
+      },
+      "requiredMessages": {
+        "message1": "Mandatory field cannot be left blank"
+      },
+      "apiErrorMessages": {
+        "message1": "Download fail try again later"
+      }
+    },
+    "placeHolder": {
+      "label1": "Filter"
+    }
+  },
+  "applicantDetails": {
+    "headerLabel": {
+      "label1": "Applicant Details"
+    },
+    "formLabel": {
+      "label1": "Marital status",
+      "label2": "Previous nationality",
+      "label3": "Profession",
+      "label4": "Surname at birth",
+      "label5": "Employer's address / University address"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "travelDetails": {
+    "headerLabel": {
+      "label1": "Travel Details",
+      "label2": "Express Visa Service"
+    },
+    "formLabel": {
+      "label1": "Entries Requested",
+      "label2": "Transportation Type",
+      "label3": "Country of Departure",
+      "label4": "Port of Arrival",
+      "label5": "Date of Arrival",
+      "label6": "Arrival/Departure card TM6 number",
+      "label7": "Extension in days",
+      "label8": "Reason for extension"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Departure Date cannot be more than 15 days from Arrival Date",
+        "message2": "Departure Date should be after the Arrival date",
+        "message3": "Departure Date should be current date or after the current date",
+        "message4": "Arrival date should be 30 days before the Passport Expiry Date  ",
+        "message5": "The Date of Entry can't be before the visa issuance date",
+        "message6": "You can apply for visa if you are travelling within 30 Days",
+        "message7": "Length Of Stay cannot be Zero",
+        "message8": "Please select valid date",
+        "message9": "Arrival Date should be same or before departure date",
+        "message10": "The Date of Entry should be 6 months before the Passport Expiry Date and up to 1 year from the current date",
+        "message11": "Maximum length of stay can be 30 days for 1 month single/multiple entry visa and 90 days for 3 month single/multiple entry visa"
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "accommodationDetails": {
+    "headerLabel": {
+      "label1": "Accommodation Details"
+    },
+    "formLabel":{
+        "label1": "Address line 1",
+        "label2": "Road",
+        "label3": "Tambol/Khwaeng (Sub-District)",
+        "label4": "Amphoe/Khet (District)",
+        "label5": "Changwat (Province)",
+        "label6": "Zip Code",
+        "label8": "Reference person's full name",
+        "label9": "Reference person's contact number"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": "Add Applicant"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "errorMessages": {
+    "required": "Mandatory field cannot be left blank",
+    "password": {
+      "pattern": "Please enter a valid password"
+    },
+    "username": {
+      "pattern": "Please enter a valid username"
+    },
+    "salutationId": {
+      "required": "Please select Salutation"
+    },
+    "sex": {
+      "required": "Please select sex"
+    },
+    "dateOfBirth": {
+      "required": "Please select date of birth"
+    },
+    "nationalityId": {
+      "required": "Please select Nationality"
+    },
+    "maritalStatus": {
+      "required": "Please select Civil Status"
+    },
+    "profession": {
+      "required": "Please select Profession"
+    },
+    "resCountryId": {
+      "required": "Please select country of residency"
+    },
+    "birthCountryId": {
+      "required": "Please select country of birth"
+    },
+    "isdCode": {
+      "required": "Please select ISD Code"
+    },
+    "occupationId": {
+      "required": "Please select occupation"
+    },
+    "incomeId": {
+      "required": "Please select yearly income"
+    },
+    "relationshipId": {
+      "required": "Please select Relationship"
+    },
+    "firstName": {
+      "pattern": "Please enter a valid first name",
+      "maxLength": "Name can be max 40 characters long"
+    },
+    "middleName": {
+      "pattern": "Please enter a valid middle name"
+    },
+    "surName": {
+      "pattern": "Please enter a valid surname",
+      "maxLength": "Surname can be max 40 characters long"
+    },
+    "address": {
+      "pattern": "Please enter a valid address",
+      "maxLength": "Address can be max 30 characters long"
+    },
+    "stateOrCity": {
+      "pattern": "Please enter a valid state or city"
+    },
+    "passportNumber": {
+      "pattern": "Please enter valid Passport Number"
+    },
+    "nationalIdNumber": {
+      "pattern": "Please enter valid National identity number"
+    },
+    "dateOfIssues": {
+      "pattern": " Please Enter or Select valid Passport issue date."
+    },
+    "email": {
+      "pattern": "Please enter a valid email",
+      "maxLength": "Email address can be max 120 characters long"
+    },
+    "mobile": {
+      "pattern": "Please enter a valid mobile number",
+      "maxLength": "Mobile number can be max 12 number long",
+      "minLength": "Mobile number should be more than 7 character long"
+    },
+    "placeOfIssue": {
+      "pattern": "Please enter a valid place of issue",
+      "maxLength": "Place of issue can be max 40 characters long"
+    },
+    "placeOfBirth": {
+      "pattern": "Please enter a valid place of birth",
+      "maxLength": "Place of birth can be max 40 characters long"
+    },
+    "number": {
+      "pattern": "Only numeric values are allowed"
+    },
+    "webRefNumber": {
+      "pattern": "Please enter a valid Web ref number"
+    },
+    "inwardNumber": {
+      "pattern": "Please enter a valid inward number"
+    },
+    "genericPattern": "Please enter a valid value",
+    "noDataFound": "No Application(s) Found.",
+    "assignerrorMessage": "Please select appraisal officer and minimum one application",
+    "noMoreDataFound": "No More Data Found.",
+    "noRecordFound": "No Record Found",
+    "minChar": "Must be at least 8 characters!",
+    "minOneNumber": " Must contain at least 1 number!",
+    "minOneCapital": "Must contain at least 1 in Capital Case!",
+    "minOneSmallCase": "Must contain at least 1 Letter in Small Case!",
+    "minOneSpecialChar": "Must contain at least 1 Special Character!",
+    "PasswordMisMatch": "Password MisMatch.",
+    "minOneParamMesg": "Please enter minimum one value for search.",
+    "internetConnectionMesg": "Please check your internet connection"
+  },
+  "commonSections": {
+    "headerLabel": {
+      "label1": "Your Session is About to Expire!",
+      "label2": "Confirmation"
+    },
+    "formLabel": {
+      "label1": "Select",
+      "label2": "Enter value",
+      "label3": "DD/MM/YYYY"
+    },
+    "placeHolder": {
+      "label1": "Enter first name",
+      "label2": "Enter last name",
+      "label3": "Enter email id",
+      "label4": "Country Code",
+      "label5": "Enter mobile number",
+      "label6": "Nationality",
+      "label7": "Residency country",
+      "label8": "Country of application",
+      "label9": "Visa category",
+      "label10": "Visa type",
+      "label11": "Passport sample",
+      "label12": "Enter given name",
+      "label13": "Enter surname",
+      "label14": "Gender",
+      "label15": "Date of birth",
+      "label16": "Country of birth",
+      "label17": "Nationality at Birth",
+      "label18": "Nationality",
+      "label19": "Passport type",
+      "label20": "Enter passport number",
+      "label21": "Expiry date of Passport",
+      "label22": "Issuing Authority",
+      "label23": "Enter permanent address",
+      "label24": "Proposed date of entry",
+      "label25": "Enter proposed Length of Stay (in days)",
+      "label26": "Enter proposed temporary address",
+      "label27": "Enter Hosting organization or individual in Vietnam",
+      "label28": "Enter name of hosting organization",
+      "label29": "Enter address of hosting organization/individual",
+      "label30": "Enter hosting individual (Full Name)",
+      "label31": "Enter relationship to the applicant",
+      "label32": "Purpose of entry",
+      "label33": "Have you ever visited",
+      "label34": "Enter name and address of employer",
+      "label35": "Religion",
+      "label38": "Enter current occupation/profession",
+      "label39": "Enter OTP",
+      "label40": "Enter order reference number"
+    },
+    "pageDetails": {
+      "para1": "Your session is expiring soon.",
+      "para2": "Are you sure you want to delete?",
+      "para3": "oops! page not found"
+    },
+    "buttons": {
+      "button1": "Stay Connected",
+      "button2": "Logout",
+      "button3": "Cancel",
+      "button4": "Confirm",
+      "button5": "Login",
+      "button6": "Sign In",
+      "button7": "Sign Up",
+      "button8": "Go Back",
+      "button9": "Save and Continue",
+      "button10": "Save and continue later",
+      "button11": "Save and Add Applicant",
+      "button12": "Save as Draft",
+      "button13": "Save Application as Draft",
+      "button14": "Yes",
+      "button15": "No",
+      "button16": "Save",
+      "button17": "View",
+      "button18": "Replace",
+      "button19": "Continue",
+      "button20": "Preview",
+      "button21": "Apply Now",
+      "button22": "Proceed to pay",
+      "button23": "Please retry",
+      "button24": "Ok",
+      "button25": " click here to upload pending document",
+      "button27": "Let's get started",
+      "button28": "Submit"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Application saved as Draft successfully"
+      },
+      "errorMessages": {
+        "message1": "Passport issue date should be less than Passport expiry date",
+        "message2": "E-VOA can be applied for stay upto 15 days",
+        "message3": "Departure time should be after Arrival time",
+        "message4": "Please complete mandatory details for all applicants",
+        "message5": "OTP length must be 6 digits",
+        "message6": "OTP must be a number",
+        "message7": "Arrival datetime of all applicants must be equal or greater than current datetime",
+        "message8": "Arrival time must be equal or after current time",
+        "message9": "Passport Expiry Date should be One Month after Arrival Date",
+        "message10": "Date of Birth should be before current date",
+        "message11": "Passport issue date should be after Date Of Birth and before Current Date",
+        "message12": "Date of birth should be before Passport issue date",
+        "message13": "Minor age cannot be more than 18",
+        "message14": "Passport Expiry Date should be after Passport Issue Date",
+        "message15": "Passport Expiry Date should be after current date",
+        "message16": "Passport Issue Date should be before or equal to current date",
+        "message17": "Date Of Birth should be before the current date",
+        "message18": "Please correct the information",
+        "message19": "Please enter a valid Date of Birth",
+        "message20": "Please enter a valid Proposed Date of Entry",
+        "message21": "Please enter a valid Expiry Date of Passport",
+        "message22": "Passport Expiry Date should be 6 months after the Date of Entry",
+        "message24": "Please enter or select valid visa expiry date"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "patternMessages": {
+        "message1": "Please enter a valid Email Id",
+        "message2": "Please enter a valid Home Address",
+        "message3": "Please enter a valid state or city",
+        "message4": "Please enter a valid Given Name",
+        "message5": "Please enter a valid name and address",
+        "message6": "Please enter a valid Place of birth",
+        "message7": "Please enter a valid Phone Number",
+        "message8": "Please enter a valid First name",
+        "message9": "Please enter a valid Former first name",
+        "message10": "Please enter a valid middle name",
+        "message11": "Please enter a valid Former middle name",
+        "message12": "Please enter a valid Surname",
+        "message13": "Please enter a valid Former surname",
+        "message14": "Please enter a valid Place of Issue",
+        "message15": "Please enter or select valid Passport issue date",
+        "message16": "Please enter or select valid Passport expiry date",
+        "message17": "Please enter a valid Passport Number",
+        "message18": "Please enter a valid Flight Number",
+        "message19": "Please enter a valid next city",
+        "message20": "Please enter a valid data",
+        "message21": "Please enter a valid Pincode",
+        "message22": "Entered value can be max 30 characters long",
+        "message23": "Entered value should be more than 1 character long",
+        "message24": "Entered value can be max 50 characters long",
+        "message25": "Entered value can be max 12 numbers long",
+        "message26": "Entered value should be more than 4 character long",
+        "message27": "Entered value should be more than 7 character long",
+        "message28": "Only numeric values are allowed",
+        "message29": "Please enter a valid Passport Number",
+        "message30": "Entered value can be max 9 characters long",
+        "message31": "Entered value can be max 12 numbers long",
+        "message32": "Entered value should be more than 7 character long",
+        "message33": "Please enter valid Phone Number",
+        "message34": "Please enter a valid Name and Address of Employer",
+        "message35": "Please enter a valid Proposed temporary address in Vietnam",
+        "message36": "Please enter a valid Address of Hosting Organization/Individual",
+        "message37": "Please enter a valid Name",
+        "message38": "Please enter a valid Name of Hosting Organization",
+        "message39": "Please enter a valid Relationship",
+        "message40": "Please enter a valid Length of Stay",
+        "message41": "Please enter a valid Current Occupation/Profession",
+        "message42": "Please enter a valid Country Code"
+      },
+      "requiredMessages": {
+        "message1": "Mandatory field cannot be left blank",
+        "message2": "Please select Nationality",
+        "message3": "Please select country of application",
+        "message4": "Please select country of residence",
+        "message5": "Please select purpose of visit",
+        "message6": "Please select occupation",
+        "message7": "Please select yearly income",
+        "message8": "Please select gender",
+        "message9": "Please select date of birth",
+        "message10": "Please select valid Passport issue date",
+        "message11": "Please select valid Passport expiry date",
+        "message12": "Please fill all the mandatory details to proceed"
+      },
+      "apiErrorMessages": {
+        "message1": "Oops! something went wrong, Please try again or contact Administrator.",
+        "message2": "Account has been locked. An email has been sent to your registered Email Id",
+        "message3": "Your account has been activated. Please login",
+        "message4": "Account Already Activated"
+      }
+    }
+  },
+  "passportDetails": {
+    "headerLabel": {
+      "label1": "Applicant Details"
+    },
+    "formLabel": {
+      "label1": "Given Name",
+      "label2": "Surname",
+      "label3": "Gender",
+      "label4": "Date of Birth",
+      "label5": "Country of Birth",
+      "label6": "Nationality at Birth",
+      "label7": "Current Nationality",
+      "label8": "Type of Passport",
+      "label9": "Passport Number",
+      "label10": "Expiry Date of Passport",
+      "label11": "Issuing Authority",
+      "label12": "Home Address (Permanent Address)",
+      "label14": "Marital Status",
+      "label15": "Passport Issued At",
+      "label16": "Relationship",
+      "label17": "Date of Issue",
+      "label18": "Middle Name",
+      "label19": "Title",
+      "label20": "Email Id",
+      "label21": "Mobile Number",
+      "label22": "Occupation"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "additionalDetails": {
+    "headerLabel": {
+      "label1": "Additional Details"
+    },
+    "formLabel": {
+      "label1": "Country of Application",
+      "label2": "Purpose of Entry",
+      "label3": "Have you ever visited Vietnam",
+      "label4": "Current Occupation/Profession",
+      "label5": "Name and Address of Employer",
+      "label6": "Religion"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": "Save and Add Applicant"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "eligibilityCriteria": {
+    "headerLabel": {
+      "label1": "Eligibility Criteria"
+    },
+    "formLabel": {
+      "label1": "Nationality",
+      "label2": "Visa Type",
+      "label3": "Visa Category",
+      "label4": "Country of Application",
+      "label5": "Country of Destination",
+      "label6": "Current Visa Category",
+      "label7": "Country Of Residence",
+      "label8": "Current Location",
+      "label9": "Service Type",
+      "label10": "Applying Location",
+      "label11": "Stamping Location",
+      "label12": "New Visa Category",
+      "label13": "New Visa - Sub Category",
+      "label14": "Current Visa Expiry Date",
+      "label15": "Email",
+      "label16": "Mobile",
+      "label17": "Current Visa Sub Category"
+    },
+    "messages": {
+      "infoMessages": {
+        "message6": "Applicant must get visa stamping and must have address in Bangkok only.",
+        "message7":"Applicant must have address in Bangkok only."
+      }
+    }
+  },
+  "documentUpload": {
+    "headerLabel": {
+      "label1": "Upload Document",
+      "label2": "Delete Document",
+      "label3": "Replace Document",
+      "label4": "Preview",
+      "label5": "Preview Document"
+    },
+    "formLabel": {
+      "label1": "Passport Bio Page",
+      "label2": "Passport Cover",
+      "label3": "Photo",
+      "label4": "Arrival Flight",
+      "label5": "Departure Flight",
+      "label6": "Accommodation",
+      "label7": "Copy information from"
+    },
+    "pageDetails": {
+      "para1": "Please upload the required documents",
+      "para2": "{{fileTypes}} files upto {{allowedMaxFileSize}} MB",
+      "para3": "PDF files upto {{filesize}} MB",
+      "para4": "If your arrival and departure tickets are in the same PDF file, please tick the checkbox.",
+      "para5": "Click to see the sample file",
+      "para6": "Are you sure you want to delete document?",
+      "para7": "Are you sure you want to replace document?",
+      "para8": "Are you sure you want to upload a different departure document",
+      "para9": "Are you sure you want to upload a different arrival document",
+      "para10": "<span>I have read the </span><span class=''c-brand-orange text-decoration-underline cursor-pointer''>instructions</span> specific to each\n        application type."
+    },
+    "buttons": {
+      "button1": "Choose file",
+      "button2": "Replace file",
+      "button3": "Add More Files",
+      "button4": "Edit & upload"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Document Uploaded Successfully."
+      },
+      "errorMessages": {
+        "message1": "Please select document of {{fileTypes}} type and of size upto {{allowedMaxFileSize}} MB",
+        "message2": "Please choose only 1 file.",
+        "message3": "Document already uploaded. Please delete existing document first.",
+        "message4": "Invalid file name",
+        "message5": "Please upload the document before proceeding",
+        "message6": "Please select only one document to upload"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "Unable to process document"
+      }
+    },
+    "DocumentDetails": {
+      "label1": "Instructions",
+      "label2": "Image background should be",
+      "label3": "Please use the crop window (dotted line window) to select the area in the photo",
+      "label4": "Click 'Upload' button to Upload the image",
+      "label5": "This image will be Uploaded on the Thailand E-VISA application",
+      "label6": "Have you read the photo specifications? ",
+      "label7": "Notes:",
+      "label8": "Uploaded file size should not exceed [5120, 5120, 5120, 5120, 2048]KB",
+      "label9": "Time limit for photo editing will be 20 minute",
+      "label10": "Minimum file dimensions should be",
+      "label11": "File formats supported: ['JPEG', 'JPG', 'PNG', 'BMP']",
+      "label12": "Upload",
+      "label13": "white",
+      "label14": "in colour",
+      "label15": "Choose file and crop: "
+    }
+  }
+}

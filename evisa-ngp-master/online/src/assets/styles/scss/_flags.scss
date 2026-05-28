@@ -1,0 +1,304 @@
+@import "prefix/dmv";
+
+/* dropdown-flags */
+.flags {
+    &[title] {
+        & .mat-option-text {
+            padding-left: 45px;
+            line-height: 25px;
+        }
+
+        & .mat-form-field-wrapper,
+        & .mat-option-text {
+            background: url('#{$static-img}/flags.png') no-repeat;
+            background-position-x: left;
+        }
+    }
+
+    &[title^="undefined"] .mat-form-field-wrapper,
+    &[title^="null"] .mat-form-field-wrapper {
+        background-image: none;
+    }
+}
+
+@mixin country-position($country, $postion) {
+    .flags {
+        &[title^="#{$country}"] .mat-form-field-wrapper {
+            background-position-x: 12px;
+            background-position-y: $postion + 10px;
+
+            & .mat-input-element {
+                padding-left: 40px;
+                line-height: 17px;
+            }
+        }
+
+        &[title="#{$country}"] .mat-option-text {
+            background-position-y: $postion;
+        }
+
+    }
+}
+
+
+div {
+    @include country-position(AFGHANISTAN, -772px);
+    @include country-position(ÅLAND ISLANDS, -1156px);
+    @include country-position(ALBANIA, -868px);
+    @include country-position(ALGERIA, -2468px);
+    @include country-position(AMERICAN SAMOA, -7652px);
+    @include country-position(ANDORRA, -708px);
+    @include country-position(ANGOLA, -932px);
+    @include country-position(ANGUILLA, -836px);
+    @include country-position(ANTARCTICA, -964px);
+    @include country-position(ANTIGUA AND BARBUDA, -804px);
+    @include country-position(ARGENTINA, -996px);
+    @include country-position(ARMENIA, -900px);
+    @include country-position(ARUBA, -1124px);
+    @include country-position(AUSTRALIA, -1092px);
+    @include country-position(AUSTRIA, -1060px);
+    @include country-position(AZERBAIJAN, -1188px);
+    @include country-position(BAHAMAS, -1636px);
+    @include country-position(BAHRAIN, -1412px);
+    @include country-position(BANGLADESH, -1284px);
+    @include country-position(BARBADOS, -1252px);
+    @include country-position(BELARUS, -1732px);
+    @include country-position(BELGIUM, -1316px);
+    @include country-position(BELIZE, -1764px);
+    @include country-position(BENIN, -1476px);
+    @include country-position(BERMUDA, -1508px);
+    @include country-position(BHUTAN, -1668px);
+    @include country-position(BOLIVIA, -1572px);
+    @include country-position(BOLIVIA (PLURINATIONAL STATE OF), -1572px);
+    @include country-position(BONAIRE, SINT EUSTATIUS AND SABA, -5508px);
+    @include country-position(BOSNIA AND HERZEGOVINA, -1220px);
+    @include country-position(BOTSWANA, -1700px);
+    @include country-position(BOUVET ISLAND, -5540px);
+    @include country-position(BRAZIL, -1604px);
+    @include country-position(BRITISH INDIAN OCEAN TERRITORY, -7972px);
+    @include country-position(BRUNEI, -1540px);
+    @include country-position(BRUNEI DARUSSALAM, -8004px);
+    @include country-position(BULGARIA, -1380px);
+    @include country-position(BURKINA FASO, -1348px);
+    @include country-position(BURUNDI, -1444px);
+    @include country-position(CAMBODIA, -4068px);
+    @include country-position(CABO VERDE, -2212px);
+    @include country-position(CAMEROON, -2052px);
+    @include country-position(CANADA, -1796px);
+    @include country-position(CAPE VERDE, -2212px);
+    @include country-position(CAYMAN ISLANDS, -4292px);
+    @include country-position(CENTRAL AFRICAN REPUBLIC, -1860px);
+    @include country-position(CHAD, -6148px);
+    @include country-position(CHILE, -2020px);
+    @include country-position(CHINA, -2084px);
+    @include country-position(CHRISTMAS ISLAND, -8036px);
+    @include country-position(COCOS (KEELING) ISLANDS, -8068px);
+    @include country-position(COLOMBIA, -2116px);
+    @include country-position(COMOROS, -4132px);
+    @include country-position(CONGO (DEMOCRATIC REPUBLIC OF THE), -1828px);
+    @include country-position(CONGO (REPUBLIC OF THE), -1892px);
+    @include country-position(COOK ISLANDS, -1988px);
+    @include country-position(COSTA RICA, -2148px);
+    @include country-position("CÔTE D'IVOIRE", -1956px);
+    @include country-position(CROATIA, -3492px);
+    @include country-position(CUBA, -2180px);
+    @include country-position(CURAÇAO, -7844px);
+    @include country-position(CYPRUS, -2244px);
+    @include country-position(CZECH REPUBLIC, -2276px);
+    @include country-position(DENMARK, -2372px);
+    @include country-position(DJIBOUTI, -2340px);
+    @include country-position(DOMINICA, -2404px);
+    @include country-position(DOMINICAN REPUBLIC, -2436px);
+    @include country-position(ECUADOR, -2500px);
+    @include country-position(EGYPT, -2564px);
+    @include country-position(EL SALVADOR, -6724px);
+    @include country-position(EQUATORIAL GUINEA, -3236px);
+    @include country-position(ERITREA, -2628px);
+    @include country-position(ESTONIA, -2532px);
+    @include country-position(ETHIOPIA, -2692px);
+    @include country-position(FALKLAND ISLANDS (MALVINAS), -8100px);
+    @include country-position(FAROE ISLANDS, -2820px);
+    @include country-position(FIJI, -2756px);
+    @include country-position(FINLAND, -2724px);
+    @include country-position(FRANCE, -2852px);
+    @include country-position(FRENCH GUIANA, -8132px);
+    @include country-position(FRENCH POLYNESIA, -5764px);
+    @include country-position(FRENCH SOUTHERN TERRITORIES, -8164px);
+    @include country-position(GABON, -2884px);
+    @include country-position(GAMBIA, -3140px);
+    @include country-position(GEORGIA, -2980px);
+    @include country-position(GERMANY, -2308px);
+    @include country-position(GHANA, -3044px);
+    @include country-position(GIBRALTAR, -3076px);
+    @include country-position(GREECE, -3268px);
+    @include country-position(GREENLAND, -3108px);
+    @include country-position(GRENADA, -2948px);
+    @include country-position(GUADELOUPE, -8196px);
+    @include country-position(GUAM, -3332px);
+    @include country-position(GUATEMALA, -3300px);
+    @include country-position(GUERNSEY, -3012px);
+    @include country-position(GUINEA, -3172px);
+    @include country-position(GUINEA-BISSAU, -3364px);
+    @include country-position(GUYANA, -3396px);
+    @include country-position(HAITI, -3524px);
+    @include country-position(HEARD ISLAND AND MCDONALD ISLANDS, -1092px);
+    @include country-position(HONDURAS, -3460px);
+    @include country-position(HONG KONG, -3428px);
+    @include country-position(HUNGARY, -3556px);
+    @include country-position(ICELAND, -3812px);
+    @include country-position(INDIA, -3716px);
+    @include country-position(INDONESIA, -3620px);
+    @include country-position(IRAN, -3780px);
+    @include country-position(IRAQ, -3748px);
+    @include country-position(IRELAND, -3620px);
+    @include country-position(ISLE OF MAN, -3684px);
+    @include country-position(ISRAEL, -3652px);
+    @include country-position(ITALY, -3844px);
+    @include country-position(JAMAICA, -3908px);
+    @include country-position(JAPAN, -3972px);
+    @include country-position(JERSEY, -3876px);
+    @include country-position(JORDAN, -3940px);
+    @include country-position(KAZAKHSTAN, -4324px);
+    @include country-position(KENYA, -4004px);
+    @include country-position(KIRIBATI, -4100px);
+    @include country-position("KOREA (DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA)", -4196px);
+    @include country-position(KOREA (REPUBLIC OF KOREA), -4228px);
+    @include country-position(KOSOVO, -324px);
+    @include country-position(KUWAIT, -4260px);
+    @include country-position(KYRGYZSTAN, -4036px);
+    @include country-position(LAOS, -4356px);
+    @include country-position(LATVIA, -4644px);
+    @include country-position(LEBANON, -4388px);
+    @include country-position(LESOTHO, -4548px);
+    @include country-position(LIBERIA, -4516px);
+    @include country-position(LIBYA, -4676px);
+    @include country-position(LIECHTENSTEIN, -4452px);
+    @include country-position(LITHUANIA, -4580px);
+    @include country-position(LUXEMBOURG, -4612px);
+    @include country-position(MACAO, -4996px);
+    @include country-position(MACEDONIA (THE FORMER YUGOSLAV REPUBLIC OF), -4868px);
+    @include country-position(MADAGASCAR, -4804px);
+    @include country-position(MALAWI, -5220px);
+    @include country-position(MALAYSIA, -5284px);
+    @include country-position(MALDIVES, -5188px);
+    @include country-position(MALI, -4900px);
+    @include country-position(MALTA, -5124px);
+    @include country-position(MARSHALL ISLANDS, -4836px);
+    @include country-position(MARTINIQUE, -5028px);
+    @include country-position(MAURITANIA, -5060px);
+    @include country-position(MAURITIUS, -5156px);
+    @include country-position(MAYOTTE, -8228px);
+    @include country-position(MEXICO, -5252px);
+    @include country-position(MICRONESIA (FEDERATED STATES OF), -2788px);
+    @include country-position(MOLDOVA, -708px);
+    @include country-position(MOLDOVA (REPUBLIC OF), -708px);
+    @include country-position(MONACO, -3588px);
+    @include country-position(MONGOLIA, -4964px);
+    @include country-position(MONTENEGRO, -4772px);
+    @include country-position(MONTSERRAT, -5092px);
+    @include country-position(MOROCCO, -4708px);
+    @include country-position(MOZAMBIQUE, -5316px);
+    @include country-position(MYANMAR, -4932px);
+    @include country-position(NAMIBIA, -5348px);
+    @include country-position(NAURU, -5604px);
+    @include country-position(NEPAL, -5572px);
+    @include country-position(NETHERLANDS, -5508px);
+    @include country-position(NEW CALEDONIA, -5380px);
+    @include country-position(NEW ZEALAND, -5632px);
+    @include country-position(NICARAGUA, -5476px);
+    @include country-position(NIGER, -5412px);
+    @include country-position(NIGERIA, -5444px);
+    @include country-position(NIUE, -7908px);
+    @include country-position(NORFOLK ISLAND, -8260px);
+    @include country-position(NORTHERN MARIANA ISLANDS, -8292px);
+    @include country-position(NORWAY, -5540px);
+    @include country-position(OMAN, -5668px);
+    @include country-position(PAKISTAN, -5860px);
+    @include country-position(PALAU, -6020px);
+    @include country-position(PALESTINIAN TERRITORIES, -5956px);
+    @include country-position(PALESTINE, STATE OF, -6372px);
+    @include country-position(PANAMA, -5700px);
+    @include country-position(PAPUA NEW GUINEA, -5796px);
+    @include country-position(PARAGUAY, -6052px);
+    @include country-position(PEOPLES REPUBLIC OF CHINA, -2084px);
+    @include country-position(PERU, -5732px);
+    @include country-position(PHILIPPINES, -5828px);
+    @include country-position(PITCAIRN, -8324px);
+    @include country-position(POLAND, -5892px);
+    @include country-position(PORTUGAL, -5988px);
+    @include country-position(PUERTO RICO, -5924px);
+    @include country-position(QATAR, -6084px);
+    @include country-position(RÉUNION, -6116px);
+    @include country-position(ROMANIA, -6148px);
+    @include country-position(RUSSIAN FEDERATION, -6212px);
+    @include country-position(RWANDA, -6244px);
+    @include country-position(SAINT BARTHÉLEMY, -8354px);
+    @include country-position(SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA, -8388px);
+    @include country-position(SAINT KITTS AND NEVIS, -4164px);
+    @include country-position(SAINT LUCIA, -4420px);
+    @include country-position(SAINT MARTIN (FRENCH PART), -7812px);
+    @include country-position(SAINT PIERRE AND MIQUELON, -324px);
+    @include country-position(SAINT VINCENT AND THE GRENADINES, -7460px);
+    @include country-position(SAMOA, -7652px);
+    @include country-position(SAN MARINO, -6564px);
+    @include country-position(SAO TOME AND PRINCIPE, -6692px);
+    @include country-position(SAUDI ARABIA, -6276px);
+    @include country-position(SENEGAL, -6596px);
+    @include country-position(SERBIA, -6180px);
+    @include country-position(SEYCHELLES, -6340px);
+    @include country-position(SIERRA LEONE, -6532px);
+    @include country-position(SINGAPORE, -6436px);
+    @include country-position(SINT MAARTEN (DUTCH PART), -7812px);
+    @include country-position(SLOVAKIA, -6500px);
+    @include country-position(SLOVENIA, -6468px);
+    @include country-position(SOLOMON ISLANDS, -6308px);
+    @include country-position(SOMALIA, -6628px);
+    @include country-position(SOUTH AFRICA, -7716px);
+    @include country-position(SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS, -8420px);
+    @include country-position(SOUTH SUDAN, -7876px);
+    @include country-position(SPAIN, -2660px);
+    @include country-position(SRI LANKA, -4484px);
+    @include country-position(SUDAN, -6372px);
+    @include country-position(SURINAME, -6660px);
+    @include country-position(SVALBARD AND JAN MAYEN, -5540px);
+    @include country-position(SWAZILAND, -6788px);
+    @include country-position(SWEDEN, -6404px);
+    @include country-position(SWITZERLAND, -1924px);
+    @include country-position(SYRIAN ARAB REPUBLIC, -6756px);
+    @include country-position(TAIWAN, -7204px);
+    @include country-position(TAJIKISTAN, -6948px);
+    @include country-position(TANZANIA, -7236px);
+    @include country-position(TANZANIA, UNITED REPUBLIC OF, -7236px);
+    @include country-position(THAILAND, -6916px);
+    @include country-position(TIMOR-LESTE, -6980px);
+    @include country-position(TOGO, -6884px);
+    @include country-position(TOKELAU, -8452px);
+    @include country-position(TONGA, -7076px);
+    @include country-position(TRINIDAD AND TOBAGO, -7140px);
+    @include country-position(TUNISIA, -7044px);
+    @include country-position(TURKEY, -7108px);
+    @include country-position(TURKMENISTAN, -7012px);
+    @include country-position(TURKS AND CAICOS ISLANDS, -6820px);
+    @include country-position(TUVALU, -7172px);
+    @include country-position(UGANDA, -7300px);
+    @include country-position(UKRAINE, -7268px);
+    @include country-position(UNITED ARAB EMIRATES, -740px);
+    @include country-position(UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND, -2916px);
+    @include country-position(UNITED STATES MINOR OUTLYING ISLANDS, -8484px);
+    @include country-position(UNITED STATES OF AMERICA, -7332px);
+    @include country-position(URUGUAY, -7364px);
+    @include country-position(UZBEKISTAN, -7396px);
+    @include country-position(VANUATU, -7620px);
+    @include country-position(VATICAN CITY, -7428px);
+    @include country-position(VATICAN CITY STATE, -7428px);
+    @include country-position(VENEZUELA, -7492px);
+    @include country-position(VENEZUELA (BOLIVARIAN REPUBLIC OF), -8548px);
+    @include country-position(VIETNAM, -7588px);
+    @include country-position(VIRGIN ISLANDS (BRITISH), -7524px);
+    @include country-position("VIRGIN ISLANDS (U.S.)", -8516px);
+    @include country-position(WALLIS AND FUTUNA, -8580px);
+    @include country-position(WESTERN SAHARA, -2596px);
+    @include country-position(YEMEN, -7684px);
+    @include country-position(ZAMBIA, -7748px);
+    @include country-position(ZIMBABWE, -7780px);
+}

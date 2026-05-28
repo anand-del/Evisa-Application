@@ -1,0 +1,56 @@
+<div class="mat-modal-container">
+  <div class="position-absolute top-10 right-10">
+    <button class="position-relative bg-transparent border-0 p-0 focus-none z-index-999" mat-dialog-close>
+      <img class="cursor-pointer" src="{{getGlobalImagePath}}/close-btn.png" alt="close-btn">
+    </button>
+  </div>
+  <h1 class="fs-24 fs-md-42 mb-10 pr-18">    
+    <img class="max-w-30 max-md-w-50 mr-12" src="{{getGlobalImagePath}}/services-icon.png" alt="services-icon">
+    <span>{{service?.serviceName}}</span>
+  </h1>
+  <hr class="my-20">
+  <mat-dialog-content>
+    <div class="row mb-15">
+      <div class="col-sm-5 col-md-6 col-lg-7 col-xl-8">
+        <h2 class="fs-18 fs-md-24 mb-10">{{'reviewAndPayment.formLabel.label16' | translate}}</h2>
+        <p class="c-brand-grey-para">{{service?.serviceDesc}}<span *ngIf="service?.isMandatory"
+            class="asterisk">*</span></p>
+      </div>
+      <div class="col-sm-7 col-md-6 col-lg-5 col-xl-4">
+        <div class="fs-18 fs-md-24 mb-0 mb-sm-10">
+          <span class="d-inline-block">{{currency}}</span>
+          <span class="d-inline-block text-right px-5 min-w-100 min-md-w-130">{{ utilityService.setComma(service?.adultfees) }}</span>
+          <span class="d-inline-block">{{'reviewAndPayment.formLabel.label17' | translate}}</span>
+        </div>
+        <!-- TODO check -->
+      </div>
+    </div>
+    <hr class="my-15 d-sm-none">
+    <div class="row mb-15" *ngFor="let tax of service?.taxArr;let i =index;trackBy: trackByFn">
+      <div class="col-sm-5 col-md-6 col-lg-7 col-xl-8">
+        <h2 class="fs-18 fs-md-24 mb-10">{{tax?.taxName}}</h2>
+      </div>
+      <div class="col-sm-7 col-md-6 col-lg-5 col-xl-4">
+        <div class="fs-18 fs-md-24 mb-0 mb-sm-10">
+          <span class="d-inline-block">{{currency}}</span>
+          <span class="d-inline-block text-right px-5 min-w-100 min-md-w-130">{{ utilityService.setComma(tax?.taxAmount) }}</span>
+        </div>
+      </div>
+    </div>
+    <hr class="my-15 d-sm-none">
+    <div class="row align-items-center">
+      <div class="col-12 col-md-6 col-lg-7 col-xl-8">
+        <p class="c-brand-grey-para mb-md-0">{{'reviewAndPayment.pageDetails.para5' | translate}}</p>
+      </div>
+      <div class="col-12 col-md-6 col-lg-5 col-xl-4">
+        <button (click)="onAddClick()" *ngIf="!service?.isPriority" mat-raised-button
+          class="btn mat-btn-lg btn-block btn-brand-orange"
+          data-dismiss="modal">{{'reviewAndPayment.buttons.button2' | translate}}</button>
+        <button *ngIf="service?.isPriority" mat-raised-button
+          matTooltip="{{'reviewAndPayment.pageDetails.para4' | translate}}" matTooltipPosition="above"
+          #smsTooltip="matTooltip"
+          class="btn mat-btn-lg btn-block bg-brand-green text-white lh-32 min-w-70 fs-18 ff-900">✓</button>
+      </div>
+    </div>
+  </mat-dialog-content>
+</div>

@@ -1,0 +1,86 @@
+<div class="admiSlotwrap">
+<div class="container">
+    <form [formGroup]="allocateslotform" (ngSubmit)="allocateslotformSubmit()" autocomplete="off">
+        <h3 class="mainHeading">{{ 'allocate-slot.headerLabel.label1'| translate }}</h3>
+        <div class="row align-items-end no-gutters flex-nowrap mobileGrid">
+            <div class="col mb-15">
+                <mat-form-field appearance="outline">
+                    <mat-label>{{ 'allocate-slot.formLabel.label1'| translate }}</mat-label>
+                    <input [min]="minDate" [formControlName]="'fromDate'"  matInput [matDatepicker]="fromDate" controlName="fromDate" readonly>
+                    <mat-datepicker-toggle matSuffix [for]="fromDate"></mat-datepicker-toggle>
+                    <mat-datepicker #fromDate></mat-datepicker>
+                  </mat-form-field>
+            </div>
+            <div class="col ml-10 mr-15 mb-15">
+                <mat-form-field appearance="outline"  controlName="toDate">
+                    <mat-label>{{ 'allocate-slot.formLabel.label2'| translate }}</mat-label>
+                    <input [min]="minDate" [formControlName]="'toDate'" matInput [matDatepicker]="toDate" readonly>
+                    <mat-datepicker-toggle matSuffix [for]="toDate"></mat-datepicker-toggle>
+                    <mat-datepicker #toDate></mat-datepicker>
+                  </mat-form-field>
+            </div>
+            <div class="col mb-15">
+                <mat-form-field appearance="outline" controlName="refDate">
+                    <mat-label>{{ 'allocate-slot.formLabel.label3'| translate }}</mat-label>
+                    <input matInput [matDatepicker]="refDate" [formControlName] = "'refDate'"
+                     (dateChange)="addReferenceDate('change', $event)" readonly>
+                    <mat-datepicker-toggle matSuffix [for]="refDate"></mat-datepicker-toggle>
+                    <mat-datepicker #refDate></mat-datepicker>
+                  </mat-form-field>
+            </div>
+        </div>
+        <div *ngIf="refDateFlag">
+            <div class="row align-items-end no-gutters flex-nowrap mobileGrid1">
+                <div class="col mr-15 mb-15">
+                    <mat-form-field appearance="outline">
+                        <mat-select placeholder="Visa Group" [formControlName]="'visaGroup'">
+                            <mat-option *ngFor="let visaGroup of visaGroupList" [(value)]="visaGroup.Id">{{visaGroup.Name}}</mat-option>
+                        </mat-select>
+                    </mat-form-field>
+                </div>
+                <div class="col mb-15">
+                    <mat-form-field appearance="outline">
+                        <mat-select placeholder="Visa Type" [formControlName]="'allocationCategory'">
+                            <mat-option *ngFor="let allocationCategory of visaTypeList" [(value)]="allocationCategory.id">{{allocationCategory.name}}</mat-option>
+                        </mat-select>
+                    </mat-form-field>
+                </div>
+            </div>
+    
+            <div class="row align-items-end no-gutters flex-nowrap mobileGrid1">
+                <div class="col mr-15 mb-15">
+                    <mat-form-field appearance="outline">
+                        <mat-select placeholder="Time Band"  [formControlName]="'timeBands'"  multiple>
+                            <mat-option *ngFor="let time of timeBands" [(value)]="time.Id">{{time.StartTime}}</mat-option>
+                        </mat-select>
+                    </mat-form-field>
+                </div>
+                <div class="col mb-15">
+                    <mat-form-field appearance="outline" class="w-100">
+                        <mat-label>{{ 'allocate-slot.placeHolder.label1'| translate }} </mat-label>
+                        <input type="number" minlength="0" maxlength="3" 
+                            placeholder="{{ 'allocate-slot.placeHolder.label1' | translate }}" matInput
+                            [formControlName]="'seatCount'" />
+                    </mat-form-field>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="row align-items-end no-gutters flex-nowrap">
+
+            <div class="col mr-15 mb-10">
+                <button type="submit" mat-raised-button class="btn btn-block btn-brand-blue">
+                    {{ 'allocate-slot.buttons.button1' | translate }}
+                </button>
+            </div>
+            <div class="col mb-10">
+                <button mat-raised-button class="btn btn-block btn-brand-blue" type="reset" value="Reset" (click)="clearForm(allocateslotform)">
+                    {{ 'allocate-slot.buttons.button2' | translate }}
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+</div>

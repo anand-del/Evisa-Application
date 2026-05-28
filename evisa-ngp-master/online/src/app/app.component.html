@@ -1,0 +1,17 @@
+<!-- Header start from here -->
+<header
+  class="header-main bg-white fixed-top"
+  *ngIf="showHeader"
+  [ngClass]="{ 'logged-in': setNavBarClassStatus, 'combined-logo-vietnam': showClientCss }"
+></header>
+<!-- Header end from here -->
+<!-- Mid container start from here -->
+<div class="clearfix main-container" (window:beforeunload)="confirmCloseEvent($event)" (window:unload)="handleOnClose()">
+  <router-outlet></router-outlet>
+</div>
+<!-- Mid container end from here -->
+<!-- Footer start from here -->
+<footer class="footer-bottom mt-auto" *ngIf="showFooter"></footer>
+<!-- Footer end from here -->
+
+<ngx-ui-loader></ngx-ui-loader>

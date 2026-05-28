@@ -1,0 +1,388 @@
+<div #script>
+  <ng-content></ng-content>
+</div>
+
+<section class="container py-15 py-md-30">
+  <mat-card class="form-card">
+    <h2 class="fs-18 fs-sm-24 mb-20">{{ 'paymentGateway.headerLabel.label1' | translate }}</h2>
+    <form [formGroup]="addressForm" id="addressArea">
+      <div class="row align-items-end mb-30">
+        <div class="col-12 col-sm-6">
+          <div class="row align-items-end">
+            <div class="col-12 col-sm-5 col-md-4 pr-sm-7">
+              <div
+                class="form-group"
+                [ngClass]="addressForm.controls['isdCode']?.errors && addressForm.controls['isdCode']?.touched ? 'form-error' : ''"
+              >
+                <div>{{ 'onBoarding.formLabel.label2' | translate }}<span class="asterisk">*</span></div>
+                <div
+                  *ngIf="addressForm.controls['isdCode']?.errors && addressForm.controls['isdCode']?.touched"
+                  class="errorMessage c-brand-error"
+                >
+                  <span *ngIf="addressForm.controls['isdCode'].errors['required']">
+                    {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+                  >
+                  <span
+                    *ngIf="
+                      addressForm.controls['isdCode'].errors['pattern'] ||
+                      addressForm.controls['isdCode'].errors?.minlength ||
+                      addressForm.controls['isdCode'].errors?.maxlength
+                    "
+                  >
+                    {{ 'commonSections.messages.patternMessages.message42' | translate }}</span
+                  >
+                </div>
+                <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                  <input
+                    matInput
+                    [formControlName]="'isdCode'"
+                    type="text"
+                    autocomplete="off"
+                    minlength="1"
+                    maxlength="6"
+                    placeholder="{{ 'commonSections.placeHolder.label4' | translate }}"
+                  />
+                </mat-form-field>
+              </div>
+            </div>
+            <div class="col-12 col-sm-7 col-md-8 pl-sm-7">
+              <div
+                class="form-group"
+                [ngClass]="
+                  addressForm.controls['contactNumber']?.errors && addressForm.controls['contactNumber']?.touched ? 'form-error' : ''
+                "
+              >
+                <div
+                  *ngIf="addressForm.controls['contactNumber']?.errors && addressForm.controls['contactNumber']?.touched"
+                  class="errorMessage c-brand-error"
+                >
+                  <span *ngIf="addressForm.controls['contactNumber'].errors['required']">
+                    {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+                  >
+                  <span
+                    *ngIf="
+                      addressForm.controls['contactNumber'].errors['pattern'] ||
+                      addressForm.controls['contactNumber'].errors?.minlength ||
+                      addressForm.controls['contactNumber'].errors?.maxlength ||
+                      addressForm.controls['contactNumber'].errors?.min
+                    "
+                  >
+                    {{ 'commonSections.messages.patternMessages.message33' | translate }}</span
+                  >
+                </div>
+                <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                  <input
+                    matInput
+                    [formControlName]="'contactNumber'"
+                    type="text"
+                    autocomplete="off"
+                    minlength="7"
+                    maxlength="12"
+                    (change)="checkAllZeros($event, addressForm)"
+                  />
+                </mat-form-field>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6">
+          <div
+            class="form-group"
+            [ngClass]="addressForm.controls['email']?.errors && addressForm.controls['email']?.touched ? 'form-error' : ''"
+          >
+            <div>{{ 'paymentGateway.formLabel.label2' | translate }}<span class="asterisk">*</span></div>
+            <div *ngIf="addressForm.controls['email']?.errors && addressForm.controls['email']?.touched" class="errorMessage c-brand-error">
+              <span *ngIf="addressForm.controls['email'].errors['required']">
+                {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+              >
+              <span *ngIf="addressForm.controls['email'].errors['pattern']">
+                {{ 'commonSections.messages.patternMessages.message1' | translate }}</span
+              >
+            </div>
+            <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+              <input
+                matInput
+                [formControlName]="'email'"
+                type="email"
+                autocomplete="off"
+                class="text-uppercase"
+                maxlength="120"
+                appUppercase
+              />
+            </mat-form-field>
+          </div>
+        </div>
+        <div class="col-12">
+          <div
+            class="form-group"
+            [ngClass]="addressForm.controls['streetAddress']?.errors && addressForm.controls['streetAddress']?.touched ? 'form-error' : ''"
+          >
+            <div>{{ 'paymentGateway.formLabel.label3' | translate }}<span class="asterisk">*</span></div>
+            <div
+              *ngIf="addressForm.controls['streetAddress']?.errors && addressForm.controls['streetAddress']?.touched"
+              class="errorMessage c-brand-error"
+            >
+              <span *ngIf="addressForm.controls['streetAddress'].errors['required']">
+                {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+              >
+              <span *ngIf="addressForm.controls['streetAddress'].errors['pattern']">
+                {{ 'commonSections.messages.patternMessages.message2' | translate }}</span
+              >
+            </div>
+            <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+              <input
+                matInput
+                [formControlName]="'streetAddress'"
+                type="text"
+                autocomplete="off"
+                minlength="1"
+                maxlength="100"
+                class="text-uppercase"
+                appUppercase
+              />
+            </mat-form-field>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6">
+          <div
+            class="form-group"
+            [ngClass]="addressForm.controls['countryName']?.errors && addressForm.controls['countryName']?.touched ? 'form-error' : ''"
+          >
+            <div>{{ 'paymentGateway.formLabel.label4' | translate }}<span class="asterisk">*</span></div>
+            <div
+              *ngIf="addressForm.controls['countryName']?.errors && addressForm.controls['countryName']?.touched"
+              class="errorMessage c-brand-error"
+            >
+              <span *ngIf="addressForm.controls['countryName'].errors['required']">
+                {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+              >
+              <span
+                *ngIf="
+                  addressForm.controls['countryName'].errors['pattern'] ||
+                  addressForm.controls['countryName'].errors?.minlength ||
+                  addressForm.controls['countryName'].errors?.maxlength
+                "
+              >
+                {{ 'commonSections.messages.patternMessages.message43' | translate }}</span
+              >
+            </div>
+            <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+              <input matInput [formControlName]="'countryName'" type="text" autocomplete="off" class="text-uppercase" appUppercase />
+            </mat-form-field>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6">
+          <div
+            class="form-group"
+            [ngClass]="addressForm.controls['postalCode']?.errors && addressForm.controls['postalCode']?.touched ? 'form-error' : ''"
+          >
+            <div>{{ 'paymentGateway.formLabel.label5' | translate }}<span class="asterisk">*</span></div>
+            <div
+              *ngIf="addressForm.controls['postalCode']?.errors && addressForm.controls['postalCode']?.touched"
+              class="errorMessage c-brand-error"
+            >
+              <span *ngIf="addressForm.controls['postalCode'].errors['required']">
+                {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+              >
+              <span
+                *ngIf="
+                  addressForm.controls['postalCode'].errors['pattern'] ||
+                  addressForm.controls['postalCode'].errors?.minlength ||
+                  addressForm.controls['postalCode'].errors?.maxlength
+                "
+              >
+                {{ 'commonSections.messages.patternMessages.message21' | translate }}</span
+              >
+            </div>
+            <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+              <input matInput [formControlName]="'postalCode'" type="text" minlength="1" maxlength="9" autocomplete="off" />
+            </mat-form-field>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6">
+          <div
+            class="form-group"
+            [ngClass]="addressForm.controls['stateName']?.errors && addressForm.controls['stateName']?.touched ? 'form-error' : ''"
+          >
+            <div>{{ 'paymentGateway.formLabel.label6' | translate }}<span class="asterisk">*</span></div>
+            <div
+              *ngIf="addressForm.controls['stateName']?.errors && addressForm.controls['stateName']?.touched"
+              class="errorMessage c-brand-error"
+            >
+              <span *ngIf="addressForm.controls['stateName'].errors['required']">
+                {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+              >
+              <span
+                *ngIf="
+                  addressForm.controls['stateName'].errors['pattern'] ||
+                  addressForm.controls['stateName'].errors?.minlength ||
+                  addressForm.controls['stateName'].errors?.maxlength
+                "
+              >
+                {{ 'commonSections.messages.patternMessages.message44' | translate }}</span
+              >
+            </div>
+            <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+              <input matInput [formControlName]="'stateName'" type="text" autocomplete="off" class="text-uppercase" appUppercase />
+            </mat-form-field>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6">
+          <div
+            class="form-group"
+            [ngClass]="addressForm.controls['cityName']?.errors && addressForm.controls['cityName']?.touched ? 'form-error' : ''"
+          >
+            <div>{{ 'paymentGateway.formLabel.label7' | translate }}<span class="asterisk">*</span></div>
+            <div
+              *ngIf="addressForm.controls['cityName']?.errors && addressForm.controls['cityName']?.touched"
+              class="errorMessage c-brand-error"
+            >
+              <span *ngIf="addressForm.controls['cityName'].errors['required']">
+                {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+              >
+              <span
+                *ngIf="
+                  addressForm.controls['cityName'].errors['pattern'] ||
+                  addressForm.controls['cityName'].errors?.minlength ||
+                  addressForm.controls['cityName'].errors?.maxlength
+                "
+              >
+                {{ 'commonSections.messages.patternMessages.message45' | translate }}</span
+              >
+            </div>
+            <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+              <input matInput [formControlName]="'cityName'" type="text" autocomplete="off" class="text-uppercase" appUppercase />
+            </mat-form-field>
+          </div>
+        </div>
+      </div>
+    </form>
+    <h2 class="fs-18 fs-sm-24 mb-20">{{ 'paymentGateway.headerLabel.label2' | translate }}</h2>
+    <div class="payment-gateway-tab row no-gutters">
+      <div class="col-12 col-md-3">
+        <div class="nav flex-md-column flex-nowrap justify-content-between" aria-orientation="vertical">
+          <a class="nav-link active" data-toggle="pill" data-target="#tab-1">{{ 'paymentGateway.tabLabel.label1' | translate }}</a>
+          <!-- <a class="nav-link" data-toggle="pill"
+            data-target="#tab-2">{{'paymentGateway.tabLabel.label3' | translate}}</a> -->
+          <!-- <a class="nav-link" data-toggle="pill"
+            data-target="#tab-3">{{'paymentGateway.tabLabel.label4' | translate}}</a> -->
+        </div>
+      </div>
+      <div class="col-12 col-md-9">
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="tab-1">
+            <form id="payment-form" method="POST">
+              <div class="row align-items-end">
+                <div class="col-12">
+                  <div class="form-group">
+                    <div for="card-number">{{ 'paymentGateway.tabFormLabel.label1' | translate }}<span class="asterisk">*</span></div>
+                    <div class="error-message error-message__card-number"></div>
+                    <div class="input-container card-number">
+                      <div class="icon-container">
+                        <img id="icon-card-number" style="display: none" />
+                      </div>
+                      <div class="card-number-frame"></div>
+                      <div class="icon-container payment-method">
+                        <img id="logo-payment-method" />
+                      </div>
+                      <div class="icon-container">
+                        <img id="icon-card-number-error" src="{{ getGlobalImagePath }}/card-icons/error.svg" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="row align-items-end">
+                <div class="col-12 col-sm-6">
+                  <div class="form-group">
+                    <div for="expiry-date">
+                      {{ 'paymentGateway.tabFormLabel.label3' | translate }} ({{ 'paymentGateway.tabFormLabel.label4' | translate }}/{{
+                        'paymentGateway.tabFormLabel.label5' | translate
+                      }})<span class="asterisk">*</span>
+                    </div>
+                    <div class="error-message error-message__expiry-date"></div>
+                    <div class="input-container expiry-date">
+                      <div class="icon-container">
+                        <img id="icon-expiry-date" style="display: none" />
+                      </div>
+                      <div class="expiry-date-frame"></div>
+                      <div class="icon-container">
+                        <img id="icon-expiry-date-error" src="{{ getGlobalImagePath }}/card-icons/error.svg" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6">
+                  <div class="form-group">
+                    <div for="cvv">{{ 'paymentGateway.tabFormLabel.label6' | translate }}<span class="asterisk">*</span></div>
+                    <div class="error-message error-message__cvv"></div>
+                    <div class="input-container cvv">
+                      <div class="icon-container">
+                        <img id="icon-cvv" style="display: none" />
+                      </div>
+                      <div class="cvv-frame"></div>
+                      <div class="icon-container">
+                        <img id="icon-cvv-error" src="{{ getGlobalImagePath }}/card-icons/error.svg" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-12">
+                  <div class="form-group">
+                    <div>{{ 'paymentGateway.tabFormLabel.label8' | translate }}</div>
+                    <mat-form-field appearance="outline" class="mat-form-field-outline-brand fs-14">
+                      <input matInput placeholder="{{ 'paymentGateway.tabFormLabel.label9' | translate }}" />
+                    </mat-form-field>
+                  </div>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-12 col-sm-6">
+                  <button
+                    mat-stroked-button
+                    class="btn btn-block mat-btn-lg btn-outline-brand-orange mt-15"
+                    type="button"
+                    (click)="navigateBack()"
+                  >
+                    {{ 'commonSections.buttons.button3' | translate }}
+                  </button>
+                </div>
+                <div class="col-12 col-sm-6">
+                  <button
+                    mat-raised-button
+                    class="btn btn-block mat-btn-lg btn-brand-orange mt-15"
+                    (click)="pay()"
+                    id="pay-button"
+                    disabled=""
+                  >
+                    {{ 'commonSections.buttons.button28' | translate }}
+                  </button>
+                </div>
+              </div>
+              <div>
+                <span class="error-message error-message__card-number"></span>
+                <span class="error-message error-message__expiry-date"></span>
+                <span class="error-message error-message__cvv"></span>
+              </div>
+              <p class="success-payment-message"></p>
+            </form>
+            <div *ngIf="showAdyen" id="dropin" class="payment-gateway">
+              <button
+                mat-stroked-button
+                class="btn mat-btn-lg btn-outline-brand-orange payment-gateway-btn"
+                type="button"
+                (click)="navigateBack()"
+              >
+                {{ 'commonSections.buttons.button3' | translate }}
+              </button>
+            </div>
+          </div>
+          <!-- <div class="tab-pane fade" id="tab-2">Net Banking</div> -->
+          <!-- <div class="tab-pane fade" id="tab-3">Wallets</div> -->
+        </div>
+      </div>
+    </div>
+  </mat-card>
+</section>

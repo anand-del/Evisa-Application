@@ -1,0 +1,944 @@
+{
+  "header": {
+    "headerLabel": {
+      "label1": "Хяналтын самбар",
+      "label2": "Хяналтын самбар",
+      "label3": "Гарах",
+      "label4": "Баримтын дэлгэрэнгүй мэдээлэл",
+      "label5": "Паспортны мэдээлэл",
+      "label6": "Аялалын дэлгэрэнгүй мэдээлэл",
+      "label7": "Ажлын нарийвчилсан мэдээлэл",
+      "label8": "Шалгах болон төлбөр төлөх",
+      "label9": "Шалгуур",
+      "label10": "Дэлгэрэнгүй хаяг"
+    },
+    "pageDetails": {
+      "pageTitle1": "ВэфЭс Глобал"
+    }
+  },
+  "footer": {
+    "pageDetails": {
+      "para2": "Local Time in",
+      "para1": "AR-",
+      "para3": "VFS Global Group. All Rights Reserved. ISO 23026 compliant information"
+    }
+  },
+  "login": {
+    "headerLabel": {
+      "label1": "Нэвтрэх"
+    },
+    "formLabel": {
+      "label1": "Имэйл",
+      "label2": "OTP"
+    },
+    "pageDetails": {
+      "para1": "Та бүртгүүлсэн Имэйл хаягаараа нэг удаагийн нууц үг (OTP) үүсгэнэ үү",
+      "para2": "Хараахан бүртгүүлээгүй байна уу?",
+      "para3": ""
+    },
+    "buttons": {
+      "button1": "OTP илгээх",
+      "button2": "OTP дахин илгээх",
+      "button3": "OTP үүсгэх",
+      "button4": "OTP дахин үүсгэх",
+      "button5": "Нууц үгээ мартсан",
+      "button6": "Төлөв шалгах"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Интернет холболтоо шалгана уу"
+      },
+      "infoMessages": {
+        "message1": "Та өргөдөлрүүгээ бүртгэлтэй имэйл хаягаараа болон нэг удаагийн нууц үгээр нэвтэрч болно.",
+        "message2": "Та нэг удаа боломжит оролдлого хийж чадсангүй. 30 минутын дараа дахин оролдлого хийнэ үү."
+      },
+      "apiErrorMessages": {
+        "message1": "Та бүртгэгүй байна. Имэйл хаягийг бүртгэхийн тулд 'Бүртгүүлэх' товчлуур дээр дарна уу ",
+        "message2": "Бүртгүүлэх",
+        "message3": " Имэйл хаягаа бүртгүүлхийн тулд",
+        "message4": "Та таны бүртгэлтэй имэйл хаяг руу илгээсэн нэг удаагийн нууц үгийг оруулна уу",
+        "message5": "Та бүртгүүлээгүй байна. Имэйл хаягаа бүртгүүлхийн тулд бүртгүүлэх товч дээр дарна уу.",
+        "message6": "Буруу нэг удаагийн нууц үг "
+      }
+    }
+  },
+  "onBoarding": {
+    "headerLabel": {
+      "label1": "Бүртгүүлэх, өргөдөлийг эхлүүлэх ",
+      "label2": "Хоёрдогч өргөдөлийн дэлгэрэнгүй мэдээлэл",
+      "label3": "Өргөдөл гаргагчийн нэмэлт мэдээлэл"
+    },
+    "formLabel": {
+      "label1": "Имэйл хаяг",
+      "label2": "Гар утасны дугаар",
+      "label3": "Анхан шатны өргөдөл гаргагч",
+      "label4": "Хоёрдогч өргөдөл гаргагч",
+      "label5": "First Name",
+      "label6": "Last Name",
+      "label7": "OTP",
+      "label8": "Date Of Birth"
+    },
+    "pageDetails": {
+      "para1": "Танд тохирсон виз мэдүүлэх үйл явцыг удирдан чиглүүлэхэд бидэнд тусална уу!",
+      "para2": "Бүртгүүлэх дээр дарснаар та VFS Global-ыг зөвшөөрч байна <a class='c-brand-orange text-decoration-underline' href='https://visa.vfsglobal.com/mng/mn/jpn/terms-and-condition' target='_blank'>Нөхцөл</a>, <a class='c-brand-orange text-decoration-underline' href='https://visa.vfsglobal.com/mng/mn/jpn/privacy-policy' target='_blank'>Нууцлал ба нөхцөл</a>, <a class='c-brand-orange text-decoration-underline' href='https://visa.vfsglobal.com/mng/mn/jpn/cookie-policy' target='_blank'>Бодлого</a>",
+      "para3": "Та аль хэдийн нээсэн үү?"
+    },
+    "buttons": {
+      "button1": "OTP илгээх",
+      "button2": "OTP дахин илгээх",
+      "button3": "OTP үүсгэх",
+      "button4": "OTP дахин үүсгэх",
+      "button5": "Нууц үгээ мартсан",
+      "button6": "Төлөв шалгах"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Имэйл аль хэдийн байгаа",
+        "message2": "Хэрэглэгч бүртгэгдсэн байна"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "Хэрэглэгч бүртгэгдсэн байна. Бүртгүүлсэн имэйл хаягаараа нэвтэрнэ үү",
+        "message2": "Та хүссэн үедээ бүртгүүлсэн цахим шуудангийн дугаарт тань илгээгдэх нэг удаагийн нууц үгээр дамжуулан өргөдөлдөө нэвтэрч болно."
+      }
+    }
+  },
+  "trackApplication": {
+    "headerLabel": {
+      "label1": "Програмыг хянах",
+      "label2": "Хэрэглээний дэлгэрэнгүй мэдээлэл",
+      "label3": "Японы цахим визний явц шалгах систем"
+    },
+    "formLabel": {
+      "label1": "Вэб лавлах дугаар",
+      "label2": "Захиалгын дугаар",
+      "label3": "Группын дугаар",
+      "label4": "Визийн ангилал",
+      "label5": "Визийн төрөл",
+      "label6": "Төлөв",
+      "label7": "Паспортын дугаар",
+      "label8": "Төрсөн өдөр",
+      "label9": "Өргөдөл гаргагчийн нэр",
+      "label10": "Виз олгосон огноо",
+      "label11": "Визний дугаар",
+      "label12": "Визний хугацаа дуусах огноо",
+      "label13": "Оруулсан тоо",
+      "label14": "Нэвтрэх огноо",
+      "label15": "Гарах огноо"
+    },
+    "pageDetails": {
+      "para1": "Өргөдлөө хянахын тулд доорх мэдээллийг оруулна уу.",
+      "para2": "Өөрийн өргөдлийг үзэхийн тулд"
+    },
+    "buttons": {
+      "button1": "Батлах",
+      "button2": "Өөр өргөдөл шалгах"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "patternMessages": {
+        "webrefno": "Хүчинтэй захиалгын лавлагааны дугаарыг оруулна уу"
+      }
+    }
+  },
+  "eligibilityCriteria": {
+    "headerLabel": {
+      "label1": "Шалгуур"
+    },
+    "formLabel": {
+      "label1": "Улс, үндэс",
+      "label2": "Визийн төрөл",
+      "label3": "Аялалын зорилго",
+      "label4": "Одоогийн оршин суугаа",
+      "label5": "Визийн ангилал",
+      "label6": " Виз мэдүүлэгчийн төрөл"
+    },
+    "pageDetails": {
+      "para1": "",
+      "para2": "",
+      "para3": "Өргөдөл гаргагч нь доорх шалгуурын аль нэгийг хангасан тохиолдолд хамрагдах боломжгүй -<br /> <ol> <li>Давхар иргэншилтэй өргөдөл гаргагчид (Японтой)</li> <li>Өргөдөл гаргагчид Японд хөлөг онгоцоор зорчих</li> <li>Өргөдөл гаргагч нь аль ч улсад албадан гаргасан, гэмт хэрэг, гэмт хэрэг үйлдсэн гэх мэт.</li> </ol> <a target='_blank' href='https://visa.vfsglobal.com/mng/mn/jpn/apply-e-visa'>https://visa.vfsglobal.com/mng/mn/jpn/apply-e-visa</a> хаягаас үзнэ үү."
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+      }
+    }
+  },
+  "documentUpload": {
+    "headerLabel": {
+      "label1": "Баримтаа байршуулах",
+      "label2": "Баримтаа устгах",
+      "label3": "Баримтаа солих",
+      "label4": "Урьдчилан харах",
+      "label5": "Баримт бичгийг урьдчилан харах"
+    },
+    "formLabel": {
+      "label1": "Passport Bio Page",
+      "label2": "Passport Cover",
+      "label3": "Photo",
+      "label4": "Arrival Flight",
+      "label5": "Departure Flight",
+      "label6": "Accommodation",
+      "label7": "Мэдээллийг хуулах"
+    },
+    "pageDetails": {
+      "para1": "Шаардлагатай бичиг баримтыг байршуулна уу",
+      "para2": "{{fileTypes}} хүртэл файлууд {{allowedMaxFileSize}} MB",
+      "para3": "хүртэл PDF файлууд {{filesize}} MB",
+      "para4": "If your arrival and departure tickets are in the same PDF file, please tick the checkbox.",
+      "para5": "Жишээ файлыг үзэхийн тулд товшино уу",
+      "para6": "Та баримт бичгийг устгахдаа итгэлтэй байна уу?",
+      "para7": "Та баримт бичгийг солихдоо итгэлтэй байна уу?",
+      "para8": "Are you sure you want to upload a different departure document",
+      "para9": "Are you sure you want to upload a different arrival document",
+      "para10": "<span>I have read the </span><span class=''c-brand-orange text-decoration-underline cursor-pointer''>instructions</span> specific to each\n        application type."
+    },
+    "buttons": {
+      "button1": "Файл сонгох",
+      "button2": "Файлыг солих",
+      "button3": "Нэмэлт файл нэмэх"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Баримт бичгийг амжилттай байршууллаа."
+      },
+      "errorMessages": {
+        "message1": "-ын баримт бичгийг сонгоно уу {{fileTypes}} төрөл ба хэмжээ хүртэл {{allowedMaxFileSize}} MB",
+        "message2": "Зөвхөн нэг файл сонгоно уу.",
+        "message3": "Баримт бичгийг аль хэдийн байршуулсан. Эхлээд байгаа баримт бичгийг устгана уу.",
+        "message4": "Файлын нэр буруу",
+        "message5": "Үргэлжлүүлэхийн өмнө баримт бичгийг байршуулна уу",
+        "message6": "Байршуулахын тулд зөвхөн нэг баримт бичгийг сонгоно уу"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "Баримт бичгийг боловсруулах боломжгүй"
+      }
+    }
+  },
+  "passportDetails": {
+    "headerLabel": {
+      "label1": "Паспортны мэдээлэл"
+    },
+    "formLabel": {
+      "label1": "Гадаад паспорт дээрх овог",
+      "label2": "Гадаад паспорт дээрх нэр",
+      "label25": "Канжи овог",
+      "label26": "Канжи нэр",
+      "label27": "Хуучин овог нэр",
+      "label28": "Урьдчилан өгсөн нэр",
+      "label4": "Виз мэдүүлэгчийн төрсөн он сар өдөр",
+      "label5": "Виз мэдүүлэгчийн төрсөн газар",
+      "label6": "Nationality at Birth (If different)",
+      "label7": "Хүйс",
+      "label8": "Гэрлэлтийн байдал",
+      "label17": "Аялалын бичиг баримтын төрөл",
+      "label29": "Паспорт олгосон газар",
+      "label22": "Паспорт олгосон Засгийн газар",
+      "label30": "Паспорт олгосон Засгийн газрын байр (бусад)",
+      "label18": "Паспортын дугаар",
+      "label21": "Дуусах хугацаа",
+      "label20": "Олгосон өдөр",
+      "label31": "Оршин суух зөвшөөрлийн бичиг",
+      "label9": "Father's Full Name",
+      "label10": "Mother's Full Name",
+      "label11": "Spouse's Surname",
+      "label12": "Spouse's Maiden Name, If Applicable",
+      "label13": "Spouse's First Name",
+      "label14": "Spouse's date of birth",
+      "label15": "Spouse's place of birth",
+      "label16": "Applicant’s home address",
+      "label19": "Country of Birth",
+      "label23": "Marital Status Others",
+      "label24": "Travel Document Others"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Хүчинтэй паспортын хүчинтэй хугацааг оруулна уу"
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "travelDetails": {
+    "headerLabel": {
+      "label1": "Аялалын дэлгэрэнгүй мэдээлэл"
+    },
+    "formLabel": {
+      "label1": "1 жилд зорчих нийт өдрүүдийн нийт тоо",
+      "label2": "Сүүлд очихдоо хоносон хоногийн тоо",
+      "label3": "Сүүлд очсон он, сар, өдөр",
+      "label4": "Япон руу орох хуваарьт огноо",
+      "label5": "Японоос явах хуваарьт огноо"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Явах огноо нь ирэх огноотой ижил эсвэл дараа байх ёстой бөгөөд ирэх өдрөөс хойш 90 хоногоос илүү байж болохгүй.",
+        "message2": "Явах огноо нь ирэх огноотой ижил эсвэл дараа байх ёстой бөгөөд ирэх өдрөөс хойш 90 хоногоос илүү байж болохгүй.",
+        "message3": "Departure Date should be current date or after the current date",
+        "message4": "Arrival date should be 30 days before the Passport Expiry Date  ",
+        "message5": "The Date of Entry can't be before the visa issuance date",
+        "message6": "You can apply for visa if you are travelling within 30 Days",
+        "message7": "Length Of Stay cannot be Zero",
+        "message8": "Please select valid date",
+        "message9": "Ирсэн огноо нь ижил эсвэл явах өдрөөс өмнө байх ёстой",
+        "message10": "The Date of Entry should be 6 months before the Passport Expiry Date and up to 1 year from the current date",
+        "message11": "Maximum length of stay can be greater than 30 days"
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "reviewAndPayment": {
+    "headerLabel": {
+      "label1": "Шалгах болон төлбөр төлөх",
+      "label2": "Боломжтой бүх үйлчилгээ",
+      "label3": "Өргөдлийн хураангуй",
+      "label4": "Add-on Services",
+      "label5": "Таны үйлчилгээ",
+      "label6": "Үйлчилгээний нөхцөл",
+      "label7": ""
+    },
+    "formLabel": {
+      "label1": "Үйлчилгээ",
+      "label2": "Нэгжийн өртөг",
+      "label3": "Нийт",
+      "label4": "Нийт зардал",
+      "label5": "Express Visa Service",
+      "label6": "SMS Service",
+      "label7": "Өргөдөл гаргагч-",
+      "label8": "Миний өргөдлийг хянана уу",
+      "label10": "VFS Service Fee",
+      "label11": "Add-on Services",
+      "label12": "Нийт",
+      "label13": "Паспортын дугаар:",
+      "label14": "Явах огноо",
+      "label15": "Express Visa Service",
+      "label16": "VAS Details",
+      "label17": "Нэг хүнд ногдох",
+      "label18": "SMS Service",
+      "label19": "THB",
+      "label20": "Ирэх огноо",
+      "label21": "-ийг багтаасан"
+    },
+    "pageDetails": {
+      "para1": "The service provides swifter visa decision - Visa approval within 24 hours",
+      "para2": "The service will update the users on the status of their visa application",
+      "para3": "Үйлчилгээний дэлгэрэнгүй мэдээлэл..",
+      "para4": "It has been already added for you; If you want to remove it, please edit it in the Application Summary section",
+      "para5": "Please note you need to add this for all applicants in your group",
+      "para14": "Би хүлээн зөвшөөрч байна",
+      "para15": "\"Би дараах зүйлийг мэдэж байгаа бөгөөд үүнийг зөвшөөрч байна: Энэхүү визний мэдүүлгийн маягт дээр байгаа миний хувийн мэдээллийг Японы холбогдох байгууллагад хүргүүлж, шаардлагатай бол миний визний мэдүүлгийн талаар шийдвэр гаргах зорилгоор тэдгээр эрх бүхий байгууллагаар боловсруулна. . Миний мэдэж байгаагаар миний өгсөн бүх мэдээлэл үнэн зөв, бүрэн гүйцэд гэдгийг би мэдэгдэж байна. Аливаа худал мэдүүлэг нь миний өргөдлийг хүлээн авахаас татгалзах эсвэл өмнө нь олгогдсон визийг хүчингүй болгоход хүргэж болзошгүйг би мэдэж байна, мөн тэд намайг уг өргөдлийн дагуу Японы хуулийн дагуу хариуцлага хүлээлгэж болзошгүй. Би виз олговол Япон улсын нутаг дэвсгэрээс гарах үүрэг хүлээнэ. Визтэй байх нь Японы нутаг дэвсгэрт нэвтрэх урьдчилсан нөхцөлүүдийн зөвхөн нэг гэдгийг надад мэдэгдсэн. Зөвхөн надад виз олгосон гэдэг нь би Японы хууль тогтоомжийн холбогдох заалтыг дагаж мөрдөөгүй тохиолдолд нөхөн төлбөр авах эрхтэй гэсэн үг биш юм. Япон улсын нутаг дэвсгэрт нэвтрэхдээ нэвтрэх урьдчилсан нөхцөлийг дахин шалгана\"",
+      "para19": "\"Хувийн мэдээллийг хамгаалах тухай 2016 оны 1 дүгээр хууль, Цахим харилцаа холбоо, харилцаа холбооны сүлжээн дэх өгөгдлийг хамгаалах тухай 2016 оны 2 дугаар хуулийн дагуу хүний эрх, эрх чөлөө, ялангуяа өгсөн хувийн мэдээлэлтэй харьцахтай холбоотой.\"",
+      "para16": "би зөвшөөрч байна",
+      "para17": "Бүх өргөдөл гаргагчийн заавал байх ёстой дэлгэрэнгүй мэдээллийг бөглөнө үү",
+      "para18": "Визний мэдүүлэгт өгсөн бүх мэдээллийг миний бие шалгаж, үнэн зөв гэдгийг баталж байна."
+    },
+    "buttons": {
+      "button1": "Устгах",
+      "button2": "Нэмэх",
+      "button3": "Дараачийн",
+      "button4": "Зөвшөөрөх",
+      "button5": "Цааш унших",
+      "button6": "Төлбөрийг үргэлжлүүлнэ үү",
+      "button7": "Үйлчилгээнүүдийг засах"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Бүх баримт бичгийг байршуулаад \"Хадгалаад үргэлжлүүлэх\" товчийг дарна уу"
+      },
+      "infoMessages": {
+        "message1": "This includes",
+        "message2": "Express Visa",
+        "message3": "&",
+        "message4": "SMS Services",
+        "message5": "This includes taxes of",
+        "message6": "Includes Express Visa Service",
+        "message7": "Includes SMS Service",
+        "message8": "Includes Express Visa & SMS Service"
+      },
+      "apiErrorMessages": {
+        "message1": "Cut off time for Same Day Visa is over. Please select Next Day Visa or Regular Visa",
+        "message2": "The date of entry can't be before the visa issuance date"
+      }
+    }
+  },
+  "additionalDetails": {
+    "headerLabel": {
+      "label1": "Дэлгэрэнгүй хаяг"
+    },
+    "formLabel": {
+      "label1": "Виз мэдүүлэгчийн утасны дугаар",
+      "label2": "Өргөдөл гаргагчийн Монгол дахь одоогийн хаяг",
+      "label3": "Виз мэдүүлэгчийн гэрийн утасны дугаар",
+      "label4": "и-мэйл хаяг",
+      "label5": "Final destination in Japan",
+      "label6": "Visa For",
+      "label7": "Number of entries requested",
+      "label8": "Duration of Stay",
+      "label9": "Other Visas (issued during the past two years) and their validity",
+      "label10": "In the case of transit, do you have an entry permit for final country of destination?",
+      "label11": "Previous Stay in Japan",
+      "label12": "Name of host or company in Japan and contact person in host company. If not applicable, give name of hotel or temporary address in Japan.",
+      "label13": "Who is paying for your cost of travelling and for your costs of living during your stay",
+      "label14": "State who, how and present corresponding documentation",
+      "label15": "Means of support during your stay",
+      "label16": "Personal information of the Equatoguinean citizen or legal resident you depend upon",
+      "label17": "Surname",
+      "label18": "First Name",
+      "label19": "Date Of Birth",
+      "label20": "Улс, үндэс",
+      "label21": "Number Of Passport",
+      "label22": "Relationship with the person/s",
+      "label23": "Telephone number",
+      "label24": "Please provide details",
+      "label25": "Other Means of support",
+      "label26": "Country name of entry permit",
+      "label27": "Validity from",
+      "label28": "Validity up to",
+      "label29": "Visa Valid from",
+      "label30": "Visa Valid to",
+      "label31": "Other Visa Country 1",
+      "label32": "Other Final Destination",
+      "label33": "Other Visa Country 2",
+      "label34": "Other Visa Country 3",
+      "label35": "Other Visa Country 4",
+      "label36": "Other Visa Country 5",
+      "label37": "Please select the amount of cash (in USD) you will carry (Max $6000)",
+      "label38": "Emergency contact name - 1",
+      "label39": "Emergency contact number 1",
+      "label40": "Emergency contact name - 2",
+      "label41": "Emergency contact number - 2",
+      "label42": "Social Media Account in",
+      "label43": "Social Media Account ID"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Өргөдөл гаргагч нэмэх",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Valid from must be before valid to date",
+        "message2": "Valid to must be after valid from date"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "reviewDetails": {
+    "headerLabel": {
+      "label1": "Өргөдөл гаргагчийн хураангуй",
+      "label2": "Холбоо барих мэдээлэл"
+    },
+    "formLabel": {
+      "label1": ""
+    },
+    "pageDetails": {
+      "para1": "",
+      "para2": ""
+    },
+    "buttons": {
+      "button1": "Засварлах",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "dashboard": {
+    "headerLabel": {
+      "label1": "Японы цахим визний хяналтын самбарт тавтай морил",
+      "label2": "Ажиллаж байгаа анкет(ууд)",
+      "label3": "Идэвхтэй анкет(ууд)",
+      "label4": "Өмнөх анкет(ууд)",
+      "label5": "Өргөдөл гаргагчийг устгах"
+    },
+    "formLabel": {
+      "label1": "Ажиллаж байна",
+      "label2": "Лавлах дугаар",
+      "label3": "Өргөдөл гаргагчид",
+      "label5": "{{findStatusIndex}} -ийн {{totalModules}} алхамууд дууссан",
+      "label6": "Өргөдөл гаргагч-",
+      "label7": "Захиалгын дугаар",
+      "label8": "Өргөдөл гаргагчийн бүлгийн ID",
+      "label9": "Вэб лавлах дугаар"
+    },
+    "pageDetails": {
+      "para1": "Бүрэн",
+      "para2": "EVOA Approved",
+      "para3": "Баримтын хүлээж байгаа",
+      "para5": "Төлбөр хүлээгдэж байна",
+      "para6": "Та энэ өргөдөл гаргагчийг устгахдаа итгэлтэй байна уу?",
+      "para7": "Төлбөрийн баримтыг татаж авах",
+      "para8": "Download E-Visa",
+      "para9": "Та шинэ захиалга эхлүүлэхийг хүсч байна уу?",
+      "para10": "Download Documents",
+      "para11": "Download VAF",
+      "para12": "Таны оруулсан мэдээлэлтэй нийцэж байгааг баталгаажуулна уу",
+      "para13": "Та устгахдаа итгэлтэй байна уу"
+    },
+    "buttons": {
+      "button1": "Устгах",
+      "button2": "Шинэ захиалга эхлүүлэх"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "Анкет(үүд) олдсонгүй."
+      }
+    }
+  },
+  "paymentConfirmation": {
+    "headerLabel": {
+      "label1": ""
+    },
+    "formLabel": {
+      "label1": "Төлбөрийн мэдээлэл",
+      "label2": "Цахим виз мэдүүлэх дугаар:",
+      "label3": "Гүйлгээний ID:",
+      "label4": "Гүйлгээний нийт дүн: "
+    },
+    "pageDetails": {
+      "para1": "Таны төлөлт амжилттай боллоо",
+      "para2": "Цахим виз мэдүүлэх процессыг дуусгасанд баярлалаа. Та удахгүй баталгаажуулах имэйл очих болно",
+      "para3": "Бид таны өргөдлийн үр дүнг хэдэн өдрийн дотор имэйлээр илгээх болно. Мөн та хүссэн үедээ програмын статусыг шалгаж болно ",
+      "para4": "энд",
+      "para5": "Хэрэв танд асуух зүйл, санаа зовох зүйл байвал асуугаарай",
+      "para6": " Бидэнтэй холбогдоно уу",
+      "para7": "Гуйя",
+      "para8": "Хаах",
+      "para9": "Энд дарна уу",
+      "para19": " Бидэнд санал хүсэлтээ өгнө үү",
+      "para20": "Хэрэв танд асуух зүйл, санаа зовох зүйл байвал асуугаарай <a class='c-brand-orange text-decoration-underline' href='{{href}}/contact-us' target='_self'>Бидэнтэй холбогдох</a>"
+    },
+    "buttons": {
+      "button1": "Дахин оролдоно уу",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "Танд энэ мэдээг дуулгахад харамсалтай байна.Таны онлайн төлбөрийн гүйлгээ амжилттай хийгдэж чадсангүй"
+      }
+    }
+  },
+  "paymentGateway": {
+    "headerLabel": {
+      "label1": "Billing Address",
+      "label2": "Payment"
+    },
+    "formLabel": {
+      "label1": "Contact Number",
+      "label2": "Email Address",
+      "label3": "Street Address",
+      "label4": "Country",
+      "label5": "Postal / Pin Code",
+      "label6": "State",
+      "label7": "City / Town"
+    },
+    "tabLabel": {
+      "label1": "Credit/Debit Card",
+      "label2": "Debit Card",
+      "label3": "Internet Banking",
+      "label4": "Wallets"
+    },
+    "tabFormLabel": {
+      "label1": "Card Number",
+      "label2": "Enter card number",
+      "label3": "Card Expiry",
+      "label4": "MM",
+      "label5": "YY",
+      "label6": "CVV Number",
+      "label7": "Last three digits behind the card",
+      "label8": "Card Holder's Name",
+      "label9": "Enter the name on the card"
+    },
+    "messages": {
+      "errorMessages": {
+        "message1": "Please enter a valid card number",
+        "message2": "Please enter a valid expiry date",
+        "message3": "Please enter a valid cvv code"
+      }
+    }
+  },
+  "commonSections": {
+    "headerLabel": {
+      "label1": "Таны хугацаа дуусах гэж байна",
+      "label2": "Баталгаажуулах"
+    },
+    "formLabel": {
+      "label1": "Сонгох",
+      "label2": "Утга оруулах",
+      "label3": "DD/MM/YYYY",
+      "label4": "Улсын код сонгох"
+    },
+    "placeHolder": {
+      "label1": "Enter first name",
+      "label2": "Enter last name",
+      "label3": "Enter email id",
+      "label4": "+91",
+      "label5": "Mobile number",
+      "label6": "Улс, үндэс",
+      "label7": "Residency country",
+      "label8": "Country of application",
+      "label9": "Visa category",
+      "label10": "Visa type",
+      "label11": "Passport sample",
+      "label12": "Enter given name",
+      "label13": "Enter surname",
+      "label14": "Gender",
+      "label15": "Date of birth",
+      "label16": "Country of birth",
+      "label17": "Nationality at Birth",
+      "label18": "Улс, үндэс",
+      "label19": "Passport type",
+      "label20": "Enter passport number",
+      "label21": "Expiry date of Passport",
+      "label22": "Issuing Authority",
+      "label23": "Enter permanent address",
+      "label24": "Proposed date of entry",
+      "label25": "Enter proposed Length of Stay (in days)",
+      "label26": "Enter proposed temporary address",
+      "label27": "Enter Hosting organization or individual in Dubai",
+      "label28": "Enter name of hosting organization",
+      "label29": "Enter address of hosting organization/individual",
+      "label30": "Enter hosting individual (Full Name)",
+      "label31": "Enter relationship to the applicant",
+      "label32": "Purpose of entry",
+      "label33": "Have you ever visited",
+      "label34": "Enter name and address of employer",
+      "label35": "Religion",
+      "label38": "Enter current occupation/profession",
+      "label39": "Enter OTP",
+      "label40": "Enter web reference number",
+      "label41": "Улсын код"
+    },
+    "pageDetails": {
+      "para1": "Таны хугацаа удахгүй дуусах гэж байна",
+      "para2": "Та баримт бичгийг устгахдаа итгэлтэй байна уу?",
+      "para3": "Өө! Хуудас олдсонгүй",
+      "para4": "Мэдээллийг хуулах {{applicantName}}",
+      "para5": ""
+    },
+    "buttons": {
+      "button1": "Холбоотой байх",
+      "button2": "Гарах",
+      "button3": "Цуцлах",
+      "button4": "Баталгаажуулах",
+      "button5": "Нэвтрэх",
+      "button6": "Нэвтрэх",
+      "button7": "Бүртгүүлэх",
+      "button8": "Буцах",
+      "button9": "Хадгалаад үргэлжлүүлнэ үү",
+      "button10": "Хадгалаад дараа үргэлжлүүлнэ үү",
+      "button11": "Өргөдөл гаргагчийг хадгалах ба нэмэх",
+      "button12": "Ноорог хэлбэрээр хадгалах",
+      "button13": "Анкетийг ноорог болгон хадгалах",
+      "button14": "Тиймээ",
+      "button15": "Үгүй",
+      "button16": "Хадгалах",
+      "button17": "Харах",
+      "button18": "Солих",
+      "button19": "Үргэлжлүүлэх",
+      "button20": "Урьдчилан харах",
+      "button21": "Одоо хэрэгжүүлэх",
+      "button22": "Төлбөрийг үргэлжлүүлнэ үү",
+      "button23": "Дахин оролдоно уу",
+      "button24": "За",
+      "button25": "Хүлээгдэж буй баримтуудыг энд дарж байршуулна уу",
+      "button27": "Эхэлцгээе",
+      "button28": "Батлах"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Анкетийг ноорог болгон амжилттай хадгаллаа"
+      },
+      "errorMessages": {
+        "message1": "Passport issue date should be less than Passport expiry date",
+        "message2": "E-Visa can be applied for stay upto 15 days",
+        "message3": "Departure time should be after Arrival time",
+        "message4": "Please complete mandatory details for all applicants",
+        "message5": "OTP length must be 6 digits",
+        "message6": "OTP must be a number",
+        "message7": "Arrival datetime of all applicants must be equal or greater than current datetime",
+        "message8": "Arrival time must be equal or after current time",
+        "message9": "Passport Expiry Date should be One Month after Arrival Date",
+        "message10": "Date of Birth should be before current date",
+        "message11": "Паспорт олгох огноо нь төрсөн огнооноос хойш, одоогийн огнооноос өмнө байх ёстой",
+        "message12": "Төрсөн огноо нь паспорт олгох өдрөөс өмнө байх ёстой",
+        "message13": "Minor age cannot be more than 18",
+        "message14": "Passport Expiry Date should be after Passport Issue Date",
+        "message15": "Passport Expiry Date should be at least 6 months after the current date",
+        "message16": "Паспорт олгох огноо нь одоогийн өдрөөс өмнө байх ёстой",
+        "message17": "Төрсөн огноо одоогийн өдрөөс өмнө байх ёстой",
+        "message18": "Please correct the information",
+        "message19": "Хүчинтэй төрсөн огноог оруулна уу",
+        "message20": "Please enter a valid Proposed Date of Entry",
+        "message21": "Паспортын хүчинтэй хугацаа дуусах огноог оруулна уу",
+        "message22": "Passport Expiry Date should be 6 months after the Possible Exit Date",
+        "message23": "Please enter valid date above 18 years",
+        "message24": "Зөвхөн баталгаажсан овог оруулна уу",
+        "message25": "Зөвхөн баталгаажсан төрсөн газар оруулна уу",
+        "message26": "Please enter a valid father's name",
+        "message27": "Please enter a valid mother's name",
+        "message28": "Please enter a valid spouse's name",
+        "message29": "Please enter a valid spouse maiden name",
+        "message30": "Please enter a valid spouse's First name",
+        "message31": "Please enter a valid spouse's Date of birth",
+        "message32": "Please enter a valid spouse's place of birth",
+        "message33": "Please enter a valid address",
+        "message34": "Please enter a valid issued by",
+        "message35": "Please enter a valid occupation",
+        "message36": "Зөвхөн баталгаажсан ажилтны нэр оруулна уу",
+        "message37": "Please enter a valid Employer Address",
+        "message38": "Please enter a valid Permit Number",
+        "message39": "Please enter a valid reason",
+        "message40": "Please enter a valid Emergency contact name - 1",
+        "message41": "Please enter a valid Emergency contact number 1",
+        "message42": "Please enter a valid Emergency contact name - 2",
+        "message43": "Please enter a valid Emergency contact number 2"
+      },
+      "infoMessages": {
+        "message1": "",
+        "message2": "Тодорхойлолт хадгалахын тулд Хадгалаад үргэлжлүүлнэ үү"
+      },
+      "patternMessages": {
+        "message1": "Зөвхөн баталгаажсан Имэйл хаяг оруулна уу",
+        "message2": "Please enter a valid Home Address",
+        "message3": "Please enter a valid state or city",
+        "message4": "Зөвхөн баталгаажсан нэр оруулна уу",
+        "message5": "Please enter a valid name and address",
+        "message6": "Please enter a valid Place of birth",
+        "message7": "Зөвхөн баталгаажсан гар утасны дугаар оруулна уу",
+        "message8": "Please enter a valid Mother Name",
+        "message9": "Please enter a valid Former first name",
+        "message10": "Please enter a valid Middle Name",
+        "message11": "Please enter a valid Birth Place",
+        "message12": "Please enter a valid Surname",
+        "message13": "Please enter a valid Former surname",
+        "message14": "Please enter a valid Place of Issue",
+        "message15": "Паспорт олгосон хүчинтэй огноог оруулна уу эсвэл сонгоно уу",
+        "message16": "Паспортын хүчинтэй хугацаа дуусах огноог оруулна уу эсвэл сонгоно уу",
+        "message17": "Зөвхөн баталгаажсан пасспортын дугаар оруулна уу",
+        "message18": "Please enter a valid Education",
+        "message19": "Please enter a valid next city",
+        "message20": "Please enter a valid data",
+        "message21": "Please enter a valid Pincode",
+        "message22": "Хамгийн ихдээ 30 тэмдэгт",
+        "message23": "Оруулсан утга нь 1 тэмдэгтээс илүү урттай байх ёстой",
+        "message24": "Хамгийн ихдээ 50 тэмдэгт",
+        "message25": "Хамгийн ихдээ 12 numbers long",
+        "message26": "Оруулсан утга нь 4 тэмдэгтээс илүү урттай байх ёстой",
+        "message27": "Оруулсан утга нь 7 тэмдэгтээс илүү урттай байх ёстой",
+        "message28": "Зөвхөн тоо ашиглах боломжтой",
+        "message29": "Please enter a valid Passport Place of Issue",
+        "message30": "Хамгийн ихдээ 9 тэмдэгт",
+        "message31": "Хамгийн ихдээ 12 numbers long",
+        "message32": "Оруулсан утга нь 7 тэмдэгтээс илүү урттай байх ёстой",
+        "message33": "Зөвхөн баталгаажсан утасны дугаар оруулна уу",
+        "message34": "Please enter a valid Address Details",
+        "message35": "Please enter a valid Proposed temporary address in Dubai",
+        "message36": "Please enter a valid Address of Hosting Organization/Individual",
+        "message37": "Please enter a valid Name",
+        "message38": "Please enter a valid Name of Hosting Organization",
+        "message39": "Please enter a valid Relationship",
+        "message40": "Please enter a valid Length of Stay",
+        "message41": "Please enter a valid Current Occupation/Profession",
+        "message42": "Зөвхөн баталгаажсан улсын код оруулна уу",
+        "message43": "Please enter a valid Country",
+        "message44": "Please enter a valid State",
+        "message45": "Please enter a valid City / Town",
+        "message46": "Зөвхөн баталгаажсан нэг удаагийн нууц дугаар оруулна уу",
+        "message47": "Please enter a valid Father Name",
+        "message48": "Please enter a valid Husband Name",
+        "message49": "Please enter a valid Marital Status",
+        "message50": "Please enter a valid Travel Document",
+        "message51": "Please enter a valid Flat / Villa No.",
+        "message52": "Please enter a valid Floor",
+        "message53": "Please enter a valid Building / Villa",
+        "message54": "Please enter a valid Street Address",
+        "message55": "Please enter a valid City",
+        "message56": "Хамгийн ихдээ 100 тэмдэгт",
+        "message57": "Зөвхөн баталгаажсан эхний нэр оруулна уу",
+        "message58": "Please enter a valid spouse maiden name",
+        "message59": "Please enter a valid spouse date of birth",
+        "message60": "Please enter a valid Employer Name",
+        "message61": "Please enter a valid Employer Address",
+        "message62": "Please enter valid means of support",
+        "message63": "Улсын код сонгох",
+        "message64": "Зөвхөн баталгаажсан утасны дугаар оруулна уу",
+        "message65": "Зөвхөн баталгаажсан мэдээлэл оруулна уу",
+        "message66": "Зөвхөн баталгаажсан тоо оруулна уу",
+        "message67": "Зөвхөн цагаан толгойн үсгүүд + тусгай тэмдэгтүүдийг (тэмдэгтүүд: таслал, зураас болон дан ишлэл) зөвшөөрнө",
+        "message68": "Хамгийн ихдээ 39 тэмдэгт",
+        "message69": "Хамгийн ихдээ 10 тэмдэгт",
+        "message70": "Хамгийн ихдээ 40 тэмдэгт"
+
+
+
+      },
+      "requiredMessages": {
+        "message1": "Хоосон орхиж болохгүй",
+        "message2": "Please select Nationality",
+        "message3": "Please select country of application",
+        "message4": "Please select country of residence",
+        "message5": "Please select purpose of visit",
+        "message6": "Please select occupation",
+        "message7": "Please select yearly income",
+        "message8": "Please select gender",
+        "message9": "Please select date of birth",
+        "message10": "Please select valid Passport issue date",
+        "message11": "Please select valid Passport expiry date",
+        "message12": "Please fill all the mandatory details to proceed"
+      },
+      "apiErrorMessages": {
+        "message1": "Өө! Ямар нэгэн зүйл буруугаар эргэсэн. Дахин оролдох эсвэл админтай холбогдоно уу.",
+        "message2": "Бүртгэл түгжигдсэн байна. Таны бүртгүүлсэн имэйл хаяг руу имэйл илгээгдлээ",
+        "message3": "Таны бүртгэл идэвхжсэн байна. Та нэвтэрнэ үү",
+        "message4": "Бүртгэлийг аль хэдийн идэвхжүүлсэн байна"
+      }
+    }
+  },
+  "employerDetails": {
+    "headerLabel": {
+      "label1": "Ажлын нарийвчилсан мэдээлэл"
+    },
+    "formLabel": {
+      "label1": "Одоогийн ажил эрхлэлтийн байдал",
+      "label2": "Ажил олгогч/Сургууль/Их сургуулийн нэр",
+      "label3": "Ажил олгогч/Сургууль/Их сургуулийн хаяг",
+      "label4": "Ажил олгогч/Сургууль/Их сургуулийн утасны дугаар",
+      "label5": "Улсын код",
+      "label6": "Employers Email",
+      "label7": "Одоогийн ажил эрхлэлтийн байдал (бусад)",
+      "label8": "Жилийн орлого",
+      "label9": "Виз мэдүүлэгчийн эхнэр нөхрийн ажил мэргэжил"
+
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "accommodationDetails": {
+    "headerLabel": {
+      "label1": "Ажлын нарийвчилсан мэдээлэл"
+    },
+    "formLabel": {
+      "label1": "Current occupation",
+      "label2": "Employers Name",
+      "label3": "Employers address OR for students name and address of educational establishment",
+      "label4": "Telephone number of the Employer/School/University"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "additionalDocument": {
+    "messages": {
+      "errorMessages": {
+        "message1": "Танд илгээсэн имэйлд дурдсанчлан Хүлээгдэж буй баримт бичгүүдийг байршуулна уу"
+      }
+    }
+  }
+}

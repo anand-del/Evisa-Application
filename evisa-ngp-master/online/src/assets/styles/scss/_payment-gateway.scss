@@ -1,0 +1,116 @@
+@import "prefix/dmv";
+
+.input-container {
+    position: relative;
+    display: flex;
+}
+
+.field {
+    font-size: 16px !important;
+}
+
+.icon-container {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    width: 26px;
+    margin: 0 7px;
+
+    &:last-child {
+        right: 0;
+    }
+
+    &.payment-method {
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%) rotateY(90deg);
+        transition: opacity 0.15s ease-out;
+        @include opacity(0);
+
+        &.show {
+            @include opacity(1);
+            transition: all 0.4s ease-out;
+            transform: translateY(-50%) rotateY(0deg);
+        }
+
+        & img {
+            width: 100%;
+        }
+    }
+}
+
+
+[id$="-error"] {
+    display: none
+}
+
+.frame {
+    @include opacity(0);
+
+    &--activated {
+        padding: 10px;
+        border: solid 1px $brand-dark-bg;
+        @include size(100%, 44px);
+        @include border-radius(6px);
+        @include opacity(1);
+
+        &.frame--focus {
+            @include box-shadow(0 0 0 4px $brand-divider-line);
+        }
+
+        &.frame--invalid {
+            border: solid 1px $brand-error-status;
+        }
+    }
+}
+
+.error-message {
+    margin-bottom: 5px;
+    line-height: 24px;
+    color: $brand-error-status;
+}
+
+.success-payment-message {
+    color: $brand-success-status;
+    line-height: 1.4;
+}
+
+.token {
+    color: #b35e14;
+    font-size: .9rem;
+    font-family: monospace;
+}
+
+iframe#controllerFrame {
+    height: 0 !important;
+}
+
+/**
+IE11-targeted optimisations
+ */
+_:-ms-fullscreen,
+:root .icon-container {
+    display: block;
+}
+
+_:-ms-fullscreen,
+:root .icon-container img {
+    top: 50%;
+    -ms-transform: translateY(-50%);
+    position: absolute;
+}
+
+_:-ms-fullscreen,
+#icon-card-number,
+_:-ms-fullscreen,
+#icon-expiry-date,
+_:-ms-fullscreen,
+#icon-cvv {
+    left: 7px;
+}
+
+#checkout-frames-card-number::-ms-clear {
+    display: none;
+}

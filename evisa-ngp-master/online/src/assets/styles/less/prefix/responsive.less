@@ -1,0 +1,1008 @@
+@import "dfmv.less";
+
+.position-media(@med; @val-prop) {
+  &-@{med} { position: @val-prop!important; }   
+}
+
+@min-max-count: 300;
+@min-max-start: 0;
+@min-max-countpx: 300px;
+@min-max-end: 5;
+.include-min-max(@val-a; @val-prop) {
+  .@{val-a}-@{i} {
+    @{val-prop}: (@i * @min-max-countpx / @n)!important;
+  }
+}
+
+
+@loop-count: 60;
+@loop-count-start: 0;
+@loop-countpx: 60px;
+@loop-count-end: 1;
+.include(@val-a; @val-prop) {
+  .@{val-a}-@{i} {
+    @{val-prop}: (@i * @loop-countpx / @n)!important;
+  }
+}
+.include-group(@val-a; @val-b; @val-prop) {
+  .@{val-a}-@{i}, .@{val-b}-@{i} {
+    @{val-prop}: (@i * @loop-countpx / @n)!important;
+  }
+}
+.include-negative(@val-a; @val-prop) {
+  .@{val-a}@{i} {
+    @{val-prop}: (-@i * @loop-countpx / @n)!important;
+  }
+}
+.include-negative-g(@val-a; @val-b; @val-prop) {
+  .@{val-a}@{i}, .@{val-b}@{i} {
+    @{val-prop}: (-@i * @loop-countpx / @n)!important;
+  }
+}
+
+.position {
+  &-initial { position: initial !important;}
+  &-inherit { position: inherit !important;}
+}
+
+ /* font-size 0 to 60px */
+.fs {
+  &-initial { font-size: initial !important;}
+  &-inherit { font-size: inherit !important;}
+}
+.font-loop(@loop-count);
+.font-loop(@n, @i: @loop-count-start) when (@i =< @n) {
+
+ 
+  .include(fs, font-size);
+
+  .font-loop(@n, (@i + @loop-count-end))!important;
+}
+
+/* line-height 0 to 60px */
+.lh {
+  &-initial { line-height: initial !important;}
+  &-inherit { line-height: inherit !important;}
+}
+.line-height-loop(@loop-count);
+.line-height-loop(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+  .include(lh, line-height);
+
+  .line-height-loop(@n, (@i + @loop-count-end))!important;
+}
+
+/* min-width 0 to 300px */
+.min {
+  &-initial { min-width: initial !important;}
+  &-inherit { min-width: inherit !important;}
+}
+.min-width-loop(@min-max-count);
+.min-width-loop(@n, @i: @min-max-start) when (@i =< @n) {
+
+  .include-min-max(min-w, min-width);
+   
+  .min-width-loop(@n, (@i + @min-max-end));
+}
+
+/* max-width 0 to 300px */
+.max {
+  &-initial { max-width: initial !important;}
+  &-inherit { max-width: inherit !important;}
+}
+.max-width-loop(@min-max-count);
+.max-width-loop(@n, @i: @min-max-start) when (@i =< @n) {
+
+  .include-min-max(max-w, max-width);
+   
+  .max-width-loop(@n, (@i + @min-max-end));
+}
+
+/* margin 0 to 60px */
+.m {
+  &-initial { margin: initial !important;}
+  &-inherit { margin: inherit !important;}
+  &t, &y {
+     &-initial { margin-top: initial !important;}
+     &-inherit { margin-top: inherit !important;}
+  }
+  &r, &x {
+     &-initial { margin-right: initial !important;}
+     &-inherit { margin-right: inherit !important;}
+  }
+  &b, &y {
+     &-initial { margin-bottom: initial !important;}
+     &-inherit { margin-bottom: inherit !important;}
+  }
+  &l, &x {
+     &-initial { margin-left: initial !important;}
+     &-inherit { margin-left: inherit !important;}
+  }
+}
+.margin-loop(@loop-count);
+.margin-loop(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+  .include(m, margin);
+  .include-group(mt, my, margin-top);
+  .include-group(mr, mx, margin-right);
+  .include-group(mb, my, margin-bottom);
+  .include-group(ml, mx, margin-left);
+
+  .margin-loop(@n, (@i + @loop-count-end))!important;
+}
+
+/* padding 0 to 60px */
+.p {
+  &-initial { padding: initial !important;}
+  &-inherit { padding: inherit !important;}
+  &t, &y {
+     &-initial { padding-top: initial !important;}
+     &-inherit { padding-top: inherit !important;}
+  }
+  &r, &x {
+     &-initial { padding-right: initial !important;}
+     &-inherit { padding-right: inherit !important;}
+  }
+  &b, &y {
+     &-initial { padding-bottom: initial !important;}
+     &-inherit { padding-bottom: inherit !important;}
+  }
+  &l, &x {
+     &-initial { padding-left: initial !important;}
+     &-inherit { padding-left: inherit !important;}
+  }
+}
+.padding-loop(@loop-count);
+.padding-loop(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+  .include(p, padding);
+  .include-group(pt, py, padding-top);
+  .include-group(pr, px, padding-right);
+  .include-group(pb, py, padding-bottom);
+  .include-group(pl, px, padding-left);  
+
+  .padding-loop(@n, (@i + @loop-count-end))!important;
+}
+
+/* margin negative 0 to -60px */
+.margin-negative-loop(@loop-count);
+.margin-negative-loop(@n, @i: 1) when (@i =< @n) {  
+
+  .include-negative(m-n, margin);
+  .include-negative-g(mt-n, my-n, margin-top);
+  .include-negative-g(mr-n, mx-n, margin-right);
+  .include-negative-g(mb-n, my-n, margin-bottom);
+  .include-negative-g(ml-n, mx-n, margin-left); 
+
+  .margin-negative-loop(@n, (@i + @loop-count-end))!important;
+}
+
+.top {
+  &-initial { top: initial !important;}
+  &-inherit { top: inherit !important;}
+}
+.right {
+  &-initial { right: initial !important;}
+  &-inherit { right: inherit !important;}
+}
+.bottom {
+  &-initial { bottom: initial !important;}
+  &-inherit { bottom: inherit !important;}
+}
+.left {
+  &-initial { left: initial !important;}
+  &-inherit { left: inherit !important;}
+}
+.trbl-loop(@loop-count);
+.trbl-loop(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+  .include(top, top);
+  .include(right, right);
+  .include(bottom, bottom);
+  .include(left, left);
+
+  .trbl-loop(@n, (@i + @loop-count-end))!important;
+}
+
+.trbl-negative-loop(@loop-count);
+.trbl-negative-loop(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+  .include-negative(top-n, top);
+  .include-negative(right-n, right);
+  .include-negative(bottom-n, bottom);
+  .include-negative(left-n, left);
+
+  .trbl-negative-loop(@n, (@i + @loop-count-end))!important;
+}
+
+@media @min-sm {
+  .position {
+    &-sm {
+      &-initial { position: initial !important;}
+      &-inherit { position: inherit !important;}
+    }
+  }
+  .position {
+    .position-media(sm-static, static);
+    .position-media(sm-relative, relative);
+    .position-media(sm-absolute, absolute);
+    .position-media(sm-fixed, fixed);
+    .position-media(sm-sticky, sticky);
+  }
+
+  .min {
+    &-sm-w {
+      &-initial { min-width: initial !important;}
+      &-inherit { min-width: inherit !important;}
+    }
+  }
+  .min-width-loop-sm(@min-max-count);
+  .min-width-loop-sm(@n, @i: @min-max-start) when (@i =< @n) {
+
+    .include-min-max(min-sm-w, min-width);
+     
+    .min-width-loop-sm(@n, (@i + @min-max-end));
+  }
+
+  .max {
+    &-sm-w {
+      &-initial { max-width: initial !important;}
+      &-inherit { max-width: inherit !important;}
+    }
+  }
+  .max-width-loop-sm(@min-max-count);
+  .max-width-loop-sm(@n, @i: @min-max-start) when (@i =< @n) {
+
+    .include-min-max(max-sm-w, max-width);
+     
+    .max-width-loop-sm(@n, (@i + @min-max-end));
+  }
+
+  .fs {
+    &-sm {
+      &-initial { font-size: initial !important;}
+      &-inherit { font-size: inherit !important;}
+    }
+  }
+  .font-loop-sm(@loop-count);
+  .font-loop-sm(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(fs-sm, font-size);
+    
+    .font-loop-sm(@n, (@i + @loop-count-end))!important;
+  }
+
+  .lh {
+    &-sm {
+      &-initial { line-height: initial !important;}
+      &-inherit { line-height: inherit !important;}
+    }
+  }
+  .line-height-loop-sm(@loop-count);
+  .line-height-loop-sm(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(lh-sm, line-height);
+
+    .line-height-loop-sm(@n, (@i + @loop-count-end))!important;
+  }
+
+  .m {
+    &-sm {
+      &-initial { margin: initial !important;}
+      &-inherit { margin: inherit !important;}
+    }
+    &t-sm, &y-sm {
+      &-initial { margin-top: initial !important;}
+      &-inherit { margin-top: inherit !important;}
+    }
+    &r-sm, &x-sm {
+      &-initial { margin-right: initial !important;}
+      &-inherit { margin-right: inherit !important;}
+    }
+    &b-sm, &y-sm {
+      &-initial { margin-bottom: initial !important;}
+      &-inherit { margin-bottom: inherit !important;}
+    }
+    &l-sm, &x-sm{
+      &-initial { margin-left: initial !important;}
+      &-inherit { margin-left: inherit !important;}
+    }
+  }
+  .margin-loop-sm(@loop-count);
+  .margin-loop-sm(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(m-sm, margin);
+    .include-group(mt-sm, my-sm, margin-top);
+    .include-group(mr-sm, mx-sm, margin-right);
+    .include-group(mb-sm, my-sm, margin-bottom);
+    .include-group(ml-sm, mx-sm, margin-left);
+
+    .margin-loop-sm(@n, (@i + @loop-count-end))!important;
+  }
+
+  .p {
+    &-sm {
+      &-initial { padding: initial !important;}
+      &-inherit { padding: inherit !important;}
+    }
+    &t-sm, &y-sm {
+      &-initial { padding-top: initial !important;}
+      &-inherit { padding-top: inherit !important;}
+    }
+    &r-sm, &x-sm {
+      &-initial { padding-right: initial !important;}
+      &-inherit { padding-right: inherit !important;}
+    }
+    &b-sm, &y-sm {
+      &-initial { padding-bottom: initial !important;}
+      &-inherit { padding-bottom: inherit !important;}
+    }
+    &l-sm, &x-sm {
+      &-initial { padding-left: initial !important;}
+      &-inherit { padding-left: inherit !important;}
+    }
+  }
+  .padding-loop-sm(@loop-count);
+  .padding-loop-sm(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(p-sm, padding);
+    .include-group(pt-sm, py-sm, padding-top);
+    .include-group(pr-sm, px-sm, padding-right);
+    .include-group(pb-sm, py-sm, padding-bottom);
+    .include-group(pl-sm, px-sm, padding-left);
+
+    .padding-loop-sm(@n, (@i + @loop-count-end))!important;
+  }
+
+  .margin-negative-loop-sm(@loop-count);
+  .margin-negative-loop-sm(@n, @i: @loop-count-start) when (@i =< @n) {
+
+    .include-negative(m-sm-n, margin);
+    .include-negative-g(mt-sm-n, my-sm-n, margin-top);
+    .include-negative-g(mr-sm-n, mx-sm-n, margin-right);
+    .include-negative-g(mb-sm-n, my-sm-n, margin-bottom);
+    .include-negative-g(ml-sm-n, mx-sm-n, margin-left); 
+
+    .margin-negative-loop-sm(@n, (@i + @loop-count-end))!important;
+  }
+
+  .top {
+    &-sm {
+      &-initial { top: initial !important;}
+      &-inherit { top: inherit !important;}
+    }
+  }
+  .right {
+    &-sm {
+      &-initial { right: initial !important;}
+      &-inherit { right: inherit !important;}
+    }
+  }
+  .bottom {
+    &-sm {
+      &-initial { bottom: initial !important;}
+      &-inherit { bottom: inherit !important;}
+    }
+  }
+  .left {
+    &-sm {
+      &-initial { left: initial !important;}
+      &-inherit { left: inherit !important;}
+    }
+  }
+  .trbl-loop-sm(@loop-count);
+  .trbl-loop-sm(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(top-sm, top);
+    .include(right-sm, right);
+    .include(bottom-sm, bottom);
+    .include(left-sm, left);
+
+    .trbl-loop-sm(@n, (@i + @loop-count-end))!important;
+  }
+
+  .trbl-negative-loop-sm(@loop-count);
+  .trbl-negative-loop-sm(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include-negative(top-sm-n, top);
+    .include-negative(right-sm-n, right);
+    .include-negative(bottom-sm-n, bottom);
+    .include-negative(left-sm-n, left);
+
+    .trbl-negative-loop-sm(@n, (@i + @loop-count-end))!important;
+  }
+}
+
+@media @min-md {
+  .position {
+    &-md {
+      &-initial { position: initial !important;}
+      &-inherit { position: inherit !important;}
+    }
+  }
+  .position {
+    .position-media(md-static, static);
+    .position-media(md-relative, relative);
+    .position-media(md-absolute, absolute);
+    .position-media(md-fixed, fixed);
+    .position-media(md-sticky, sticky);
+  }
+
+  .fs {
+    &-md {
+      &-initial { font-size: initial !important;}
+      &-inherit { font-size: inherit !important;}
+    }
+  }
+  .font-loop-md(@loop-count);
+  .font-loop-md(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(fs-md, font-size);
+    
+    .font-loop-md(@n, (@i + @loop-count-end))!important;
+  }
+
+  .lh {
+    &-md {
+      &-initial { line-height: initial !important;}
+      &-inherit { line-height: inherit !important;}
+    }
+  }
+  .line-height-loop-md(@loop-count);
+  .line-height-loop-md(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(lh-md, line-height);
+
+    .line-height-loop-md(@n, (@i + @loop-count-end))!important;
+  }
+
+  .min {
+    &-md-w {
+      &-initial { min-width: initial !important;}
+      &-inherit { min-width: inherit !important;}
+    }
+  }
+  .min-width-loop-md(@min-max-count);
+  .min-width-loop-md(@n, @i: @min-max-start) when (@i =< @n) {
+
+    .include-min-max(min-md-w, min-width);
+     
+    .min-width-loop-md(@n, (@i + @min-max-end));
+  }
+
+  .max {
+    &-md-w {
+      &-initial { max-width: initial !important;}
+      &-inherit { max-width: inherit !important;}
+    }
+  }
+  .max-width-loop-md(@min-max-count);
+  .max-width-loop-md(@n, @i: @min-max-start) when (@i =< @n) {
+
+    .include-min-max(max-md-w, max-width);
+     
+    .max-width-loop-md(@n, (@i + @min-max-end));
+  }
+
+  .m {
+    &-md {
+      &-initial { margin: initial !important;}
+      &-inherit { margin: inherit !important;}
+    }
+    &t-md, &y-md {
+      &-initial { margin-top: initial !important;}
+      &-inherit { margin-top: inherit !important;}
+    }
+    &r-md, &x-md {
+      &-initial { margin-right: initial !important;}
+      &-inherit { margin-right: inherit !important;}
+    }
+    &b-md, &y-md {
+      &-initial { margin-bottom: initial !important;}
+      &-inherit { margin-bottom: inherit !important;}
+    }
+    &l-md, &x-md {
+      &-initial { margin-left: initial !important;}
+      &-inherit { margin-left: inherit !important;}
+    }
+  }
+  .margin-loop-md(@loop-count);
+  .margin-loop-md(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(m-md, margin);
+    .include-group(mt-md, my-md, margin-top);
+    .include-group(mr-md, mx-md, margin-right);
+    .include-group(mb-md, my-md, margin-bottom);
+    .include-group(ml-md, mx-md, margin-left);
+
+    .margin-loop-md(@n, (@i + @loop-count-end))!important;
+  }
+
+  .p {
+    &-md {
+      &-initial { padding: initial !important;}
+      &-inherit { padding: inherit !important;}
+    }
+    &t-md, &y-md {
+      &-initial { padding-top: initial !important;}
+      &-inherit { padding-top: inherit !important;}
+    }
+    &r-md, &x-md {
+      &-initial { padding-right: initial !important;}
+      &-inherit { padding-right: inherit !important;}
+    }
+    &b-md, &y-md {
+      &-initial { padding-bottom: initial !important;}
+      &-inherit { padding-bottom: inherit !important;}
+    }
+    &l-md, &x-md{
+      &-initial { padding-left: initial !important;}
+      &-inherit { padding-left: inherit !important;}
+    }
+  }
+  .padding-loop-md(@loop-count);
+  .padding-loop-md(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(p-md, padding);
+    .include-group(pt-md, py-md, padding-top);
+    .include-group(pr-md, px-md, padding-right);
+    .include-group(pb-md, py-md, padding-bottom);
+    .include-group(pl-md, px-md, padding-left);
+
+    .padding-loop-md(@n, (@i + @loop-count-end))!important;
+  }
+
+  .margin-negative-loop-md(@loop-count);
+  .margin-negative-loop-md(@n, @i: @loop-count-start) when (@i =< @n) {
+
+    .include-negative(m-md-n, margin);
+    .include-negative-g(mt-md-n, my-md-n, margin-top);
+    .include-negative-g(mr-md-n, mx-md-n, margin-right);
+    .include-negative-g(mb-md-n, my-md-n, margin-bottom);
+    .include-negative-g(ml-md-n, mx-md-n, margin-left); 
+
+    .margin-negative-loop-md(@n, (@i + @loop-count-end))!important;
+  }
+
+  .top {
+    &-md {
+      &-initial { top: initial !important;}
+      &-inherit { top: inherit !important;}
+    }
+  }
+  .right {
+    &-md {
+      &-initial { right: initial !important;}
+      &-inherit { right: inherit !important;}
+    }
+  }
+  .bottom {
+    &-md {
+      &-initial { bottom: initial !important;}
+      &-inherit { bottom: inherit !important;}
+    }
+  }
+  .left {
+    &-md {
+      &-initial { left: initial !important;}
+      &-inherit { left: inherit !important;}
+    }
+  }
+  .trbl-loop-md(@loop-count);
+  .trbl-loop-md(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(top-md, top);
+    .include(right-md, right);
+    .include(bottom-md, bottom);
+    .include(left-md, left);
+
+    .trbl-loop-md(@n, (@i + @loop-count-end))!important;
+  }
+
+  .trbl-negative-loop-md(@loop-count);
+  .trbl-negative-loop-md(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include-negative(top-md-n, top);
+    .include-negative(right-md-n, right);
+    .include-negative(bottom-md-n, bottom);
+    .include-negative(left-md-n, left);
+
+    .trbl-negative-loop-md(@n, (@i + @loop-count-end))!important;
+  }
+}
+
+@media @min-lg {
+  .position {
+    &-lg {
+      &-initial { position: initial !important;}
+      &-inherit { position: inherit !important;}
+    }
+  }
+  .position {
+    .position-media(lg-static, static);
+    .position-media(lg-relative, relative);
+    .position-media(lg-absolute, absolute);
+    .position-media(lg-fixed, fixed);
+    .position-media(lg-sticky, sticky);
+  }
+
+  .fs {
+    &-lg {
+      &-initial { font-size: initial !important;}
+      &-inherit { font-size: inherit !important;}
+    }
+  }
+  .font-loop-lg(@loop-count);
+  .font-loop-lg(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(fs-lg, font-size);
+    
+    .font-loop-lg(@n, (@i + @loop-count-end))!important;
+  }
+
+  .lh {
+    &-lg {
+      &-initial { line-height: initial !important;}
+      &-inherit { line-height: inherit !important;}
+    }
+  }
+  .line-height-loop-lg(@loop-count);
+  .line-height-loop-lg(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(lh-lg, line-height);
+    .line-height-loop-lg(@n, (@i + @loop-count-end))!important;
+  }
+
+  .min {
+    &-lg-w {
+      &-initial { max-width: initial !important;}
+      &-inherit { max-width: inherit !important;}
+    }
+  }
+  .min-width-loop-lg(@min-max-count);
+  .min-width-loop-lg(@n, @i: @min-max-start) when (@i =< @n) {
+
+    .include-min-max(min-lg-w, min-width);
+     
+    .min-width-loop-lg(@n, (@i + @min-max-end));
+  }
+
+  .max {
+    &-lg-w {
+      &-initial { max-width: initial !important;}
+      &-inherit { max-width: inherit !important;}
+    }
+  }
+  .max-width-loop-lg(@min-max-count);
+  .max-width-loop-lg(@n, @i: @min-max-start) when (@i =< @n) {
+
+    .include-min-max(max-lg-w, max-width);
+     
+    .max-width-loop-lg(@n, (@i + @min-max-end));
+  }
+
+  .m {
+    &-lg {
+      &-initial { margin: initial !important;}
+      &-inherit { margin: inherit !important;}
+    }
+    &t-lg, &y-lg {
+      &-initial { margin-top: initial !important;}
+      &-inherit { margin-top: inherit !important;}
+    }
+    &r-lg, &x-lg {
+      &-initial { margin-right: initial !important;}
+      &-inherit { margin-right: inherit !important;}
+    }
+    &b-lg, &y-lg {
+      &-initial { margin-bottom: initial !important;}
+      &-inherit { margin-bottom: inherit !important;}
+    }
+    &l-lg, &x-lg {
+      &-initial { margin-left: initial !important;}
+      &-inherit { margin-left: inherit !important;}
+    }
+  }
+  .margin-loop-lg(@loop-count);
+  .margin-loop-lg(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(m-lg, margin);
+    .include-group(mt-lg, my-lg, margin-top);
+    .include-group(mr-lg, mx-lg, margin-right);
+    .include-group(mb-lg, my-lg, margin-bottom);
+    .include-group(ml-lg, mx-lg, margin-left);
+
+    .margin-loop-lg(@n, (@i + @loop-count-end))!important;
+  }
+
+  .p {
+    &-lg {
+      &-initial { padding: initial !important;}
+      &-inherit { padding: inherit !important;}
+    }
+    &t-lg, &y-lg {
+      &-initial { padding-top: initial !important;}
+      &-inherit { padding-top: inherit !important;}
+    }
+    &r-lg, &x-lg {
+      &-initial { padding-right: initial !important;}
+      &-inherit { padding-right: inherit !important;}
+    }
+    &b-lg, &y-lg {
+      &-initial { padding-bottom: initial !important;}
+      &-inherit { padding-bottom: inherit !important;}
+    }
+    &l-lg, &x-lg {
+      &-initial { padding-left: initial !important;}
+      &-inherit { padding-left: inherit !important;}
+    }
+  }
+  .padding-loop-lg(@loop-count);
+  .padding-loop-lg(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(p-lg, padding);
+    .include-group(pt-lg, py-lg, padding-top);
+    .include-group(pr-lg, px-lg, padding-right);
+    .include-group(pb-lg, py-lg, padding-bottom);
+    .include-group(pl-lg, px-lg, padding-left);
+
+    .padding-loop-lg(@n, (@i + @loop-count-end))!important;
+  }
+
+  .margin-negative-loop-lg(@loop-count);
+  .margin-negative-loop-lg(@n, @i: @loop-count-start) when (@i =< @n) {
+
+    .include-negative(m-lg-n, margin);
+    .include-negative-g(mt-lg-n, my-lg-n, margin-top);
+    .include-negative-g(mr-lg-n, mx-lg-n, margin-right);
+    .include-negative-g(mb-lg-n, my-lg-n, margin-bottom);
+    .include-negative-g(ml-lg-n, mx-lg-n, margin-left); 
+
+    .margin-negative-loop-lg(@n, (@i + @loop-count-end))!important;
+  }
+
+  .top {
+    &-lg {
+      &-initial { top: initial !important;}
+      &-inherit { top: inherit !important;}
+    }
+  }
+  .right {
+    &-lg {
+      &-initial { right: initial !important;}
+      &-inherit { right: inherit !important;}
+    }
+  }
+  .bottom {
+    &-lg {
+      &-initial { bottom: initial !important;}
+      &-inherit { bottom: inherit !important;}
+    }
+  }
+  .left {
+    &-lg {
+      &-initial { left: initial !important;}
+      &-inherit { left: inherit !important;}
+    }
+  }
+  .trbl-loop-lg(@loop-count);
+  .trbl-loop-lg(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(top-lg, top);
+    .include(right-lg, right);
+    .include(bottom-lg, bottom);
+    .include(left-lg, left);
+
+    .trbl-loop-lg(@n, (@i + @loop-count-end))!important;
+  }
+
+  .trbl-negative-loop-lg(@loop-count);
+  .trbl-negative-loop-lg(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include-negative(top-lg-n, top);
+    .include-negative(right-lg-n, right);
+    .include-negative(bottom-lg-n, bottom);
+    .include-negative(left-lg-n, left);
+
+    .trbl-negative-loop-lg(@n, (@i + @loop-count-end))!important;
+  }
+}
+
+@media @min-xl {
+  .position {
+    &-xl {
+      &-initial { position: initial !important;}
+      &-inherit { position: inherit !important;}
+    }
+  }
+  .position {
+    .position-media(xl-static, static);
+    .position-media(xl-relative, relative);
+    .position-media(xl-absolute, absolute);
+    .position-media(xl-fixed, fixed);
+    .position-media(xl-sticky, sticky);
+  }
+
+
+  .min {
+    &-xl-w {
+      &-initial { min-width: initial !important;}
+      &-inherit { min-width: inherit !important;}
+    }
+  }
+  .min-width-loop-xl(@min-max-count);
+  .min-width-loop-xl(@n, @i: @min-max-start) when (@i =< @n) {
+
+    .include-min-max(min-xl-w, min-width);
+     
+    .min-width-loop-xl(@n, (@i + @min-max-end));
+  }
+
+  .max {
+    &-xl-w {
+      &-initial { max-width: initial !important;}
+      &-inherit { max-width: inherit !important;}
+    }
+  }
+  .max-width-loop-xl(@min-max-count);
+  .max-width-loop-xl(@n, @i: @min-max-start) when (@i =< @n) {
+
+    .include-min-max(max-xl-w, max-width);
+     
+    .max-width-loop-xl(@n, (@i + @min-max-end));
+  }
+
+  .fs {
+    &-xl {
+      &-initial { font-size: initial !important;}
+      &-inherit { font-size: inherit !important;}
+    }
+  }
+  .font-loop-xl(@loop-count);
+  .font-loop-xl(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(fs-xl, font-size);
+    
+    .font-loop-xl(@n, (@i + @loop-count-end))!important;
+  }
+
+  .lh {
+    &-xl {
+      &-initial { line-height: initial !important;}
+      &-inherit { line-height: inherit !important;}
+    }
+  }
+  .line-height-loop-xl(@loop-count);
+  .line-height-loop-xl(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(lh-xl, line-height);
+
+    .line-height-loop-xl(@n, (@i + @loop-count-end))!important;
+  }
+
+  .m {
+    &-xl {
+      &-initial { margin: initial !important;}
+      &-inherit { margin: inherit !important;}
+    }
+    &t-xl, &y-xl {
+      &-initial { margin-top: initial !important;}
+      &-inherit { margin-top: inherit !important;}
+    }
+    &r-xl, &x-xl {
+      &-initial { margin-right: initial !important;}
+      &-inherit { margin-right: inherit !important;}
+    }
+    &b-xl, &y-xl {
+      &-initial { margin-bottom: initial !important;}
+      &-inherit { margin-bottom: inherit !important;}
+    }
+    &l-xl, &x-xl {
+      &-initial { margin-left: initial !important;}
+      &-inherit { margin-left: inherit !important;}
+    }
+  }
+  .margin-loop-xl(@loop-count);
+  .margin-loop-xl(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(m-xl, margin);
+    .include-group(mt-xl, my-xl, margin-top);
+    .include-group(mr-xl, mx-xl, margin-right);
+    .include-group(mb-xl, my-xl, margin-bottom);
+    .include-group(ml-xl, mx-xl, margin-left);
+
+    .margin-loop-xl(@n, (@i + @loop-count-end))!important;
+  }
+
+  .p {
+    &-xl {
+      &-initial { padding: initial !important;}
+      &-inherit { padding: inherit !important;}
+    }
+    &t-xl, &y-xl {
+      &-initial { padding-top: initial !important;}
+      &-inherit { padding-top: inherit !important;}
+    }
+    &r-xl, &x-xl {
+      &-initial { padding-right: initial !important;}
+      &-inherit { padding-right: inherit !important;}
+    }
+    &b-xl, &y-xl {
+      &-initial { padding-bottom: initial !important;}
+      &-inherit { padding-bottom: inherit !important;}
+    }
+    &l-xl, &x-xl {
+      &-initial { padding-left: initial !important;}
+      &-inherit { padding-left: inherit !important;}
+    }
+  }
+  .padding-loop-xl(@loop-count);
+  .padding-loop-xl(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(p-xl, padding);
+    .include-group(pt-xl, py-xl, padding-top);
+    .include-group(pr-xl, px-xl, padding-right);
+    .include-group(pb-xl, py-xl, padding-bottom);
+    .include-group(pl-xl, px-xl, padding-left);
+
+    .padding-loop-xl(@n, (@i + @loop-count-end))!important;
+  }
+
+  .margin-negative-loop-xl(@loop-count);
+  .margin-negative-loop-xl(@n, @i: @loop-count-start) when (@i =< @n) {
+
+    .include-negative(m-xl-n, margin);
+    .include-negative-g(mt-xl-n, my-xl-n, margin-top);
+    .include-negative-g(mr-xl-n, mx-xl-n, margin-right);
+    .include-negative-g(mb-xl-n, my-xl-n, margin-bottom);
+    .include-negative-g(ml-xl-n, mx-xl-n, margin-left); 
+
+    .margin-negative-loop-xl(@n, (@i + @loop-count-end))!important;
+  }
+
+  .top {
+    &-xl {
+      &-initial { top: initial !important;}
+      &-inherit { top: inherit !important;}
+    }
+  }
+  .right {
+    &-xl {
+      &-initial { right: initial !important;}
+      &-inherit { right: inherit !important;}
+    }
+  }
+  .bottom {
+    &-xl {
+      &-initial { bottom: initial !important;}
+      &-inherit { bottom: inherit !important;}
+    }
+  }
+  .left {
+    &-xl {
+      &-initial { left: initial !important;}
+      &-inherit { left: inherit !important;}
+    }
+  }
+  .trbl-loop-xl(@loop-count);
+  .trbl-loop-xl(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include(top-xl, top);
+    .include(right-xl, right);
+    .include(bottom-xl, bottom);
+    .include(left-xl, left);
+
+    .trbl-loop-xl(@n, (@i + @loop-count-end))!important;
+  }
+
+  .trbl-negative-loop-xl(@loop-count);
+  .trbl-negative-loop-xl(@n, @i: @loop-count-start) when (@i =< @n) {  
+
+    .include-negative(top-xl-n, top);
+    .include-negative(right-xl-n, right);
+    .include-negative(bottom-xl-n, bottom);
+    .include-negative(left-xl-n, left);
+
+    .trbl-negative-loop-xl(@n, (@i + @loop-count-end))!important;
+  }  
+}

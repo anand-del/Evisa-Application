@@ -1,0 +1,358 @@
+{
+    "PI_SALT": "86e8a5f51e12023bd2d9867a55fa61d1",
+    "JWTSecretKey": "bd5ad1e0441ce0a97a8d5af7dbdc96a45845778a4b06bb34acc67a9e5d08e3263a8b74188a2fd898686de7168300c6375b1a3d1a43d373b064b86a89217573ea0c4de7dc278ec94de7004e7aba7dbac9",
+    "audience": "da5a27ad",
+    "clients": [
+          {
+            "name": "jpn",
+            "databaseConfiguration": {
+                "user": "admin",
+                "password": "708377dd0aa0ec162d4f7a3eebf911661ce92fc19600b0ce9cfecc3f96ffe537",
+                "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+                "database": "EVISA_JAPAN",
+                "port": 1433,
+                "options": {
+                    "encrypt": false
+                },
+                "connectionTimeout": 180000,
+                "requestTimeout": 180000,
+                "pool": {
+                    "max": 1000,
+                    "min": 500,
+                    "idleTimeoutMillis": 30000,
+                    "connectionLimit": 10000
+                }
+            }
+        },
+         {
+            "name": "bra",
+            "databaseConfiguration": {
+                "user": "admin",
+                "password": "708377dd0aa0ec162d4f7a3eebf911661ce92fc19600b0ce9cfecc3f96ffe537",
+                "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+                "database": "BRAZIL_DEV",
+                "port": 1433,
+                "options": {
+                    "encrypt": false
+                },
+                "connectionTimeout": 180000,
+                "requestTimeout": 180000,
+                "pool": {
+                    "max": 1000,
+                    "min": 500,
+                    "idleTimeoutMillis": 30000,
+                    "connectionLimit": 10000
+                }
+            }
+        },
+        {
+
+            "name": "se",
+            "databaseConfiguration": {
+              "user": "admin",
+              "password": "708377dd0aa0ec162d4f7a3eebf911661ce92fc19600b0ce9cfecc3f96ffe537",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "EVISA_SE",
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+          },
+          {
+      
+            "name": "zaf",
+            "databaseConfiguration": {
+              "user": "DB_DHA_APPLOGIN",
+              "password": "3d547e7679e11c3f243eaa169ad48601",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "EVISA_DHA_SOUTHAFRICA",
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+          },
+          {
+            "name": "thai",
+            "databaseConfiguration": {
+              "user": "DB_THAEXT_APPLOGIN",
+              "password": "3d547e7679e11c3f243eaa169ad48601",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "E_EXTENSION",
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+          },
+          {
+            "name": "gnq",
+            "databaseConfiguration": {
+              "user": "DB_DHA_APPLOGIN",
+              "password": "3d547e7679e11c3f243eaa169ad48601",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "EVISA_EG",
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+          },
+          {
+            "name": "mt",
+            "databaseConfiguration": {
+              "user": "DB_MALTA_APPLOGIN",
+              "password": "3d547e7679e11c3f243eaa169ad48601",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "MALTA",
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+          },
+          {
+            "name": "ner",
+            "databaseConfiguration": {
+              "user": "DB_NER_APPLOGIN",
+              "password": "3d547e7679e11c3f243eaa169ad48601",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "EVISA_NIGER",
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+          },
+          {
+            
+            "name": "idn",
+      
+            "databaseConfiguration": {
+              "user": "DB_IDN2_APPLOGIN",
+              "password": "3d547e7679e11c3f243eaa169ad48601",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "EVISA_INDONESIA",
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+          },
+          {
+            "name": "zaf",
+            "databaseConfiguration": {
+              "user": "DB_DHA_APPLOGIN",
+              "password": "3d547e7679e11c3f243eaa169ad48601",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "EVISA_DHA_SOUTHAFRICA",
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+          },
+          {
+            "name": "thai",
+            "databaseConfiguration": {
+              "user": "DB_THAEXT_APPLOGIN",
+              "password": "3d547e7679e11c3f243eaa169ad48601",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "E_EXTENSION",
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+          },
+          {
+            "name": "gnq",
+            "databaseConfiguration": {
+              "user": "DB_DHA_APPLOGIN",
+              "password": "3d547e7679e11c3f243eaa169ad48601",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "EVISA_EG",
+      
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+          },
+          {
+      
+            "name": "mt",
+            "databaseConfiguration": {
+              "user": "DB_MALTA_APPLOGIN",
+              "password": "3d547e7679e11c3f243eaa169ad48601",
+              "server": "vfssaevisauatrds.cvgt5phyyqsz.af-south-1.rds.amazonaws.com",
+              "database": "MALTA",
+      
+              "port": 1433,
+              "options": {
+                "encrypt": false
+              },
+              "connectionTimeout": 180000,
+              "requestTimeout": 180000,
+              "pool": {
+                "max": 1000,
+                "min": 500,
+                "idleTimeoutMillis": 30000,
+                "connectionLimit": 10000
+              }
+            }
+      
+          }
+    ],
+    "schedulars":{
+        "generic": ["postedApplicantToBrizal","reminder", "vfsHoldToDocMissingStatusChange", "visaStatusUpdateByMofa","dailyThaiEReport"],        
+        "status": {
+            "MISSING_DOCUMENT": "MissingDocuments",
+            "RECOMMENDED": "Recommended",
+            "EVOA_APPROVED": "EVOAApproved",
+            "EVOA_NON_APPROVED": "EVOANONapproved",
+            "NON_APPROVED_EMAIL_SENT": "NONApprovedEmailSent",
+            "EVOA_SENT": "EVOASent",
+            "EXT_REVIEWED": "EXTReviewed",
+            "EXT_REVIEWED_SENT": "EXTReviewedSent",
+            "DATA_TRANSMITTED_TO_MOFA": "DataTransmittedToEVOA",
+            "DATA_TRANSMITTED_TO_MOFA_FAILED": "DataTransmissionToEVOAFailed"
+        }
+    },
+    "email": {      
+        "emailTemplates": {                                    
+            "OFFLINE_REMINDER_EMAIL": "Schedular_Email_Reminder",
+            "MOFA_REJECTED_EMAIL": "Schedular_Email_MFA_Rejected",
+            "ONLINE_EVISA_EMAIL": "Schedular_Email_Evisa",
+            "OFFLINE_EVISASCHEDULER_JOBSTATUS" : "Schedular_Email_Evisa_Schedular_Job_Status",
+            "Daily_Report": "Daily_Report_(E-Extension)",
+            "APPOINTMENT_REPORT_EMAIL": "Daily_Appointment_Report" 
+        }
+    },    
+    "angular": {
+        "rootUrl": "https://sauat-app.vfsevisa.com/"        
+    },
+    "PGComponent": {
+        "domain" : "https://online.vfsglobal.com",
+        "trackstatus": "/PG-Component/API/PGComponent/TrackPaymentStatus"
+    },
+    "asset_url": "assets/images/",    
+    "enable_logger_for_production": false,
+    "AWS": {
+        "accessKey": "388249792539205639675e856630e77a18658c4a24e19e9f6351745f0e311aaf",
+        "secretKey": "cf396396bf9bf95d96459f0abff62598a19114d30d161438dc966118776e0c4a9a957940694ec212e37b85d938db814b"
+    },
+    "AWS_FILESTORAGE": {
+        "accessKey": "0be4ce4aed045892c1a472e64b04a952cd87cc36a71bbffc28d60bf359b9869e",
+        "secretKey": "1cfdea3e7ca8bfd231229d860927ebe2e16b64a4d8ae1dd0915b66ebef7ad8660b24a2050bab4287d1e9f002c752da99",
+        "region": "af-south-1"
+    },
+    "FILE_UPLOAD_BUCKET": {
+      "thai": "extension-store-files",
+      "gnq": "extension-store-files",
+    "jpn": "extension-store-files"
+    },
+    "ktb": {
+        "UPLD_SERVICE_NAME": "KTB iPay Immigration Bureau",
+        "UPLD_COMP_ID": "SAMA042075",
+        "UPLD_USER_NAME": "SYSTEM",
+        "UPLD_NTFD_EMAIL": "ronitpa@vfsglobal.com",
+        "UPLD_NTFD_SMS": "9773869675",
+        "UPLD_ENCRYPT": "N",
+        "KTB_UPLOAD_DIRECTORY_PREFIX":"UAT_Upload_VOA",        
+        "KTB_DOWNLOAD_DIRECTORY_PREFIX":"UAT_Download_VOA",
+        "BANK_FILE_SEND_STATUS":"09",
+        "BANKFILE_STANDARD": "EXT_KTB_VFS_",
+        "FTP" : {
+            "host": "202.58.244.210",
+            "port": "22",
+            "username": "voaxfer",
+            "password": "voaxfer@"
+        }
+    },
+    "key_CDG_API_URL" : "http://172.20.1.11:8001/EVOA/EVOAService/dummysendEVOAInfoList",
+    "key_CDG_credentials" : "dummyVEhBZVZPQTplVk9BOHRoSU1N",
+    "BASE64_STATIC_STR": "data:image/png;base64, ",
+    "ONLINE_API_URL": "https://api-app.vfsevisa.com/"
+}

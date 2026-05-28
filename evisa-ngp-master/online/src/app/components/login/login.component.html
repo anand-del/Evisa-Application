@@ -1,0 +1,177 @@
+<!-- Login -->
+<section class="container py-15 py-md-30">
+  <mat-card class="form-card">
+    <form class="row example-form" [formGroup]="loginForm">
+      <!-- (ngSubmit)="login(loginForm)" -->
+      <div class="col-md-8 col-lg-9">
+        <h1 class="fs-24 fs-sm-32 fs-md-42 mb-20">{{ 'login.headerLabel.label1' | translate }}</h1>
+        <p class="c-brand-grey-para" [innerHTML]="'login.pageDetails.para1' | translate: { href: registerNow }"></p>
+        <div class="row align-items-end">
+          <div class="col-12">
+            <div
+              class="form-group mb-md-0"
+              [ngClass]="loginForm.controls['email']?.errors && loginForm.controls['email']?.touched ? 'form-error' : ''"
+            >
+              <div>{{ 'login.formLabel.label1' | translate }}<span class="asterisk">*</span></div>
+              <div *ngIf="loginForm.controls['email']?.errors && loginForm.controls['email']?.touched" class="errorMessage c-brand-error">
+                <span *ngIf="loginForm.controls['email'].errors['required']">
+                  {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+                >
+                <span *ngIf="loginForm.controls['email'].errors['pattern']">
+                  {{ 'commonSections.messages.patternMessages.message1' | translate }}</span
+                >
+              </div>
+              <mat-form-field appearance="outline" class="mat-form-field-outline-brand text-field-email">
+                <input
+                  matInput
+                  [formControlName]="'email'"
+                  (keyup)="onEmailChange(loginForm)"
+                  (change)="onEmailChange(loginForm)"
+                  type="email"
+                  class="text-uppercase"
+                  autocomplete="off"
+                  maxlength="120"
+                  #email
+                  appUppercase
+                />
+              </mat-form-field>
+            </div>
+          </div>
+        </div>
+        <div class="mt-md-20">
+          <div
+            class="row no-gutters align-items-end form-group mb-15"
+            [ngClass]="loginForm.controls['OTP']?.errors && loginForm.controls['OTP']?.touched ? 'form-error' : ''"
+          >
+            <div class="col-12">
+              <div>{{ 'login.formLabel.label2' | translate }}<span class="asterisk">*</span></div>
+            </div>
+            <div
+              [ngClass]="
+                getProductConfigFlags(constants.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)
+                  ? 'col-12 col-sm-7 col-lg-8 pr-sm-15'
+                  : 'col-12'
+              "
+            >
+              <div *ngIf="loginForm.controls['OTP']?.errors && loginForm.controls['OTP']?.touched" class="c-brand-error">
+                <span *ngIf="loginForm.controls['OTP'].errors['required']">
+                  {{ 'commonSections.messages.requiredMessages.message1' | translate }}</span
+                >
+                <span
+                  *ngIf="
+                    loginForm.controls['OTP'].errors['pattern'] ||
+                    loginForm.controls['OTP'].errors?.minlength ||
+                    loginForm.controls['OTP'].errors?.maxlength
+                  "
+                >
+                  {{ 'commonSections.messages.patternMessages.message46' | translate }}</span
+                >
+              </div>
+
+              <mat-form-field appearance="outline" class="mat-form-field-outline-brand">
+                <input matInput [formControlName]="'OTP'" type="password" />
+              </mat-form-field>
+            </div>
+            <div
+              *ngIf="getProductConfigFlags(constants.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)"
+              class="col-12 col-sm-5 col-lg-4 pl-sm-15 d-none d-sm-block"
+            >
+              <button
+                mat-raised-button
+                class="btn mat-btn-lg btn-block btn-brand-orange btn-otp"
+                [disabled]="isSendOtpDisabled"
+                type="button" 
+                (click)="sendOTP()"
+              >
+                <span *ngIf="!showResendBtn">{{ 'login.buttons.button1' | translate }}</span>
+                <span *ngIf="showResendBtn">{{ 'login.buttons.button2' | translate }}</span>
+              </button>
+            </div>
+          </div>
+          <div class="d-sm-none mb-15" *ngIf="getProductConfigFlags(constants.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)">
+            <button
+              mat-raised-button
+              class="btn mat-btn-lg btn-block btn-brand-orange mb-4 btn-otp"
+              [disabled]="isSendOtpDisabled"
+              type="button"
+              (click)="sendOTP()"
+            >
+              <span *ngIf="!showResendBtn">{{ 'login.buttons.button1' | translate }}</span>
+              <span *ngIf="showResendBtn">{{ 'login.buttons.button2' | translate }}</span>
+            </button>
+          </div>
+          <div
+            *ngIf="!getProductConfigFlags(constants.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)"
+            class="mt-20 form-group"
+            [ngClass]="loginForm.controls['residencyCode']?.errors && loginForm.controls['residencyCode']?.touched ? 'form-error' : ''"
+          >
+            <div>{{ 'eligibilityCriteria.formLabel.label4' | translate }}<span class="asterisk">*</span></div>
+            <app-common-searchable-dropdown
+              [field]="schema?.residency"
+              [form]="loginForm"
+              [isBundle]="true"
+              [type]="constants.controls.SearchableDropdown"
+              [parentScope]="scope"
+              [dynamicControlScope]="thisScope"
+              [cultureCode]="sessionService.appCultureCode"
+            >
+            </app-common-searchable-dropdown>
+          </div>
+          <div
+            *ngIf="!getProductConfigFlags(constants.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)"
+            class="mt-20 mb-20 form-group"
+            [ngClass]="loginForm.controls['missionCode']?.errors && loginForm.controls['missionCode']?.touched ? 'form-error' : ''"
+          >
+            <div>{{ 'eligibilityCriteria.formLabel.label5' | translate }}<span class="asterisk">*</span></div>
+            <app-common-searchable-dropdown
+              [field]="schema?.destination"
+              [form]="loginForm"
+              [isBundle]="true"
+              [type]="constants.controls.SearchableDropdown"
+              [parentScope]="scope"
+              [dynamicControlScope]="thisScope"
+              [cultureCode]="sessionService.appCultureCode"
+            >
+            </app-common-searchable-dropdown>
+          </div>
+          <div class="alert alert-primary" role="alert" *ngIf="otpLimitExceeds">
+            {{ 'login.messages.infoMessages.message2' | translate }}
+          </div>
+          <button
+            mat-raised-button
+            type="submit"
+            class="btn mat-btn-lg btn-block btn-brand-orange btn-submit"
+            (click)="captchaValue ? captchaRef.execute() : login(loginForm)"
+          >
+            {{ 'commonSections.buttons.button6' | translate }}
+          </button>
+        </div>
+      </div>
+      <div class="col-md-4 col-lg-3 pt-20">
+        <span
+          *ngIf="getProductConfigFlags(constants.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)"
+          class="c-brand-grey-para d-inline-block d-md-block mb-md-15 mr-10 mr-md-0"
+          >{{ 'login.pageDetails.para2' | translate }}
+        </span>
+        <div *ngIf="getProductConfigFlags(constants.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism)" class="mb-10">
+          <a class="c-brand-orange text-decoration-underline cursor-pointer" href="{{MISSION_SIGNUP_URL}}" (click)="routeToSignUp()" >{{
+            'commonSections.buttons.button7' | translate
+          }}</a>
+        </div>
+        <div>
+          <a class="c-brand-orange text-decoration-underline cursor-pointer" (click)="routeToTrackStatus()">{{
+            'login.buttons.button6' | translate
+          }}</a>
+        </div>
+      </div>
+    </form>
+  </mat-card>
+  <re-captcha
+    [ngClass]="captchaValue ? '' : 'd-none'"
+    #captchaRef="reCaptcha"
+    (resolved)="$event && login(loginForm, $event)"
+    [siteKey]="siteKey"
+    size="invisible"
+  >
+  </re-captcha>
+</section>

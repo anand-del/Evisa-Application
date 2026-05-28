@@ -1,0 +1,25 @@
+{
+  "clients": [
+        {
+          "name": "qat",
+          "databaseConfiguration": {
+            "user": "app_QATAR",
+            "password": "c6b4fe079a7dcd4f8eff1fe4472916fa",
+            "server": "qatarevisaproddb01.c6ribomib1yv.eu-west-2.rds.amazonaws.com",
+            "database": "EVISA_QATAR",
+            "port": 1433,
+            "options": {
+              "encrypt": true
+            },
+            "connectionTimeout": 180000,
+            "requestTimeout": 180000,
+            "pool": {
+              "max": 1000,
+              "min": 500,
+              "idleTimeoutMillis": 30000,
+              "connectionLimit": 10000
+            }
+          }
+        }
+  ]
+}

@@ -1,0 +1,254 @@
+version: "3.2"
+
+services:
+
+  api:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-api
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.gateway
+      PORT: 3000
+    depends_on:
+      - nats
+      - redis
+    labels:
+      - "traefik.enable=true"
+      - "traefik.backend=api"
+      - "traefik.port=3000"
+      - "traefik.frontend.entryPoints=http"
+      - "traefik.frontend.rule=PathPrefix:/"
+    networks:
+      - internal
+
+  applicationService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-applicationService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.application
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  authenticationService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-authenticationService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.authentication
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  checklistService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-checklistService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.checklist
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  dashboardService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-dashboardService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.dashboard
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  documentService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-documentService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.document
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  downloadService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-downloadService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.download
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  evoaService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-evoaService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.evoa
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  extractionService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-extractionService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.extraction
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  masterService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-masterService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.master
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  notificationService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-notificationService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.notification
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  reportService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-reportService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.report
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  workspaceService:
+    build:
+      context: .
+    image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-backoffice:1.6-dev
+    container_name: back-office-workspaceService
+    env_file: docker-compose.env
+    environment:
+      SERVICES: v1.workspace
+    labels:
+      - "traefik.enable=false"
+    depends_on:
+      - nats
+      - redis
+    networks:
+      - internal
+
+  nats:
+    image: nats
+    labels:
+      - "traefik.enable=false"
+    networks:
+      - internal
+
+  redis:
+    image: redis:alpine
+    labels:
+      - "traefik.enable=false"
+    networks:
+      - internal
+
+  traefik:
+    image: traefik:1.7
+    container_name: traefik
+    command:
+      - "--api"
+      - "--docker"
+      - "--docker.watch"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.backend=traefik"
+      - "traefik.port=8080"
+    ports:
+      - 3000:80
+      - 3001:8080
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /dev/null:/traefik.toml
+    networks:
+      - internal
+      - default
+
+networks:
+  internal:

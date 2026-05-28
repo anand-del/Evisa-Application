@@ -1,0 +1,122 @@
+<div class="sidenav-right" *ngIf="applicationTabPermission">
+  <div class="sidenav-right-inner">
+    <div class="sidenav-right-header">
+      <div class="row">
+        <div class="col">
+          <div class="row">
+            <div class="col-md-12" *ngIf="application['Output1ToDisplay']">
+              {{ 'detailLayout.pageLabel.label1' | translate }} : <span class="ff-700">{{ application['Output1ToDisplay'] }}</span>
+            </div>
+            <div class="col-md-12" *ngIf="application['Output2ToDisplay']">
+              {{ 'detailLayout.pageLabel.label3' | translate }} : <span class="ff-700">{{ application['Output2ToDisplay'] }}</span>
+            </div>
+            <div class="col-md-12" *ngIf="application['Applicant Name']">
+              {{ 'detailLayout.pageLabel.label2' | translate }}. : <span style="text-transform:uppercase;" class="ff-700">{{ application['Applicant Name'] }}</span>
+            </div>
+            <div class="col-md-6" *ngIf="application['Output3ToDisplay']">
+              {{ 'detailLayout.pageLabel.label8' | translate }} : <span class="ff-700">{{ application['Output3ToDisplay'] }}</span>
+            </div>
+            <div class="col-md-6" *ngIf="application['Output4ToDisplay']">
+              {{ 'detailLayout.pageLabel.label9' | translate }} : <span class="ff-700">{{ application['Output4ToDisplay'] }}</span>
+            </div>
+            <div class="col-md-12" *ngIf="application['Visa Type']">
+              {{ 'detailLayout.pageLabel.label8' | translate }} : <span class="ff-700">{{ application['Visa Type'] }}</span>
+            </div>
+            <div class="col-md-12" *ngIf="application['Visa Category']">
+              {{ 'detailLayout.pageLabel.label9' | translate }} : <span class="ff-700">{{ application['Visa Category'] }}</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="row align-items-center">
+            <div class="col">
+              <ul class="nav vs-nav justify-content-start">
+                <li class="nav-item">
+                  <a class="nav-link" [ngClass]="{ active: utilityService.compareValues(activeTab, 0) }" (click)="changeTab(0)">
+                    <span class="vs-nav-name mb-auto">{{ 'detailLayout.pageLabel.label4' | translate }}</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" [ngClass]="{ active: utilityService.compareValues(activeTab, 1) }" (click)="changeTab(1)">
+                    <span class="vs-nav-name mb-auto">{{ 'detailLayout.pageLabel.label5' | translate }}</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" [ngClass]="{ active: utilityService.compareValues(activeTab, 2) }" (click)="changeTab(2)">
+                    <span class="vs-nav-name mb-auto">{{ 'detailLayout.pageLabel.label6' | translate }}</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" [ngClass]="{ active: utilityService.compareValues(activeTab, 3) }" (click)="changeTab(3)">
+                    <span class="vs-nav-name mb-auto">{{ 'detailLayout.pageLabel.label7' | translate }}</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-auto" *ngIf="showHideEditButton()">
+              <button mat-flat-button class="btn btn-brand-blue" *ngIf="!editable" (click)="vafEditEnable()">
+                {{ 'detailLayout.buttons.button1' | translate }}
+              </button>
+              <button mat-flat-button class="btn btn-brand-blue" *ngIf="editable" (click)="saveVafDetails()">
+                {{ 'detailLayout.buttons.button2' | translate }}
+              </button>
+            </div>
+            <div class="col-auto" *ngIf="utilityService.compareValues(activeTab, 2)">
+              <button
+                mat-raised-button
+                (click)="refreshButton()"
+                class="btn btn-brand-blue rounded-circle min-w-40"
+                style="height: 40px"
+                title="{{ 'detailLayout.buttons.button4' | translate }}"
+              >
+                <i class="fa fa-refresh"></i>
+              </button>
+            </div>
+            <div class="col-auto" *ngIf="utilityService.compareValues(activeTab, 3)">
+              <button
+                mat-raised-button
+                (click)="refreshButtonClickForFieldHistory()"
+                class="btn btn-brand-blue rounded-circle min-w-40"
+                style="height: 40px"
+                title="{{ 'detailLayout.buttons.button4' | translate }}"
+              >
+                <i class="fa fa-refresh"></i>
+              </button>
+            </div>
+            <div class="col-auto">
+              <button mat-raised-button class="btn btn-block btn-brand-blue text-uppercase" (click)="back()">
+                <i class="fa fa-arrow-left mr-5"></i>
+                {{ 'detailLayout.buttons.button3' | translate }}
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <section *ngIf="utilityService.compareValues(activeTab, 0)">
+        <app-application-details
+          [application]="application"
+          [loggedInUser]="loggedInUser"
+          [loggedInUserRoleDetails]="loggedInUserRoleDetails"
+          [activeTabPermission]="applicationTabPermission"
+        >
+        </app-application-details>
+      </section>
+      <section *ngIf="utilityService.compareValues(activeTab, 1)">
+        <app-workspace-detail-status
+          [application]="application"
+          [loggedInUser]="loggedInUser"
+          [loggedInUserRoleDetails]="loggedInUserRoleDetails"
+          [activeTabPermission]="applicationTabPermission"
+        ></app-workspace-detail-status>
+      </section>
+      <section *ngIf="utilityService.compareValues(activeTab, 2)">
+        <app-workspace-detail-event-history [application]="application"> </app-workspace-detail-event-history>
+      </section>
+      <section *ngIf="utilityService.compareValues(activeTab, 3)">
+        <app-workspace-detail-field-history [application]="application"> </app-workspace-detail-field-history>
+      </section>
+    </div>
+  </div>
+</div>

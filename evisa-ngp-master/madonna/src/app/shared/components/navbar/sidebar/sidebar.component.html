@@ -1,0 +1,51 @@
+<div id="sidebarLeft" class="sidebar-left" (mouseleave)="sideBarClose()">
+    <div class="sidebar-drawer cursor-pointer" (mouseenter)="sideBarOpen()">
+        <i class="fa fa-ellipsis-v absolute-center" style="transform: translateX(5px);"></i>
+    </div>
+    <div class="sidebar-logo cursor-pointer">
+        <div class="sidebar-logo-icon">
+            <img class="logo-small-blue" src="{{ utilityService.getLogoLink }}/customer-logo-blue.png"
+                alt="vfs-global-blue">
+            <img class="logo-small-white" src="{{ utilityService.getLogoLink }}/customer-logo-white.png"
+                alt="vfs-global-white">
+        </div>
+        <img class="logo-big-blue" src="{{ utilityService.getLogoLink }}/customer-logo-blue.png" alt="vfs-global-blue">
+        <img class="logo-big-white" src="{{ utilityService.getLogoLink }}/customer-logo-white.png" alt="vfs-global-white">
+    </div>
+    <div class="sidebar-user">
+        <div class="sidebar-user-initial rounded-circle" title="{{userDetails?.employeeName}}"
+            (mouseenter)="sideBarOpen()">
+            <div class="sidebar-user-initial-letter text-overflow">{{userDetails?.employeeName.substring(0, 2).toUpperCase()}}</div>
+        </div>
+        <div class="menuTextAnimate" style="animation-delay: 0.3s;">
+            <div class="fs-16 text-muted text-overflow">{{userDetails?.employeeName}}</div>
+            <div class="fs-12 text-muted">{{userDetails?.role}}</div>
+        </div>
+    </div>
+    <div class="nav-scroll">
+        <div class="nav-scroll-inner">
+            <ul class="nav flex-column" (mouseenter)="sideBarOpen()">
+                <li *ngFor="let itemdata of navItemData;let i= index" [item]="itemdata" [index]="i"
+                    [ngClass]="{'nav-item': i+1}" submenuitem>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="sidebar-foot cursor-pointer">
+        <div class="sidebar-foot-box" id="pin" (click)="sideBarSticky()">
+            <i class="fa fa-thumb-tack"></i>
+        </div>
+        <div class="sidebar-foot-box" title="{{'sideBar.pageLabels.label1' | translate}}" (click)="changePass()">
+            <i class="fa fa-unlock-alt"></i>
+        </div>
+        <div class="sidebar-foot-box" title="{{'sideBar.pageLabels.label2' | translate}}" (click)="logout()">
+            <i class="fa fa-power-off"></i>
+        </div>
+        <div class="sidebar-foot-box theme" title="{{'sideBar.pageLabels.label3' | translate}}" (click)="themeChange()">
+            <i class="fa fa-moon-o fa-sun-o"></i>
+        </div>
+    </div>
+    <div class="sidebar-copyright">
+        <!-- &copy; {{ currentYear }} {{ ('footer.pageDetails.para1')  | translate}} -->
+    </div>
+</div>

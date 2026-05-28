@@ -1,0 +1,61 @@
+const patterns = require("./../../../regular-expressions");
+
+/**
+ * Accomodation Service
+ * Parameters validation for Accomodation Service
+ */
+module.exports = {
+	"v1.accommodation.submitAccommodation": {
+		$$strict: true,
+		currentOccupation: { type: "string", required: false,  optional: true },
+		employerAddress: { type: "string", required: false,  optional: true },
+		employerName: { type: "string", required: false,  optional: true },
+		employerIsdCode: { type: "string", required: false,  optional: true },
+		employerMobile: { type: "string", required: false,  optional: true },
+		isDraft: { type: "boolean", required: true },
+		stage: { type: "string", required: true, pattern: patterns.alphabets, min: 1, max: 50 },
+		applicationAlphId: { type: "uuid", required: true },
+		applicantGroupAlphId: { type: "uuid", required: true },
+		accommodationSample: { type: "any", optional: true, empty: true },
+		employerEmail: { type: "email", required: false,  optional: true },
+		permanentAddressLineOne: { type: "string", required: true, optional: true },
+		stateOrProvinceofAddress: { type: "string", required: false, optional: true },
+		cityNameofAddress: { type: "string", required: true, optional: true },
+		zipcodeOfAddress: { type: "string", required: false, optional: true },
+		personalMeanOfContactId: { type: "number", required: false, optional: true },
+		stateOrProvinceofAddressId: { type: "number", required: false, optional: true },
+		emailAddress: { type: "string", required: true, optional: true },
+		ISDCode: { type: "number", required: false, optional: true },
+		mobileNumber: { type: "string", required: false, optional: true },
+		landlineISDCode: { type: "number", required: false, optional: true },
+		landlineNumber: { type: "string", required: false, optional: true },
+		websiteName: { type: "string", required: false, optional: true },
+		otherMeansOfContact: { type: "string", required: false, optional: true },
+		nationalityId: { type: "number", required: true, optional: false },
+		isAddressOfCorrespondenceId: { type: "number", required: false, optional: true },
+		isAnyContactInBrazilId: { type: "number", required: false, optional: true },
+		nameOfContact: { type: "string", required: true, optional: true },
+		addressLineOne: { type: "string", required: true, optional: true },
+		addressStateProvinceId: { type: "number", required: false, optional: true },
+		addressCountryBrazilId: { type: "number", required: false, optional: true },
+		relationshipId: { type: "number", required: false, optional: true },
+		relationshipDescription: { type: "string", required: true, optional: true },
+		relationshipMeanOfContactId: { type: "number", required: false, optional: true },
+		relationshipEmailAddress: { type: "string", required: true, optional: true },
+		relationshipISDCode: { type: "number", required: false, optional: true },
+		relationshipMobileNumber: { type: "string", required: false, optional: true },
+		relationshipLandlineISDCode: { type: "number", required: false, optional: true },
+		relationshiplandlineNumber: { type: "string", required: false, optional: true },
+		relationshipWebsiteName: { type: "string", required: true, optional: true },
+		relationshipOtherMeansOfContact: { type: "string", required: true, optional: true },
+		nationalityIdone: { type: "number", required: false, optional: true },
+		stateOrProvinceofAddressName: { type: "string", required: false, optional: true },
+		zipcodeIdOfAddress: { type: "number", required: false, optional: true },
+		zipcodetext: { type: "string", required: false, optional: true },
+		juridictionPostName: { type: "number", required: false, optional: true }
+	},
+	"v1.accommodation.getAccommodation": {
+		$$strict: true,
+		applicationAlphId: { type: "uuid", required: true },
+	},
+};

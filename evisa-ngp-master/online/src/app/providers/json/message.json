@@ -1,0 +1,1140 @@
+{
+  "100": {
+    "EMAIL_EXIST": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Continue",
+      "zh": "zh Continue",
+      "ru": "Продолжить",
+      "es": "continuar",
+      "ae": "يكمل"
+    }
+  },
+  "101": {
+    "SWITCHING_PROTOCOLS": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Switching Protocols",
+      "zh": "zh Switching Protocols",
+      "ru": "Переключение протоколов",
+      "es": "Protocolos de conmutación",
+      "ae": "تبديل البروتوكولات"
+    }
+  },
+  "102": {
+    "PROCESSING": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Processing",
+      "zh": "zh Processing",
+      "ru": "Обработка",
+      "es": "Procesamiento",
+      "ae": "يعالج"
+    }
+  },
+  "220": {
+    "DATA_NOT_FOUND": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Data not found",
+      "zh": "未找到数据",
+      "ru": "Данные не найдены",
+      "es": "Datos no encontrados",
+      "ae": "لم يتم العثور على بيانات"
+    },
+    "CANNOT_PROCESS_VISA": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Same Day Visa will be available only on 5 June 2020 from 00.01 AM onward",
+      "zh": "当天签证仅自2020年6月5日零点后可用",
+      "ru": "Услуга «Виза день в день» будет доступна 5 июня 2020 года с 00.01",
+      "es": "El visado para el mismo día sólo estará disponible el 5 de junio de 2020 a partir de las 00.01 AM",
+      "ae": "ستكون التأشيرة في نفس اليوم متاحة فقط في 5 يونيو 2020 بدءًا من الساعة 00.01 صباحًا فصاعدًا"
+    }
+  },
+  "200": {
+    "OK": {
+      "link": "",
+      "replaceChr": "",
+      "en": "OK",
+      "zh": "zh OK",
+      "ru": "OK",
+      "es": "OK",
+      "ae": "نعم"
+    },
+    "ADDED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Successfully Added",
+      "zh": "添加成功",
+      "ru": "Добавлен успешно",
+      "es": "Añadido con éxito",
+      "ae": "أضيف بنجاح"
+    },
+    "DELETED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Successfully deleted",
+      "zh": "删除成功",
+      "ru": "Удалён успешно",
+      "es": "Eliminado con éxito",
+      "ae": "تم الحذف بنجاح"
+    },
+    "UPDATE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Successfully updated",
+      "zh": "更新成功",
+      "ru": "Обновлён успешно",
+      "es": "Actualizado con éxito",
+      "ae": "تم التحديث بنجاح"
+    },
+    "LOGIN_SUCCESS": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Successfully login",
+      "zh": "zh Successfully login",
+      "ru": "Авторизация прошла успешно",
+      "es": "Inicio de sesión con éxito",
+      "ae": "تم تسجيل الدخول بنجاح"
+    },
+    "OTP_SUCCESS": {
+      "link": "",
+      "replaceChr": "",
+      "en": "OTP/Email will be shared on your registered Email ID if it exists in our records.",
+      "zh": "OTP / 電子郵件將在您註冊的電子郵件 ID 上共享。",
+      "ru": "OTP / электронная почта будут отправлены на ваш зарегистрированный адрес электронной почты.",
+      "es": "OTP / correo electrónico se compartirá en su ID de correo electrónico registrado.",
+      "fr": "OTP / email sera partagé sur votre identifiant e-mail enregistré.",
+      "pt": "OTP/e-mail será partilhado no seu ID de e-mail registado.",
+      "ae": "ستتم مشاركة OTP / البريد الإلكتروني على معرف البريد الإلكتروني المسجل الخاص بك."
+    },
+    "EMAIL_OTP_SUCCESS": {
+      "link": "",
+      "replaceChr": "",
+      "en": "OTP sent successfully on the email",
+      "zh": "zh OTP sent successfully on the email",
+      "ru": "Одноразовый пароль успешно отправлен на Вашу почту",
+      "es": "OTP enviado con éxito en el correo electrónico",
+      "ae": "تم إرسال OTP بنجاح على البريد الإلكتروني"
+    },
+    "LOGGED_OUT_SUCCESS": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Logged out successfully",
+      "zh": "退出成功",
+      "ru": "Выход произведён успешно",
+      "es": "Sesión cerrada con éxito",
+      "ae": "تم تسجيل الخروج بنجاح"
+    },
+    "REG_EMAIL_SUCCESS": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Registered successfully",
+      "zh": "注册成功",
+      "ru": "Регистрация прошла успешно",
+      "es": "Registrado con éxito",
+      "ae": "مسجل بنجاح"
+    },
+    "ACCOUNT_UNLOCKED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Account unlocked successfully",
+      "zh": "帐户已成功解锁",
+      "ru": "Учётная запись успешно разблокирована",
+      "es": "Cuenta desbloqueada con éxito",
+      "ae": "تم فتح الحساب بنجاح"
+    }
+  },
+  "201": {
+    "CREATED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Created",
+      "zh": "zh Created",
+      "ru": "Создан",
+      "es": "Creado",
+      "ae": "مخلوق"
+    }
+  },
+  "202": {
+    "ACCEPTED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Accepted",
+      "zh": "zh Accepted",
+      "ru": "Принят",
+      "es": "Aceptado",
+      "ae": ""
+    }
+  },
+  "203": {
+    "NON_AUTHORITATIVE_INFORMATION": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Non Authoritative Information",
+      "zh": "zh Non Authoritative Information",
+      "ru": "Недостоверная информация",
+      "es": "Información no autorizada",
+      "ae": ""
+    }
+  },
+  "204": {
+    "NO_CONTENT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "No Content",
+      "zh": "zh No Content",
+      "ru": "Нет содержимого",
+      "es": "Sin contenido",
+      "ae": ""
+    }
+  },
+  "205": {
+    "RESET_CONTENT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Reset Content",
+      "zh": "zh Reset Content",
+      "ru": "Сброс содержимого",
+      "es": "Restablecer contenido",
+      "ae": ""
+    }
+  },
+  "206": {
+    "PARTIAL_CONTENT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Partial Content",
+      "zh": "zh Partial Content",
+      "ru": "Частичное содержимое",
+      "es": "Contenido parcial",
+      "ae": ""
+    }
+  },
+  "207": {
+    "MULTI_STATUS": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Multi-Status",
+      "zh": "zh Multi-Status",
+      "ru": "Мульти-статус",
+      "es": "Multi-Status",
+      "ae": ""
+    }
+  },
+  "300": {
+    "MULTIPLE_CHOICES": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Multiple Choices",
+      "zh": "zh Multiple Choices",
+      "ru": "Множественный выбор",
+      "es": "Opciones múltiples",
+      "ae": ""
+    }
+  },
+  "301": {
+    "MOVED_PERMANENTLY": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Moved Permanently",
+      "zh": "zh Moved Permanently",
+      "ru": "Перемещён постоянно",
+      "es": "Movido permanentemente",
+      "ae": ""
+    }
+  },
+  "302": {
+    "MOVED_TEMPORARILY": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Moved Temporarily",
+      "zh": "zh Moved Temporarily",
+      "ru": "Перемещён временно",
+      "es": "Movido temporalmente",
+      "ae": ""
+    }
+  },
+  "303": {
+    "SEE_OTHER": {
+      "link": "",
+      "replaceChr": "",
+      "en": "See Other",
+      "zh": "zh See Other",
+      "ru": "Смотреть другое",
+      "es": "Ver otros",
+      "ae": ""
+    }
+  },
+  "304": {
+    "NOT_MODIFIED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Not Modified",
+      "zh": "zh Not Modified",
+      "ru": "Не изменён",
+      "es": "No modificado",
+      "ae": ""
+    }
+  },
+  "305": {
+    "USE_PROXY": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Use Proxy",
+      "zh": "zh Use Proxy",
+      "ru": "Использовать прокси",
+      "es": "Usar un proxy",
+      "ae": ""
+    }
+  },
+  "307": {
+    "TEMPORARY_REDIRECT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Temporary Redirect",
+      "zh": "zh Temporary Redirect",
+      "ru": "Временно пренаправлен",
+      "es": "Redirección temporal",
+      "ae": ""
+    }
+  },
+  "308": {
+    "PERMANENT_REDIRECT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Permanent Redirect",
+      "zh": "zh Permanent Redirect",
+      "ru": "Постоянно перенаправлен",
+      "es": "Redirección permanente",
+      "ae": ""
+    }
+  },
+  "400": {
+    "BAD_REQUEST": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Bad request",
+      "zh": "错误的请求",
+      "ru": "Неверный запрос",
+      "es": "Solicitud incorrecta",
+      "ae": "اقتراح غير جيد"
+    },
+    "INVALID_DOCUMENT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Please upload a valid document",
+      "zh": "请上传有效文件",
+      "ru": "Пожалуйста, загрузите корректный документ",
+      "es": "Por favor, suba un documento válido",
+      "ae": "يرجى تحميل وثيقة صالحة"
+    },
+    "INVALID_DOCUMENT_NAME": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Please provide valid file name",
+      "zh": "请上传有效文件",
+      "ru": "Пожалуйста, загрузите корректный документ",
+      "es": "Por favor, suba un documento válido",
+      "ae": "الرجاء تقديم اسم ملف صالح"
+    },
+    "INVALID_ENDORSEMENT_CODE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Your code is not valid, you may not proceed with the application",
+      "zh": "请上传有效文件",
+      "ru": "Пожалуйста, загрузите корректный документ",
+      "es": "Por favor, suba un documento válido",
+      "ae": ""
+    },
+    "INVALID_DOCUMENT_COUNT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Invalid Document Count. Please upload less than 10 documents.",
+      "zh": "请上传有效文件",
+      "ru": "Пожалуйста, загрузите корректный документ",
+      "es": "Por favor, suba un documento válido",
+      "ae": "عدد المستندات غير صالح. يرجى تحميل أقل من 10 وثائق."
+    }
+  },
+  "401": {
+    "UNAUTHORIZED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Unauthorized",
+      "zh": "未授权",
+      "ru": "Не авторизован",
+      "es": "No autorizado",
+      "ae": "غير مصرح"
+    },
+    "TOKEN_IS_REVOKED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "You are already logged in into the application",
+      "zh": "您已经登录到应用程序",
+      "ru": "Вы уже зашли в Ваше заявление",
+      "es": "Ya has iniciado sesión en la aplicación",
+      "ae": "لقد قمت بالفعل بتسجيل الدخول إلى التطبيق"
+    },
+    "JWT_IS_REVOKED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "JWT token is revoked",
+      "zh": "JWT令牌已取消",
+      "ru": "JWT токен аннулирован",
+      "es": "El token JWT está revocado",
+      "ae": ""
+    },
+    "INVALID_JWT_ISSUER": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Invalid JWT Issuer",
+      "zh": "zh Invalid JWT Issuer",
+      "ru": "Неверный JWT эмитент",
+      "es": "Emisor JWT inválido",
+      "ae": ""
+    },
+    "INVALID_USER": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Invalid User",
+      "zh": "无效用户",
+      "ru": "Неверный пользователь",
+      "es": "Usuario inválido",
+      "ae": "مستخدم غير صالح"
+    },
+    "CANNOT_FIND_TOKEN": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Cannot find token",
+      "zh": "无法找到令牌",
+      "ru": "Не удаётся найти токен",
+      "es": "No se puede encontrar el token",
+      "ae": "لا يمكن العثور على الرمز المميز"
+    },
+    "INVALID_USER_LIFT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Please enter credentials used for appointment booking",
+      "zh": "",
+      "ru": "Пожалуйста, введите данные по совершённой записи",
+      "es": "Por favor, introduzca las credenciales utilizadas para la reserva de la cita",
+      "ae": ""
+    }
+  },
+  "402": {
+    "PAYMENT_REQUIRED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Payment Required",
+      "zh": "zh Payment Required",
+      "ru": "Требуется оплата",
+      "es": "Pago requerido",
+      "ae": "الدفع مطلوب"
+    }
+  },
+  "403": {
+    "FORBIDDEN": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Forbidden",
+      "zh": "zh Forbidden",
+      "ru": "Запрещён",
+      "es": "Prohibido",
+      "ae": "مُحرَّم"
+    },
+    "INVALID_LOGIN_CREDS": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Invalid Login Credentials!",
+      "zh": "OTP已通过您注册的电子邮件ID发送",
+      "ru": "Одноразовый пароль был отправлен на Вашу электронную почту",
+      "es": "La OTP ha sido enviada a su correo electrónico registrado",
+      "ae": "اعتماد تسجيل الدخول غير صالح!"
+    },
+    "USER_EXIST": {
+      "link": "login",
+      "replaceChr": "",
+      "en": "Please try with alternate email",
+      "zh": "OTP 电子邮件已被发送到您提供的电子邮件地址 2 次。如果您的收件箱中没有收到，请检查您的垃圾邮件文件夹。如果还没有收到，请60分钟后再试",
+      "ru": "Письма OTP были отправлены на указанный вами адрес электронной почты 2 раза. Пожалуйста, проверьте папку со спамом, если вы не получили его в свой почтовый ящик. Если вы все еще не получили его, попробуйте через 60 минут.",
+      "pr": "Os e-mails OTP foram acionados para o endereço de e-mail fornecido 2 vezes. Por favor, verifique sua pasta de spam se você não o recebeu em sua caixa de entrada. Se ainda não o recebeu, tente após 60 minutos.",
+      "fr": "Les e-mails OTP ont été déclenchés à votre adresse e-mail fournie 2 fois. Veuillez vérifier votre dossier spam si vous ne l'avez pas reçu dans votre boîte de réception. Si vous ne l'avez toujours pas reçu, veuillez essayer après 60 minutes.",
+      "es": "Los correos electrónicos de OTP se han enviado a su dirección de correo electrónico proporcionada 2 veces. Por favor revise su carpeta de correo no deseado si no lo ha recibido en su bandeja de entrada. Si aún no lo ha recibido, intente después de 60 minutos.",
+      "ae": "يرجى المحاولة باستخدام البريد الإلكتروني البديل"
+    },
+    "EMAIL_ALREADY_EXIST": {
+      "link": "signup",
+      "replaceChr": "",
+      "en": "Email already exist."
+     },
+    "USER_NOT_REGISTERED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "OTP/Email will be shared on your registered Email ID if it exists in our records.",
+      "zh": "找不到要发送OTP的注册电子邮件地址，请先注册。",
+      "ru": "Не удалось найти зарегистрированный адрес электронной почты для отправки OTP, сначала зарегистрируйтесь.",
+      "es": "No se ha podido encontrar la dirección de correo electrónico registrada para enviar la OTP, por favor regístrese primero",
+      "ae": "لم أتمكن من العثور على عنوان البريد الإلكتروني المسجل لإرسال كلمة المرور لمرة واحدة (OTP)، يرجى التسجيل أولاً."
+    },
+    "APPLICATION_EXIST": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Application with the provided URN is already under progress. Please complete the same",
+      "zh": "",
+      "ru": "Заявление с данный регистрационным номером уже находится в процессе обработки. Пожалуйста, завершите Ваше заявление",
+      "es": "La solicitud con el URN proporcionado ya está en curso. Por favor, complete la misma"
+    },
+    "APPLICATION_PROCESSED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Application with the provided URN is already processed.",
+      "zh": "",
+      "ru": "Заявление с данным регистрационным номером уже обработано.",
+      "es": "La solicitud con el URN proporcionado ya está procesada"
+    }
+  },
+  "404": {
+    "NOT_FOUND": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Not Found",
+      "zh": "zh Not Found",
+      "ru": "На найден",
+      "es": "No encontrado"
+    },
+    "DATA_NOT_FOUND": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Data not Found",
+      "zh": "zh data not Found",
+      "ru": "Данные не найдены",
+      "es": "Datos no encontrados"
+    },
+    "INVALID_URN_LIFT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Please enter a valid URN to continue with the application",
+      "zh": "",
+      "ru": "Пожалуйста, введите верный регистрационный номер, чтобы открыть Ваше заявление",
+      "es": "Por favor, introduzca un URN válido para continuar con la solicitud"
+    },
+    "DATA_NOT_FOUND_LIFT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Not applicable as VAS was not bought for the applicant",
+      "zh": "",
+      "ru": "Не применимо, так как дополнительная услуга не была добавлена для заявителя",
+      "es": "No se aplica, ya que no se compró el SVA para el solicitante"
+    },
+    "LIFT_API_DATA_NOT_FOUND": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Appointment slots not available",
+      "zh": "",
+      "ru": "",
+      "es": ""
+    },
+    "PRE_PAYMENT_DATA_NOT_FOUND": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Pre Payment data not found",
+      "zh": "zh Pre Payment data not found",
+      "ru": "Данные по предоплате не найдены",
+      "es": "Datos de prepago no encontrados"
+    },
+    "RECEIPT_DATA_NOT_FOUND": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Receipt data not found",
+      "zh": "zh Receipt data not found",
+      "ru": "Данные платёжной квитанции не найдены",
+      "es": "Datos de recepción no encontrados"
+    },
+    "POST_PAYMENT_DATA_NOT_FOUND": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Post Payment data not found",
+      "zh": "zh Post Payment data not found",
+      "ru": "Данные по оплате не найдены",
+      "es": "No se han encontrado los datos del pago por correo"
+    },
+    "SUBMIT_PAYMENT_DATA_NOT_FOUND": {
+      "link": "",
+      "replaceChr": "",
+      "en": "submit payment data not found",
+      "zh": "zh submit payment data not found",
+      "ru": "Данные по отправлению платежа не найдены",
+      "es": "Enviar datos de pago no encontrados"
+    },
+    "TRACK_APPLICATION_DATA_NOT_FOUND": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Track Application data not found",
+      "zh": "找不到追踪应用程式资料",
+      "ru": "Данные по отслеживанию статуса заявления не найдены",
+      "es": "No se han encontrado los datos de la solicitud de pista"
+    },
+    "NO_VISA_ISSUED_WITH_THIS_NUMBER": {
+      "link": "",
+      "replaceChr": "",
+      "en": "No Visa Issued With This Number",
+      "es": "No hay visa emitida con este número",
+      "pt": "Nenhum visto emitido com este número",
+      "fr": "Aucun visa délivré avec ce numéro"
+    }
+  },
+  "405": {
+    "METHOD_NOT_ALLOWED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Method Not Allowed",
+      "zh": "zh Method Not Allowed",
+      "ru": "Способ не разрешён",
+      "es": "Método no permitido"
+    }
+  },
+  "406": {
+    "NOT_ACCEPTABLE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Not Acceptable",
+      "zh": "zh Not Acceptable",
+      "ru": "Не допустимо",
+      "es": "No aceptable"
+    }
+  },
+  "407": {
+    "PROXY_AUTHENTICATION_REQUIRED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Proxy Authentication Required",
+      "zh": "zh Proxy Authentication Required",
+      "ru": "Требуется аутентификация прокси",
+      "es": "Se requiere autenticación de proxy"
+    }
+  },
+  "408": {
+    "REQUEST_TIMEOUT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Request Timeout",
+      "zh": "zh Request Timeout",
+      "ru": "Тайм-аут запроса",
+      "es": "Pide tiempo fuera"
+    }
+  },
+  "409": {
+    "CONFLICT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Conflict",
+      "zh": "zh Conflict",
+      "ru": "Конфликт",
+      "es": "conflicto"
+    },
+    "ALREADY_PAID": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Already Paid",
+      "zh": "zh Already Paid",
+      "ru": "Уже оплачено",
+      "es": "Ya pagado"
+    }
+  },
+  "410": {
+    "GONE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Gone",
+      "zh": "zh Gone",
+      "ru": "Отправлен",
+      "es": "Gone"
+    }
+  },
+  "411": {
+    "LENGTH_REQUIRED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Length Required",
+      "zh": "zh Length Required",
+      "ru": "Требуемая длина",
+      "es": "Longitud requerida"
+    }
+  },
+  "412": {
+    "PRECONDITION_FAILED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Precondition Failed",
+      "zh": "zh Precondition Failed",
+      "ru": "Предварительное условие не выполнено",
+      "es": "Precondición fallida"
+    }
+  },
+  "413": {
+    "REQUEST_TOO_LONG": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Request Entity Too Large",
+      "zh": "zh Request Entity Too Large",
+      "ru": "Запрос слишком длинный",
+      "es": "Solicitud de entidad demasiado grande"
+    }
+  },
+  "414": {
+    "REQUEST_URI_TOO_LONG": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Request-URI Too Long",
+      "zh": "zh Request-URI Too Long",
+      "ru": "Запрашиваемая ссылка слишком длинная",
+      "es": "Solicitud-URI demasiado largo"
+    }
+  },
+  "415": {
+    "UNSUPPORTED_MEDIA_TYPE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Unsupported Media Type",
+      "zh": "zh Unsupported Media Type",
+      "ru": "Неподдерживаемый формат файла",
+      "es": "Tipo de medio no soportado"
+    }
+  },
+  "416": {
+    "REQUESTED_RANGE_NOT_SATISFIABLE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Requested Range Not Satisfiable",
+      "zh": "zh Requested Range Not Satisfiable",
+      "ru": "Запрошенный диапазон неудовлетворительный",
+      "es": "Rango solicitado no satisface"
+    }
+  },
+  "417": {
+    "EXPECTATION_FAILED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Expectation Failed",
+      "zh": "zh Expectation Failed",
+      "ru": "Ожидание прервано",
+      "es": "Expectativa fallida"
+    }
+  },
+  "418": {
+    "IM_A_TEAPOT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "I'm a teapot",
+      "zh": "zh I'm a teapot",
+      "ru": "Я – «чайник»",
+      "es": "Soy una tetera"
+    }
+  },
+  "419": {
+    "INSUFFICIENT_SPACE_ON_RESOURCE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Insufficient Space on Resource",
+      "zh": "zh Insufficient Space on Resource",
+      "ru": "Недостаточно места",
+      "es": "Espacio insuficiente en el recurso"
+    }
+  },
+  "420": {
+    "METHOD_FAILURE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Method Failure",
+      "zh": "zh Method Failure",
+      "ru": "Не удалось применить способ",
+      "es": "Fallo del método"
+    }
+  },
+  "422": {
+    "UNPROCESSABLE_ENTITY": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Unprocessable Entity",
+      "zh": "zh Unprocessable Entity",
+      "ru": "Невозможно обработать объект",
+      "es": "Entidad no procesable"
+    }
+  },
+  "423": {
+    "LOCKED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Account locked. Please try again after sometime",
+      "zh": "zh Account locked. Please try again after sometime",
+      "ru": "Учётная запись заблокирована. Пожалуйста, попробуйте войти позже",
+      "es": "Cuenta bloqueada. Por favor, inténtelo de nuevo después de un tiempo",
+      "ae": ""
+    },
+    "LOCKED_EMAIL": {
+      "en": "Account has been locked. An email has been sent to your registered Email Id",
+      "zh": "zh Account has been locked. An email has been sent to your registered Email Id",
+      "ru": "Учёная запись заблокирована. На Вашу электронную почту было отправлено письмо",
+      "es": "La cuenta ha sido bloqueada. Se ha enviado un correo electrónico a su Id. de correo electrónico registrado",
+      "ae": ""
+    }
+  },
+  "424": {
+    "FAILED_DEPENDENCY": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Failed Dependency",
+      "zh": "zh Failed Dependency",
+      "ru": "Зависимость не поставлена",
+      "es": "Dependencia fallida"
+    },
+    "LOGGED_OUT_FAILED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Logged out failed",
+      "zh": "zh Logged out failed",
+      "ru": "Выход не выполнен",
+      "es": "No se pudo cerrar la sesión"
+    },
+    "UPDATE_FAILED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Failed to update",
+      "zh": "zh Failed to update",
+      "ru": "Обновление не выполнено",
+      "es": "Fallo de actualización"
+    },
+    "OPERATION_FAILED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Failed to execute operation",
+      "zh": "zh Failed to execute operation",
+      "ru": "Не удалось выполнить действие",
+      "es": "Fallo en la ejecución de la operación"
+    },
+    "PAYMENT_FAILED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Payment Failed",
+      "zh": "zh Payment Failed",
+      "ru": "Не удалось произвести оплату",
+      "es": "Pago fallido"
+    },
+    "ASAN_VALIDATION_FAILED_COMMON": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Unfortunately, this application cannot be processed. Provided details does not meet the required criteria to proceed or the provided details matches with the blacklisted profile.",
+      "zh": "",
+      "ru": "",
+      "es": ""
+    },
+    "ASAN_OPERATION_FAILED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "We are facing issues while connecting to Ministry System. Please try again after sometime",
+      "zh": "",
+      "ru": "",
+      "es": ""
+    },
+    "NOT_ALLOWED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Maximum limit exceeded, Please try after sometime",
+      "zh": "",
+      "ru": "",
+      "es": "Límite máximo excedido, por favor inténtalo después de algún tiempo",
+      "pt": "Limite máximo excedido, por favor, tente mais tarde",
+      "fr": "Limite maximale dépassée, veuillez réessayer après un certain temps"
+    }
+  },
+  "428": {
+    "PRECONDITION_REQUIRED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Precondition Required",
+      "zh": "zh Precondition Required",
+      "ru": "Необходимое условие",
+      "es": "Precondición requerida"
+    }
+  },
+  "429": {
+    "TOO_MANY_REQUESTS": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Too Many Requests",
+      "zh": "zh Too Many Requests",
+      "ru": "Слишком много запросов",
+      "es": "Demasiadas solicitudes"
+    },
+    "TOO_MANY_REQUESTS_EMAIL": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Too many requests.Try after sometime",
+      "zh": "请求太多。请稍后再试",
+      "ru": "Слишком много запросов. Попробуйте позже",
+      "es": "Demasiadas solicitudes. Inténtelo después de algún tiempo"
+    }
+  },
+  "431": {
+    "REQUEST_HEADER_FIELDS_TOO_LARGE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Request Header Fields Too Large",
+      "zh": "zh Request Header Fields Too Large",
+      "ru": "Слишком большие поля заголовка",
+      "es": "Campos de encabezado de solicitud demasiado grandes"
+    }
+  },
+  "440": {
+    "SESSION_EXPIRED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Session Expired",
+      "zh": "会话已过期",
+      "ru": "Время сессии истекло",
+      "es": "Sesión expirada"
+    },
+    "LINK_EXPIRED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "The link has expired",
+      "zh": "链接已过期",
+      "ru": "Время действия ссылки истекло",
+      "es": "El enlace ha caducado"
+    },
+    "DECLINED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Payment has been declined",
+      "zh": "付款已被拒绝",
+      "ru": "Оплата была отклонена",
+      "es": "El pago ha sido rechazado"
+    },
+    "ACTIVATION_LINK_EXPIRED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Activation link expired",
+      "zh": "激活链接已过期",
+      "ru": "Срок действия ссылки активации истёк",
+      "es": "Enlace de activación caducado"
+    },
+    "ACTIVE_ACCOUNT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Account is active. Kindly send OTP",
+      "zh": "该帐户已被激活。请发送OTP",
+      "ru": "Учётная запись активна. Пожалуйста, отправьте одноразовый пароль",
+      "es": "La cuenta está activa. Por favor, envíe la OTP"
+    }
+  },
+  "500": {
+    "INTERNAL_SERVER_ERROR": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Server Error",
+      "zh": "zh Server Error",
+      "ru": "Ошибка сервера",
+      "es": "Error del servidor"
+    }
+  },
+  "501": {
+    "NOT_IMPLEMENTED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Not Implemented",
+      "zh": "zh Not Implemented",
+      "ru": "Невозможно выполнить",
+      "es": "No implementado"
+    }
+  },
+  "502": {
+    "BAD_GATEWAY": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Bad Gateway",
+      "zh": "zh Bad Gateway",
+      "ru": "Неверный шлюз",
+      "es": "Puerta de enlace incorrecta"
+    }
+  },
+  "503": {
+    "SERVICE_UNAVAILABLE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Service Unavailable",
+      "zh": "zh Service Unavailable",
+      "ru": "Услуга недоступна",
+      "es": "Servicio no disponible"
+    },
+    "ENDORSEMENT_SERVICE_UNAVAILABLE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Unique Code Validation Service Unavailable",
+      "zh": "zh Service Unavailable",
+      "ru": "Услуга недоступна",
+      "es": "Servicio no disponible"
+    }
+  },
+  "504": {
+    "GATEWAY_TIMEOUT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Gateway Timeout",
+      "zh": "zh Gateway Timeout",
+      "ru": "Тайм-аут шлюза",
+      "es": "Tiempo de espera de puerta de enlace"
+    }
+  },
+  "505": {
+    "HTTP_VERSION_NOT_SUPPORTED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "HTTP Version Not Supported",
+      "zh": "zh HTTP Version Not Supported",
+      "ru": "HTTP версия не поддерживается",
+      "es": "Versión HTTP no soportada"
+    }
+  },
+  "507": {
+    "INSUFFICIENT_STORAGE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Insufficient Storage",
+      "zh": "zh Insufficient Storage",
+      "ru": "Недостаточно места",
+      "es": "Almacenamiento insuficiente"
+    }
+  },
+  "511": {
+    "NETWORK_AUTHENTICATION_REQUIRED": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Network Authentication Required",
+      "zh": "zh Network Authentication Required",
+      "ru": "Требуется подключение к интернету",
+      "es": "Se requiere autenticación de red"
+    }
+  },
+  "531": {
+    "DATABASE_UNAVAILABLE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Database not found",
+      "zh": " zh Database not found",
+      "ru": "База данных не найдена",
+      "es": "Base de datos no encontrada"
+    }
+  },
+  "532": {
+    "TABLE_UNAVAILABLE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Table not found",
+      "zh": "zh Table not found",
+      "ru": "Таблица не найдена",
+      "es": "Tabla no encontrada"
+    }
+  },
+  "533": {
+    "COLUMN_UNAVAILABLE": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Column not found",
+      "zh": "zn Column not found",
+      "ru": "Колонка не найдена",
+      "es": "Columna no encontrada"
+    }
+  },
+  "534": {
+    "INVALID_COLUMN": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Invalid column",
+      "zh": "zn Invalid column",
+      "ru": "Неверная колонка",
+      "es": "Columna inválida"
+    }
+  },
+  "535": {
+    "UNFORMATTED_DATA": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Data is not formatted",
+      "zh": "Data is not formatted",
+      "ru": "Невозможно отформатировать данные",
+      "es": "Los datos no están formateados"
+    }
+  },
+  "536": {
+    "REQUIRED_MORE_ARGUMENT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Required more arguments then specified",
+      "zh": "Required more arguments then specified",
+      "ru": "Требуется больше параметров, чем указано",
+      "es": "Se requieren más argumentos de los especificados"
+    }
+  },
+  "537": {
+    "TO_MANY_ARGUMENT": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Provided more arguments then specified",
+      "zh": "Provided more arguments then specified",
+      "ru": "Предоставлено больше параметров, чем указано",
+      "es": "Proporcionó más argumentos de los especificados"
+    }
+  },
+  "538": {
+    "AMBIGUOUS_COLUMN": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Ambiguous column",
+      "zh": "Ambiguous column",
+      "ru": "Неоднозначная колонка",
+      "es": "Columna ambigua"
+    }
+  },
+  "539": {
+    "UNBOUND_ABLE_MULTI_PART_IDENTIFIER": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Unbound able multi-part identifier",
+      "zh": "Unbound able multi-part identifier",
+      "ru": "Неограниченный многосоставный идентификатор",
+      "es": "Identificador multiparte no consolidado"
+    }
+  },
+  "581": {
+    "TYPE_ERROR": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Type error",
+      "zh": "zh Type error",
+      "ru": "Ошибка типа",
+      "es": "Error de tipo"
+    }
+  },
+  "582": {
+    "RANGE_ERROR": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Range error",
+      "zh": "zh Range error",
+      "ru": "Ошибка диапазона",
+      "es": "Error de rango"
+    }
+  },
+  "583": {
+    "REF_ERROR": {
+      "link": "",
+      "replaceChr": "",
+      "en": "Reference Error",
+      "zh": "zh Reference Error",
+      "ru": "Ошибка ссылки",
+      "es": "Error de referencia"
+    }
+  }
+}

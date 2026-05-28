@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Schengen Visa Application Form</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @font-face {
+      font-family: customFont;
+      src: url(assets/fonts/times-new-roman.ttf)
+    }
+
+    @page {
+        size: 8in 11.50in;
+        margin: 15mm 10mm;
+    }
+
+    @page: first {
+        margin: 0cm;
+    }
+
+    @page: last {
+        margin: 5cm;
+    }
+
+    @page: left {
+        margin: 2cm 1.5cm 2cm 2cm;
+    }
+
+    @page: right {
+        margin: 2cm 2cm 2cm 1.5cm;
+    }
+
+    html {
+      zoom: 0.0;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #ccc;
+      margin: 0.5%;
+      color: #031b30;
+      font-size: 12px;
+      font-family: customFont;
+      line-height: 12px;
+    }
+
+    .A4 {
+      position: relative;
+      margin: 0 auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      min-height: 99vh;
+      max-width: 750px;
+      background-color: #ffffff;
+    }
+
+    .fw-bold {
+      font-weight: bold !important;
+    }
+
+    .text-left {
+      text-align: left !important;
+    }
+
+    .text-center {
+      text-align: center !important;
+    }
+
+    .text-right {
+      text-align: right !important;
+    }
+
+    .p-0 {
+      padding: 0 !important;
+    }
+
+    .mb-5 {
+      margin-bottom: 5px !important;
+    }
+
+    .mb-10 {
+      margin-bottom: 10px !important;
+    }
+
+    .mb-15 {
+      margin-bottom: 15px !important;
+    }
+
+    .mb-20 {
+      margin-bottom: 20px !important;
+    }
+
+    table {
+      width: 100%;
+      max-width: 100%;
+      border: 0;
+      border-collapse: collapse;
+    }
+
+    table tbody tr>td {
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td {
+      border: 1px solid #000000;
+      padding: 8px;
+      vertical-align: top;
+    }
+
+    .table-bordered>tbody tr>td>table {
+      margin: -1px -1px -1px -1px;
+      width: calc(100% + 2px);
+      max-width: calc(100% + 2px);
+    }
+
+    .col-w {
+      width: 120px;
+    }
+
+    .num-padding {
+      position: relative;
+      padding-left: 18px !important;
+    }
+
+    .num-padding.num-padding-2 {
+      padding-left: 25px !important;
+    }
+
+    .num-padding.num-padding-3 {
+      padding-left: 30px !important;
+    }
+
+    .num-padding .numbers {
+      position: absolute;
+      left: 6px
+    }
+
+    .list-square {
+      list-style-type: none;
+      padding-left: 16px;
+      margin-top: 0;
+    }
+
+    .list-square li {
+      position: relative;
+    }
+
+    .list-square li:first-child {
+      margin-top: 0;
+    }
+
+    .list-square li::before {
+      content: '';
+      position: absolute;
+      left: -16px;
+      top: 1px;
+      width: 12px;
+      height: 12px;
+      border: 1px solid #000000;
+    }
+
+    .list-square li.active::after {
+      content: '\2713';
+      position: absolute;
+      left: -15px;
+      top: 0px;
+      font-weight: bold;
+    }
+
+    .list-square li {
+      margin: 5px 0;
+    }
+
+    .list-square.list-square-inline li {
+      display: inline-block;
+      margin: 0 25px 5px 0;
+    }
+
+    .brd-bottom-none {
+      border-bottom: none !important;
+    }
+
+    .brd-bottom-1 {
+      border-bottom: 1px solid #000000 !important;
+    }
+
+    .brd-dotted {
+      border-bottom: 1px dotted #000000;
+    }
+
+    .vh-100 {
+      height: 100vh;
+    }
+
+    .bottom-line {
+      margin-top: auto;
+      padding-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="A4">
+    <table>
+      <tr>
+        <td>
+          <table>
+            <tr>
+              <td width="120">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABYCAMAAAAgPf4UAAAAYFBMVEUAAJz/zgAeGIgOC5K9mSUuJn3etBL4yAQ+M3TwwghOP2qOc0KujS5aSmHPpxwWEo01K3l+ZkzGoSCegDnnuw1GOW4mH4NfTGBuWlZ2YFGlhjTVrRe2kyqWeT5mU1qGbEcreo6+AAADM0lEQVRo3u3a2Y6jMBAF0Hu92+xbFrL0///lOKGTmUgzakGAyQPnxSCMVIiiChmw2Ww2m83PMokPJHyJD5QwwecpW9afcBe7Eg+hVyonba5UL/BQBqxPqi88lb3ljVUlnvoz1ne05mXXMzoWeOqMlViVEAI1qaUQxTNKRvs/JvRkuE9Yi2jUOSHZNEplGKRk07KRuCmSOMGTKk6osBqZeN55h2++dtDps3RVLQcZ1lTmjM4a33SGm8MziiJldNJYlTaMUvzTEFYusKo9fdOwDfgXR6YJ7QGr6tvulkAJ/uXLZhKZqbEGWeBOHEtE3b/DOnSI9BfWcKwwjThiOaKuMU2wAoupLAUmSblM8ksngPzeXpzGWM6wkVhC5vktzzCGTpUypK+VumjMTlw8I5vK0S2Ug6TAEpKhso/nGPkDFqHN1Da3502CRVxpOt1yfIUseppjyxyLSM4C2F3OGEufYq6X/UKlS+POYazuikh2DpvN3wi8S2J+Ii3wpuqK2SV0eJNJMbfSv12lA9uAGe2ccw2ZuwiTyHIndEpehNjp2cK6eA7MYWJY19oYS1pj8oDZuNoyeuN9SfQtI9uXmFFlGe3whpTRWWBONW1uecR0+sS2pdGYkaRPRMN3Stfe++xquMeMQqpvF5yXmCw9a0Cm/QKNRxaYLOBOC2w2f6Hl9Oxcjkz3mMblWM7RNpjmixqLOdFjktLwiCXoqtoHklmoKocxhHMusVTBuVJibs7w20FiDKksBz6eOTtZeUa1w1id4oKr4dpMXeAIjNqARRzI2k/6lpnQGrLBIpTNZGFMwFi7vK1w8S2WsEs6ACKpMFZWl7c7qQSWIF8G/PhY7fYYiAI3UmJ53emnRlQZrO/8UwqLnCXWJj3NTy/vPGBNZapUTlIp1Wg8ZcXvzXjIkyYOXxJrkanlXS7xJBjwFHIOqgIr6jyjw2u1bV5aFSMT8Jb3V9q1eV2yT74bzqp6tsmJ9bNY8MF3j8rOU2qZYE2iVjsU/anDYFc9fmZxGASb7HDNDdYUMjkMeMjM688s+/shUQn8V3t/Dwsf5mxNltp6h8/ia4ciYcBHERluwoeFtdlsNiv6BRocH36mHi13AAAAAElFTkSuQmCC" width="110" alt="schengen-flag">
+              </td>
+              <td class="text-center">
+                <div class="fw-bold mb-10" style="font-size: 13px;">Harmonised application form</div>
+                <div class="fw-bold mb-10" style="font-size: 16px;">Application for Schengen Visa</div>
+                <div style="margin-bottom: 30px;">This application form is free</div>
+              </td>
+              <td rowspan="2" class="text-center" width="120" style="border: 1px solid #000; vertical-align: middle;">
+                <div><img src={{photoBuffer}} width="110" height="110" alt="photo"></div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                Family members of EU, EEA or CH citizens shall not fill in fields no.21, 22, 30, 31 and 32 (marked with*). 
+                Fields 1-3 shall be filled in in accordance with the data in the travel document.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style="padding-top: 10px;">
+          <table class="table-bordered">
+            <tr>
+              <td class="p-0">
+                <table>
+                  <tr>
+                    <td class="num-padding">
+                      <span class="numbers">1.</span>Surname (Family name): <span>{{ surName }}</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="num-padding">
+                      <span class="numbers">2.</span>Surname at birth (Former family name(s)): <span>{{ surNameAtBirth }}</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="num-padding brd-bottom-none">
+                      <span class="numbers">3.</span>First name(s) (Given name(s)): <span>{{ givenName }}</span>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+              <td rowspan="4" class="col-w">
+                <div class="mb-15">FOR OFFICIAL USE ONLY</div>
+                <div class="mb-15">Date of application:</div>
+                <div class="mb-15">Application number:</div>
+                <div class="mb-15">
+                  <span>Application lodged at:</span>
+                </div>
+                <ol class="list-square">
+                  <li>Embassy/ consulate</li>
+                  <li>Service provider</li>
+                  <li>Commercial intermediar</li>
+                  <li>
+                    Border (Name): 
+                    <div>....................</div>
+                  </li>
+                  <li>Other:</li>
+                </ol>
+                <div class="mb-15">File handled by:</div>
+                <div class="mb-5">Supporting documents:</div>
+                <ol class="list-square">
+                  <li>Travel document</li>
+                  <li>Means of subsistence</li>
+                  <li>Invitation</li>
+                  <li>TMI</li>
+                  <li>Means of transport</li>
+                  <li>Other:</li>
+                </ol>
+                <div class="mb-5">Visa decision:</div>
+                <ol class="list-square">
+                  <li>Refused</li>
+                  <li>Issued:</li>
+                  <li>A</li>
+                  <li>C</li>
+                  <li class="mb-15">LTV <br><br></li>
+                  <li>Valid:
+                    <div>From:</div>
+                    <div>Until:</div>
+                  </li>
+                </ol>
+                <div class="mb-5">Number of entries:</div>
+                <ol class="list-square list-square-inline">
+                  <li>1</li>
+                  <li>2</li>
+                  <li>Multiple</li>
+                </ol>
+                <div class="mb-15">Number of days:</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="p-0">
+                <table style="height: 480px;">
+                  <tr>
+                    <td class="num-padding" width="220">
+                      <span class="numbers">4.</span>Date of birth (day-month-year):
+                      <div>{{ dateOfBirth  }}</div>
+                    </td>
+                    <td class="num-padding">
+                      <div class="mb-15">
+                        <span class="numbers">5.</span>Place of birth: <span>{{ placeOfBirth }}</span>
+                      </div>
+                      <div>
+                        <span class="numbers">6.</span>Country of birth: <span>{{ birthCountry }}</span>
+                      </div>
+                    </td>
+                    <td class="num-padding">
+                      <div class="mb-15">
+                        <span class="numbers">7.</span>Current nationality: <span>{{ currentNationality }}</span>
+                      </div>
+                      <div class="mb-15">
+                        Nationality at birth, <br> if different: <span>{{ birthCountry }}</span>
+                      </div>
+                      <div>Other nationalities:</div> <span>{{ otherNationality }}</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="num-padding brd-bottom-none">
+                      <div class="mb-15">
+                        <span class="numbers">8.</span>Sex:
+                      </div>
+                      <ol class="list-square">
+                        {{#ifCond gender 'Male' }}<li class="active">Male</li>{{else}}<li>Male</li>{{/ifCond}}
+                        {{#ifCond gender 'Female' }}<li class="active">Female</li>{{else}}<li>Female</li>{{/ifCond}}
+                      </ol>
+                    </td>
+                    <td class="num-padding brd-bottom-none" colspan="2">
+                      <div class="mb-15">
+                        <span class="numbers">9.</span>Civil status:
+                      </div>
+                      <ol class="list-square list-square-inline">
+                        {{#ifCond civilStatus 'Single' }}<li class="active">Single</li>{{else}}<li>Single</li>{{/ifCond}}
+                        {{#ifCond civilStatus 'Married' }}<li class="active">Married</li>{{else}}<li>Married</li>{{/ifCond}}
+                        {{#ifCond civilStatus 'Registered Partnership' }}<li class="active">Registered Partnership</li>{{else}}<li>Registered Partnership</li>{{/ifCond}}
+                        {{#ifCond civilStatus 'Separated' }}<li class="active">Separated</li>{{else}}<li>Separated</li>{{/ifCond}}
+                        {{#ifCond civilStatus 'Divorced' }}<li class="active">Divorced</li>{{else}}<li>Divorced</li>{{/ifCond}}
+                        {{#ifCond civilStatus 'Widow(er)' }}<li class="active">Widow(er)</li>{{else}}<li>Widow(er)</li>{{/ifCond}}
+                        {{#includes civilStatus "%7B%22data%22%3A%5B%22Single%22%2C%22Married%22%2C%22Registered%20Partnership%22%2C%22Separated%22%2C%22Divorced%22%2C%22Widow%28er%29%22%5D%7D" }}<li>Other (please specify):</li>{{else}}<li class="active">Other (please specify): {{ otherCivilStatus }}</li>{{/includes}}
+                      </ol>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td class="num-padding num-padding-2">
+                <span class="numbers">10.</span>
+                Parental authority (in case of minors) /legal guardian (surname, first name, address, if different from
+                applicant’s,
+                telephone no., e-mail address, and nationality): <span>{{ guardianSurName }} {{ guardianFirstName }} {{ guardianAddress }}</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="p-0">
+                <table>
+                  <tbody>
+                    <tr>
+                      <td class="num-padding num-padding-2">
+                        <span class="numbers">11.</span>National identity number, where applicable: <span>{{ nationalIdentityNo }}</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="num-padding num-padding-2 brd-bottom-none">
+                        <div class="mb-15">
+                          <span class="numbers">12.</span>Type of travel document:
+                        </div>
+                        <ol class="list-square list-square-inline">
+                          {{#ifCond travelDocument 'Ordinary Passport' }}<li class="active">Ordinary passport</li>{{else}}<li>Ordinary passport</li>{{/ifCond}}
+                          {{#ifCond travelDocument 'Diplomatic Passport' }}<li class="active">Diplomatic passport</li>{{else}}<li>Diplomatic passport</li>{{/ifCond}}
+                          {{#ifCond travelDocument 'Service Passport' }}<li class="active">Service passport</li>{{else}}<li>Service passport</li>{{/ifCond}}
+                          {{#ifCond travelDocument 'Official Passport' }}<li class="active">Official passport</li>{{else}}<li>Official passport</li>{{/ifCond}}
+                          {{#ifCond travelDocument 'Special Passport' }}<li class="active">Special passport</li>{{else}}<li>Special passport</li>{{/ifCond}}
+                          {{#includes travelDocument "%7B%22data%22%3A%5B%22Ordinary%20Passport%22%2C%22Diplomatic%20Passport%22%2C%22Service%20Passport%22%2C%22Official%20Passport%22%2C%22Special%20Passport%22%5D%7D" }}<li>Other travel document (please specify):</li>{{else}}<li class="active">Other travel document (please specify): {{ otherTravelDocument }}</li>{{/includes}}
+                        </ol>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <div class="bottom-line">
+      <div class="brd-bottom-1" style="padding: 10px 0;">
+        <span style="margin-right: 50px;">1</span>No logo is required for Norway, Iceland, Liechtenstein and
+        Switzerland.
+      </div>
+      <div class="text-right">1</div>
+    </div>
+  </div>
+</body>
+</html>

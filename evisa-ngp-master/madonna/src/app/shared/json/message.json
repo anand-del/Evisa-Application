@@ -1,0 +1,560 @@
+{
+    "100": {
+        "EMAIL_EXIST": {
+            "en": "Continue",
+            "zh": "zh Continue"
+        }
+    },
+    "101": {
+        "SWITCHING_PROTOCOLS": {
+            "en": "Switching Protocols",
+            "zh": "zh Switching Protocols"
+        }
+    },
+    "102": {
+        "PROCESSING": {
+            "en": "Processing",
+            "zh": "zh Processing"
+        }
+    },
+    "220": {
+        "DATA_NOT_FOUND": {
+            "en": "Data not found",
+            "zh": "zh Data not found"
+        }
+    },
+    "200": {
+        "OK": {
+            "en": "OK",
+            "zh": "zh OK",
+            "es": "OK"
+        },
+        "UPDATE": {
+            "en": "Successfully updated",
+            "zh": "zh Successfully updated",
+            "es": "Successfully updated"
+        },
+        "UPLOAD": {
+            "en": "Document uploaded",
+            "zh": "zh Document uploaded",
+            "es": "Document uploaded"
+
+        },
+        "ADDED": {
+            "en": "Successfully added",
+            "zh": "zh Successfully added",
+            "es": "Successfully added"
+        },
+        "DELETED": {
+            "en": "Successfully deleted",
+            "zh": "zh Successfully deleted",
+            "es": "Successfully deleted"
+        },
+        "LOGIN_SUCCESS": {
+            "en": "Successfully login",
+            "zh": "zh Successfully login",
+            "es": "Successfully login"
+        },
+        "OTP_SUCCESS": {
+            "en": "OTP sent successfully",
+            "zh": "zh OTP sent successfully",
+            "es": "OTP sent successfully"
+        },
+        "EMAIL_OTP_SUCCESS": {
+            "en": "OTP sent successfully on the email",
+            "zh": "zh OTP sent successfully on the email",
+            "es": "OTP sent successfully on the email"
+        },
+        "RESET_LINK_SEND_PASSWORD_SUCCESS": {
+            "en": "Reset Password Link sent successfully on the email.",
+            "zh": "zh Reset Password Link sent successfully on the email.",
+            "es": "Reset Password Link sent successfully on the email."
+        },
+        "PASSWORD_RESET_SUCCESS": {
+            "en": "Password Reset successfully",
+            "zh": "zh Password Reset successfully",
+            "es": "Password Reset successfully"
+        },
+        "LOGGED_OUT_SUCCESS": {
+            "en": "Logged out successfully",
+            "zh": "zh Logged out successfully",
+            "es": "Logged out successfully"
+        },
+        "REG_EMAIL_SUCCESS": {
+            "en": "Registered successfully",
+            "zh": "zh Registered successfully",
+            "es": "Registered successfully"
+        }
+    },
+    "201": {
+        "CREATED": {
+            "en": "Created",
+            "zh": "zh Created"
+        }
+    },
+    "202": {
+        "ACCEPTED": {
+            "en": "Accepted",
+            "zh": "zh Accepted"
+        }
+    },
+    "203": {
+        "NON_AUTHORITATIVE_INFORMATION": {
+            "en": "Non Authoritative Information",
+            "zh": "zh Non Authoritative Information"
+        }
+    },
+    "204": {
+        "NO_CONTENT": {
+            "en": "No Content",
+            "zh": "zh No Content"
+        }
+    },
+    "205": {
+        "RESET_CONTENT": {
+            "en": "Reset Content",
+            "zh": "zh Reset Content"
+        }
+    },
+    "206": {
+        "PARTIAL_CONTENT": {
+            "en": "Partial Content",
+            "zh": "zh Partial Content"
+        }
+    },
+    "207": {
+        "MULTI_STATUS": {
+            "en": "Multi-Status",
+            "zh": "zh Multi-Status"
+        }
+    },
+    "300": {
+        "MULTIPLE_CHOICES": {
+            "en": "Multiple Choices",
+            "zh": "zh Multiple Choices"
+        }
+    },
+    "301": {
+        "MOVED_PERMANENTLY": {
+            "en": "Moved Permanently",
+            "zh": "zh Moved Permanently"
+        }
+    },
+    "302": {
+        "MOVED_TEMPORARILY": {
+            "en": "Moved Temporarily",
+            "zh": "zh Moved Temporarily"
+        }
+    },
+    "303": {
+        "SEE_OTHER": {
+            "en": "See Other",
+            "zh": "zh See Other"
+        }
+    },
+    "304": {
+        "NOT_MODIFIED": {
+            "en": "Not Modified",
+            "zh": "zh Not Modified"
+        }
+    },
+    "305": {
+        "USE_PROXY": {
+            "en": "Use Proxy",
+            "zh": "zh Use Proxy"
+        }
+    },
+    "307": {
+        "TEMPORARY_REDIRECT": {
+            "en": "Temporary Redirect",
+            "zh": "zh Temporary Redirect"
+        }
+    },
+    "308": {
+        "PERMANENT_REDIRECT": {
+            "en": "Permanent Redirect",
+            "zh": "zh Permanent Redirect"
+        }
+    },
+    "400": {
+        "BAD_REQUEST": {
+            "en": "Bad request",
+            "zh": "zh Bad request"
+        },
+        "INVALID_DOCUMENT":{
+            "en": "Please upload valid file",
+            "zh": "zh Please upload valid file"
+        },
+        "ALL_PARAMS_EMPTY": {
+            "en": "At least One Parameter is Mandatory",
+            "zh": "zh At least One Parameter is Mandatory"
+        }
+    },
+    "401": {
+        "UNAUTHORIZED": {
+            "en": "Unauthorized",
+            "zh": "zh Unauthorized"
+        },
+        "TOKEN_IS_REVOKED": {
+            "en": "Token is revoked",
+            "zh": "zh Token is revoked"
+        },
+        "JWT_IS_REVOKED": {
+            "en": "JWT token is revoked",
+            "zh": "zh JWT token is revoked"
+        },
+        "INVALID_JWT_ISSUER": {
+            "en": "Invalid JWT Issuer",
+            "zh": "zh Invalid JWT Issuer"
+        },
+        "INVALID_USER": {
+            "en": "Invalid User",
+            "zh": "zh Invalid User"
+        },
+        "CANNOT_FIND_TOKEN": {
+            "en": "Cannot find token",
+            "zh": "zh Cannot find token"
+        }
+    },
+    "402": {
+        "PAYMENT_REQUIRED": {
+            "en": "Payment Required",
+            "zh": "zh Payment Required"
+        }
+    },
+    "403": {
+        "FORBIDDEN": {
+            "en": "Forbidden",
+            "zh": "zh Forbidden"
+        },
+        "INVALID_LOGIN_CREDS": {
+            "en": "Invalid Login Credentials",
+            "zh": "zh Invalid Login Credentials"
+        },
+        "USER_EXIST": {
+            "en": "User Already Exist",
+            "zh": "zh User Already Exist"
+        },
+        "NEW_PASSWORD_MUST_BE_DIFFERENT": {
+            "en": "New password cannot be same as old password",
+            "zh": "zh New password cannot be same as old password"
+        },
+        "LINK_EXPIRED": {
+            "en": "Link expired",
+            "zh": "zh Link expired"
+        },
+        "INCORRECT_CURRENT_PASSWORD": {
+            "en": "Incorrect current password",
+            "zh": "zh Incorrect current password"
+        }
+    },
+    "404": {
+        "NOT_FOUND": {
+            "en": "Not Found",
+            "zh": "zh Not Found"
+        },
+        "DATA_NOT_FOUND": {
+            "en": "Data not found",
+            "zh": "zh Data not found"
+        },
+        "PRE_PAYMENT_DATA_NOT_FOUND": {
+            "en": "Pre Payment data not found",
+            "zh": "zh Pre Payment data not found"
+        },
+        "RECEIPT_DATA_NOT_FOUND": {
+            "en": "Receipt data not found",
+            "zh": "zh Receipt data not found"
+        },
+        "POST_PAYMENT_DATA_NOT_FOUND": {
+            "en": "Post Payment data not found",
+            "zh": "zh Post Payment data not found"
+        },
+        "SUBMIT_PAYMENT_DATA_NOT_FOUND": {
+            "en": "submit payment data not found",
+            "zh": "zh submit payment data not found"
+        }
+    },
+    "405": {
+        "METHOD_NOT_ALLOWED": {
+            "en": "Method Not Allowed",
+            "zh": "zh Method Not Allowed"
+        }
+    },
+    "406": {
+        "NOT_ACCEPTABLE": {
+            "en": "Not Acceptable",
+            "zh": "zh Not Acceptable"
+        }
+    },
+    "407": {
+        "PROXY_AUTHENTICATION_REQUIRED": {
+            "en": "Proxy Authentication Required",
+            "zh": "zh Proxy Authentication Required"
+        }
+    },
+    "408": {
+        "REQUEST_TIMEOUT": {
+            "en": "Request Timeout",
+            "zh": "zh Request Timeout"
+        }
+    },
+    "409": {
+        "CONFLICT": {
+            "en": "Conflict",
+            "zh": "zh Conflict"
+        },
+        "DUPLICATE": {
+            "en": "Already exist",
+            "zh": "zh Already exist"
+        },
+        "ALREADY_PAID": {
+            "en": "Already Paid",
+            "zh": "zh Already Paid"
+        }
+    },
+    "410": {
+        "GONE": {
+            "en": "Gone",
+            "zh": "zh Gone"
+        }
+    },
+    "411": {
+        "LENGTH_REQUIRED": {
+            "en": "Length Required",
+            "zh": "zh Length Required"
+        }
+    },
+    "412": {
+        "PRECONDITION_FAILED": {
+            "en": "Precondition Failed",
+            "zh": "zh Precondition Failed"
+        }
+    },
+    "413": {
+        "REQUEST_TOO_LONG": {
+            "en": "Request Entity Too Large",
+            "zh": "zh Request Entity Too Large"
+        }
+    },
+    "414": {
+        "REQUEST_URI_TOO_LONG": {
+            "en": "Request-URI Too Long",
+            "zh": "zh Request-URI Too Long"
+        }
+    },
+    "415": {
+        "UNSUPPORTED_MEDIA_TYPE": {
+            "en": "Unsupported Media Type",
+            "zh": "zh Unsupported Media Type"
+        }
+    },
+    "416": {
+        "REQUESTED_RANGE_NOT_SATISFIABLE": {
+            "en": "Requested Range Not Satisfiable",
+            "zh": "zh Requested Range Not Satisfiable"
+        }
+    },
+    "417": {
+        "EXPECTATION_FAILED": {
+            "en": "Expectation Failed",
+            "zh": "zh Expectation Failed"
+        }
+    },
+    "418": {
+        "IM_A_TEAPOT": {
+            "en": "I'm a teapot",
+            "zh": "zh I'm a teapot"
+        }
+    },
+    "419": {
+        "INSUFFICIENT_SPACE_ON_RESOURCE": {
+            "en": "Insufficient Space on Resource",
+            "zh": "zh Insufficient Space on Resource"
+        }
+    },
+    "420": {
+        "METHOD_FAILURE": {
+            "en": "Method Failure",
+            "zh": "zh Method Failure"
+        }
+    },
+    "422": {
+        "UNPROCESSABLE_ENTITY": {
+            "en": "Unprocessable Entity",
+            "zh": "zh Unprocessable Entity"
+        }
+    },
+    "423": {
+        "LOCKED": {
+            "en": "Your account is locked. Please click on Forgot password to reset the password.",
+            "zh": "zh Your account is locked. Please click on Forgot password to reset the password.",
+            "es": "Your account is locked. Please click on Forgot password to reset the password."
+        }
+    },
+    "424": {
+        "FAILED_DEPENDENCY": {
+            "en": "Failed Dependency",
+            "zh": "zh Failed Dependency"
+        },
+        "LOGGED_OUT_FAILED": {
+            "en": "Logged out failed",
+            "zh": "zh Logged out failed"
+        },
+        "UPDATE_FAILED": {
+            "en": "Failed to update",
+            "zh": "zh Failed to update"
+        },
+        "OPERATION_FAILED": {
+            "en": "Failed to execute operation",
+            "zh": "zh Failed to execute operation"
+        },
+        "PAYMENT_FAILED": {
+            "en": "Payment Failed",
+            "zh": "zh Payment Failed"
+        }
+    },
+    "428": {
+        "PRECONDITION_REQUIRED": {
+            "en": "Precondition Required",
+            "zh": "zh Precondition Required"
+        }
+    },
+    "429": {
+        "TOO_MANY_REQUESTS": {
+            "en": "Too Many Requests",
+            "zh": "zh Too Many Requests"
+        }
+    },
+    "431": {
+        "REQUEST_HEADER_FIELDS_TOO_LARGE": {
+            "en": "Request Header Fields Too Large",
+            "zh": "zh Request Header Fields Too Large"
+        }
+    },
+    "500": {
+        "INTERNAL_SERVER_ERROR": {
+            "en": "Server Error",
+            "zh": "zh Server Error"
+        }
+    },
+    "501": {
+        "NOT_IMPLEMENTED": {
+            "en": "Not Implemented",
+            "zh": "zh Not Implemented"
+        }
+    },
+    "502": {
+        "BAD_GATEWAY": {
+            "en": "Bad Gateway",
+            "zh": "zh Bad Gateway"
+        }
+    },
+    "503": {
+        "SERVICE_UNAVAILABLE": {
+            "en": "Service Unavailable",
+            "zh": "zh Service Unavailable"
+        }
+    },
+    "504": {
+        "GATEWAY_TIMEOUT": {
+            "en": "Gateway Timeout",
+            "zh": "zh Gateway Timeout"
+        }
+    },
+    "505": {
+        "HTTP_VERSION_NOT_SUPPORTED": {
+            "en": "HTTP Version Not Supported",
+            "zh": "zh HTTP Version Not Supported"
+        }
+    },
+    "507": {
+        "INSUFFICIENT_STORAGE": {
+            "en": "Insufficient Storage",
+            "zh": "zh Insufficient Storage"
+        }
+    },
+    "511": {
+        "NETWORK_AUTHENTICATION_REQUIRED": {
+            "en": "Network Authentication Required",
+            "zh": "zh Network Authentication Required"
+        }
+    },
+    "531": {
+        "DATABASE_UNAVAILABLE": {
+            "en": "Database not found",
+            "zh": " zh Database not found"
+        }
+    },
+    "532": {
+        "TABLE_UNAVAILABLE": {
+            "en": "Table not found",
+            "zh": "zh Table not found"
+        }
+    },
+    "533": {
+        "COLUMN_UNAVAILABLE": {
+            "en": "Column not found",
+            "zh": "zn Column not found"
+        }
+    },
+    "534": {
+        "INVALID_COLUMN": {
+            "en": "Invalid column",
+            "zh": "zn Invalid column"
+        }
+    },
+    "535": {
+        "UNFORMATTED_DATA": {
+            "en": "Data is not formatted",
+            "zh": "Data is not formatted"
+        }
+    },
+    "536": {
+        "REQUIRED_MORE_ARGUMENT": {
+            "en": "Required more arguments then specified",
+            "zh": "Required more arguments then specified"
+        }
+    },
+    "537": {
+        "TO_MANY_ARGUMENT": {
+            "en": "Provided more arguments then specified",
+            "zh": "Provided more arguments then specified",
+            "es": "Provided more arguments then specified"
+        }
+    },
+    "538": {
+        "AMBIGUOUS_COLUMN": {
+            "en": "Ambiguous column",
+            "zh": "Ambiguous column",
+            "es": "Ambiguous column"
+        }
+    },
+    "539": {
+        "UNBOUND_ABLE_MULTI_PART_IDENTIFIER": {
+            "en": "Unbound able multi-part identifier",
+            "zh": "Unbound able multi-part identifier",
+            "es": "Unbound able multi-part identifier"
+        }
+    },
+    "581": {
+        "TYPE_ERROR": {
+            "en": "Type error",
+            "zh": "zh Type error",
+            "es": "Type error"
+        }
+    },
+    "582": {
+        "RANGE_ERROR": {
+            "en": "Range error",
+            "zh": "zh Range error",
+            "es": "Range error"
+        }
+    },
+    "583": {
+        "REF_ERROR": {
+            "en": "Reference Error",
+            "zh": "zh Reference Error",
+            "es": "Reference Error"
+        }
+    }
+}

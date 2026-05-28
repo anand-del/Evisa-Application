@@ -1,0 +1,81 @@
+# Please edit the object below. Lines beginning with a '#' will be ignored,
+# and an empty file will abort the edit. If an error occurs while saving this file will be
+# reopened with the relevant failures.
+#
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  annotations:
+    deployment.kubernetes.io/revision: "7"
+    meta.helm.sh/release-name: prod-evisa-online
+    meta.helm.sh/release-namespace: default
+  creationTimestamp: "2020-10-13T19:08:34Z"
+  generation: 7
+  labels:
+    app.kubernetes.io/managed-by: Helm
+  name: prod-evisa-online-document
+  namespace: default
+  resourceVersion: "43571547"
+  selfLink: /apis/apps/v1/namespaces/default/deployments/prod-evisa-online-document
+  uid: 1b32d027-280b-4b01-9601-bdc9e8f62718
+spec:
+  progressDeadlineSeconds: 600
+  replicas: 1
+  revisionHistoryLimit: 0
+  selector:
+    matchLabels:
+      app: prod-evisa-online-document
+  strategy:
+    rollingUpdate:
+      maxSurge: 25%
+      maxUnavailable: 25%
+    type: RollingUpdate
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        app: prod-evisa-online-document
+    spec:
+      containers:
+      - env:
+        - name: SERVICES
+          value: v1.document
+        envFrom:
+        - configMapRef:
+            name: common-env
+        image: 893559773688.dkr.ecr.eu-west-2.amazonaws.com/evisa-online:1.19-dev
+        imagePullPolicy: IfNotPresent
+        name: prod-evisa-online-document
+        resources:
+          limits:
+            cpu: 600m
+            memory: 512Mi
+          requests:
+            cpu: 300m
+            memory: 256Mi
+        terminationMessagePath: /dev/termination-log
+        terminationMessagePolicy: File
+      dnsPolicy: ClusterFirst
+      restartPolicy: Always
+      schedulerName: default-scheduler
+      securityContext: {}
+      terminationGracePeriodSeconds: 10
+status:
+  availableReplicas: 1
+  conditions:
+  - lastTransitionTime: "2020-10-15T13:14:57Z"
+    lastUpdateTime: "2020-10-15T13:14:57Z"
+    message: Deployment has minimum availability.
+    reason: MinimumReplicasAvailable
+    status: "True"
+    type: Available
+  - lastTransitionTime: "2020-10-13T19:08:34Z"
+    lastUpdateTime: "2021-02-16T07:43:13Z"
+    message: ReplicaSet "prod-evisa-online-document-5f59d9956f" has successfully progressed.
+    reason: NewReplicaSetAvailable
+    status: "True"
+    type: Progressing
+  observedGeneration: 7
+  readyReplicas: 1
+  replicas: 1
+  updatedReplicas: 1

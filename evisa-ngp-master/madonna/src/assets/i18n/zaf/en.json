@@ -1,0 +1,1019 @@
+{
+  "header": {
+    "headerLabel": {
+      "label1": "My Account",
+      "label2": "Dashboard",
+      "label3": "Logout",
+      "label4": "Documents Details",
+      "label5": "Passport Details",
+      "label6": "Travel Details",
+      "label7": "Accomodation Details",
+      "label8": "Additional Details",
+      "label9": "Eligibility Criteria",
+      "label10": "Additional Details"
+    },
+    "pageDetails": {
+      "pageTitle1": "VFS | South Africa | VISA Application Management Platform"
+    }
+  },
+  "footer": {
+    "pageDetails": {
+      "para1": "VFS Global Group. All Rights Reserved."
+    }
+  },
+  "sideBar": {
+    "pageLabels": {
+      "label1": "Change Password",
+      "label2": "Logout",
+      "label3": "Change Theme"
+    }
+  },
+  "login": {
+    "headerLabel": {
+      "label1": "SIGN IN"
+    },
+    "formLabel": {
+      "label1": "Username",
+      "label2": "Password"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Sign In",
+      "button2": "Forgot password"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "forgotPassword": {
+    "headerLabel": {
+      "label1": "Forgot Password"
+    },
+    "formLabel": {
+      "label1": "Username",
+      "label2": "Email Id"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Sign in"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "resetPassword": {
+    "headerLabel": {
+      "label1": "Reset Password"
+    },
+    "formLabel": {
+      "label1": "New Password",
+      "label2": "Re-type Password"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Sign in now"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "changePassword": {
+    "headerLabel": {
+      "label1": "Change Password"
+    },
+    "formLabel": {
+      "label1": "Current Password",
+      "label2": "New Password",
+      "label3": "Re-type Password"
+    },
+    "pageDetails": {
+      "para1": "Change your password regularly for better Security.Your password must be at least 8 characters with at least one Upper case letter, one Special character and one Number"
+    },
+    "buttons": {
+      "button1": "Sign in now"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "sessionManagement": {
+    "headerLabel": {
+      "label1": "Your Session is About to Expire!"
+    },
+    "formLabel": {},
+    "pageDetails": {
+      "para1": "Your session is expiring soon."
+    },
+    "buttons": {
+      "button1": "Stay Connected",
+      "button2": "Logout"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "report": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Report",
+      "label2": "Select Date",
+      "label3": "Select Count",
+      "label4": "Nationality",
+      "label5": "POS",
+      "label6": "Visa Type",
+      "label7": "Visa Category",
+      "label8": "Web Ref Number",
+      "label9": "Stage",
+      "label10": "Appraisal"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Download PDF",
+      "button2": "Download Excel"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Invalid Web Ref Number"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "graph": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Select Date",
+      "label2": "Select Count"
+    },
+    "pageDetails": {},
+    "buttons": {},
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "workSpace": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Appraisal Officer",
+      "label2": "Select Count",
+      "label3": "Select Date",
+      "label4": "Total Number of records -",
+      "label5": "Country of Application",
+      "label6": "Purpose",
+      "label7": "Stage",
+      "label8": "Visa Category",
+      "label9": "Adjudicator Officer"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Assign",
+      "button2": "Reassign",
+      "button3": "Cancel",
+      "button4": "Delete"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Please select appraisal officer and minimum one application"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {},
+      "confirmMessages": {
+        "message1": "Are you sure you want to delete "
+      }
+    }
+  },
+  "detailLayout": {
+    "headerLabel": {},
+    "pageLabel": {
+      "label1": "Inward Number",
+      "label2": "Applicant Name",
+      "label3": "Reference Number",
+      "label4": "Detail",
+      "label5": "Status",
+      "label6": "Event History",
+      "label7": "Field history"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Edit",
+      "button2": "Save",
+      "button3": "Back",
+      "button4": "Refresh"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {},
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "applicationDetails": {
+    "headerLabel": {},
+    "pageLabel": {
+      "label1": "Please upload a document for"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Upload",
+      "button2": "Replace",
+      "button3": "Download All Document",
+      "button4": "Download E-Visa",
+      "button5": "Delete document",
+      "button6": "Download VAF",
+      "button7": "Add More Files",
+      "button8": "View Documents",
+      "button9": "Delete",
+      "button10": "Verify",
+      "button11": "Verified",      
+      "button12": "Download Document"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Please select document of {{docType}} type and of size upto {{docSize}} KB"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "status": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Current Status :",
+      "label2": "Date :",
+      "label3": "Select Status",
+      "label4": "Saved Comments for",
+      "label5": "Comment",
+      "label6": "Valid From",
+      "label7": "Expiry Date",
+      "label8": "Conditions",
+      "label9": "Number of Entries",
+      "label10": "Stay Duration",
+      "label12": "Please Verify All The Documents"
+    },
+    "pageDetails": {},
+    "buttons": {},
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {},
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "master": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Select module"
+    },
+    "pageDetails": {},
+    "buttons": {},
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {},
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "checkList": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Select Status",
+      "label2": "Check list description"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Edit",
+      "button2": "Save",
+      "button3": "Cancel",
+      "button4": "Add"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {},
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "mstTable": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Select Table",
+      "label2": "Master code",
+      "label3": "Description",
+      "label4": "Display name",
+      "label5": "Sequence number",
+      "label6": "MFA key"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Edit",
+      "button2": "Save",
+      "button3": "Cancel",
+      "button4": "Add"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Invalid json"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "lstTable": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "Select Table",
+      "label2": "Master code",
+      "label3": "Description",
+      "label4": "Display name",
+      "label5": "Sequence number",
+      "label6": "MFA key"
+    },
+    "pageDetails": {},
+    "buttons": {
+      "button1": "Edit",
+      "button2": "Save",
+      "button3": "Cancel",
+      "button4": "Add"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Invalid json"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {}
+    }
+  },
+  "boCommonSections": {
+    "headerLabel": {},
+    "formLabel": {
+      "label1": "I'm not a robot",
+      "label2": "Description"
+    },
+    "pageDetails": {
+      "para1": "Your session is expiring soon."
+    },
+    "buttons": {
+      "button1": "Submit",
+      "button2": "Reset",
+      "button3": "Search",
+      "button4": "Flags",
+      "button5": "Cancel",
+      "button6": "Upload E-Visa",
+      "button7": "Push"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "No More Data Found.",
+        "message2": "No Record Found",
+        "message3": "Reset Password Link sent successfully on the email."
+      },
+      "errorMessages": {
+        "message1": "Please check your internet connection",
+        "message2": "Password MisMatch.",
+        "message3": "Must be at least 8 characters!",
+        "message4": " Must contain at least 1 number!",
+        "message5": "Must contain at least 1 in Capital Case!",
+        "message6": "Must contain at least 1 Letter in Small Case!",
+        "message7": "Must contain at least 1 Special Character!",
+        "message8": "Please enter some valid data to proceed.",
+        "message9": "Date range should be up to today, not future date",
+        "message10": "Length should be less than ",
+        "message11": "Length greater be less than ",
+        "message12": "Invalid/Empty Date ",
+        "message13": "Invalid/Empty Transaction Number ",
+        "message14": "Please enter valid date above 18 years"
+      },
+      "infoMessages": {
+        "message1": "Please select report to execute"
+      },
+      "patternMessages": {
+        "message1": "Please enter valid email format",
+        "message2": "Please enter a valid username",
+        "message3": "Please enter a valid password",
+        "message4": "Please enter a valid search",
+        "message5": "Please enter a valid description",
+        "message6": "Please enter a valid comment"
+      },
+      "requiredMessages": {
+        "message1": "Mandatory field cannot be left blank"
+      },
+      "apiErrorMessages": {
+        "message1": "Download fail try again later"
+      }
+    },
+    "placeHolder": {
+      "label1": "Filter",
+      "label2": "Choose a date"
+    }
+  },
+  "applicantDetails": {
+    "headerLabel": {
+      "label1": "Applicant Details"
+    },
+    "formLabel": {
+      "label1": "Residence Address",
+      "label2": "Accommodation Address in Azerbaijan",
+      "label3": "Email",
+      "label4": "Phone Number",
+      "label5": "Occupation",
+      "label6": "Mobile Number",
+      "label7": "Passport Expiry Date",
+      "label8": "Birth Country",
+      "label9": "Birth Place",
+      "label10": "Visit to Karabakh",
+      "label11": "Reason of Visit to Karabakh",
+      "label12": "Purpose of Visit to Azerbaijan"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "accommodationDetails": {
+    "headerLabel": {
+      "label1": "Accommodation Details"
+    },
+    "formLabel": {
+      "label1": "Name of Host/Hotel where you will stay in South Africa?",
+      "label2": "Address",
+      "label3": "Telephone Number"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": "Add Applicant"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "errorMessages": {
+    "required": "Mandatory field cannot be left blank",
+    "password": {
+      "pattern": "Please enter a valid password"
+    },
+    "username": {
+      "pattern": "Please enter a valid username"
+    },
+    "salutationId": {
+      "required": "Please select Salutation"
+    },
+    "sex": {
+      "required": "Please select sex"
+    },
+    "dateOfBirth": {
+      "required": "Please select date of birth"
+    },
+    "nationalityId": {
+      "required": "Please select Nationality"
+    },
+    "maritalStatus": {
+      "required": "Please select Civil Status"
+    },
+    "profession": {
+      "required": "Please select Profession"
+    },
+    "resCountryId": {
+      "required": "Please select country of residency"
+    },
+    "birthCountryId": {
+      "required": "Please select country of birth"
+    },
+    "isdCode": {
+      "required": "Please select ISD Code"
+    },
+    "occupationId": {
+      "required": "Please select occupation"
+    },
+    "incomeId": {
+      "required": "Please select yearly income"
+    },
+    "relationshipId": {
+      "required": "Please select Relationship"
+    },
+    "firstName": {
+      "pattern": "Please enter a valid first name",
+      "maxLength": "Name can be max 40 characters long"
+    },
+    "middleName": {
+      "pattern": "Please enter a valid middle name"
+    },
+    "surName": {
+      "pattern": "Please enter a valid surname",
+      "maxLength": "Surname can be max 40 characters long"
+    },
+    "address": {
+      "pattern": "Please enter a valid address",
+      "maxLength": "Address can be max 30 characters long"
+    },
+    "stateOrCity": {
+      "pattern": "Please enter a valid state or city"
+    },
+    "passportNumber": {
+      "pattern": "Please enter valid Passport Number"
+    },
+    "nationalIdNumber": {
+      "pattern": "Please enter valid National identity number"
+    },
+    "dateOfIssues": {
+      "pattern": " Please Enter or Select valid Passport issue date."
+    },
+    "email": {
+      "pattern": "Please enter a valid email",
+      "maxLength": "Email address can be max 120 characters long"
+    },
+    "mobile": {
+      "pattern": "Please enter a valid mobile number",
+      "maxLength": "Mobile number can be max 12 number long",
+      "minLength": "Mobile number should be more than 7 character long"
+    },
+    "placeOfIssue": {
+      "pattern": "Please enter a valid place of issue",
+      "maxLength": "Place of issue can be max 40 characters long"
+    },
+    "placeOfBirth": {
+      "pattern": "Please enter a valid place of birth",
+      "maxLength": "Place of birth can be max 40 characters long"
+    },
+    "number": {
+      "pattern": "Only numeric values are allowed"
+    },
+    "webRefNumber": {
+      "pattern": "Please enter a valid Web ref number"
+    },
+    "inwardNumber": {
+      "pattern": "Please enter a valid inward number"
+    },
+    "genericPattern": "Please enter a valid value",
+    "noDataFound": "No Application(s) Found.",
+    "assignerrorMessage": "Please select appraisal officer and minimum one application",
+    "noMoreDataFound": "No More Data Found.",
+    "noRecordFound": "No Record Found",
+    "minChar": "Must be at least 8 characters!",
+    "minOneNumber": " Must contain at least 1 number!",
+    "minOneCapital": "Must contain at least 1 in Capital Case!",
+    "minOneSmallCase": "Must contain at least 1 Letter in Small Case!",
+    "minOneSpecialChar": "Must contain at least 1 Special Character!",
+    "PasswordMisMatch": "Password MisMatch.",
+    "minOneParamMesg": "Please enter minimum one value for search.",
+    "internetConnectionMesg": "Please check your internet connection"
+  },
+  "commonSections": {
+    "headerLabel": {
+      "label1": "Your Session is About to Expire!",
+      "label2": "Confirmation"
+    },
+    "formLabel": {
+      "label1": "Select",
+      "label2": "Enter value",
+      "label3": "DD/MM/YYYY"
+    },
+    "placeHolder": {
+      "label1": "Enter first name",
+      "label2": "Enter last name",
+      "label3": "Enter email id",
+      "label4": "+234",
+      "label5": "Enter mobile number",
+      "label6": "Nationality",
+      "label7": "Residency country",
+      "label8": "Country of application",
+      "label9": "Visa category",
+      "label10": "Visa type",
+      "label11": "Passport sample",
+      "label12": "Enter given name",
+      "label13": "Enter surname",
+      "label14": "Gender",
+      "label15": "Date of birth",
+      "label16": "Country of birth",
+      "label17": "Nationality at Birth",
+      "label18": "Nationality",
+      "label19": "Passport type",
+      "label20": "Enter passport number",
+      "label21": "Expiry date of Passport",
+      "label22": "Issuing Authority",
+      "label23": "Enter permanent address",
+      "label24": "Proposed date of entry",
+      "label25": "Enter proposed Length of Stay (in days)",
+      "label26": "Enter proposed temporary address",
+      "label27": "Enter Hosting organization or individual in Azerbaijan",
+      "label28": "Enter name of hosting organization",
+      "label29": "Enter address of hosting organization/individual",
+      "label30": "Enter hosting individual (Full Name)",
+      "label31": "Enter relationship to the applicant",
+      "label32": "Purpose of entry",
+      "label33": "Have you ever visited",
+      "label34": "Enter name and address of employer",
+      "label35": "Religion",
+      "label38": "Enter current occupation/profession",
+      "label39": "Enter OTP",
+      "label40": "Enter order reference number"
+    },
+    "pageDetails": {
+      "para1": "Your session is expiring soon.",
+      "para2": "Are you sure you want to delete?",
+      "para3": "oops! page not found"
+    },
+    "buttons": {
+      "button1": "Stay Connected",
+      "button2": "Logout",
+      "button3": "Cancel",
+      "button4": "Confirm",
+      "button5": "Login",
+      "button6": "Sign In",
+      "button7": "Sign Up",
+      "button8": "Go Back",
+      "button9": "Save and Continue",
+      "button10": "Save and continue later",
+      "button11": "Save and Add Applicant",
+      "button12": "Save as Draft",
+      "button13": "Save Application as Draft",
+      "button14": "Yes",
+      "button15": "No",
+      "button16": "Save",
+      "button17": "View",
+      "button18": "Replace",
+      "button19": "Continue",
+      "button20": "Preview",
+      "button21": "Apply Now",
+      "button22": "Proceed to pay",
+      "button23": "Please retry",
+      "button24": "Ok",
+      "button25": " click here to upload pending document",
+      "button27": "Let's get started",
+      "button28": "Submit"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Application saved as Draft successfully"
+      },
+      "errorMessages": {
+        "message1": "Passport issue date should be less than Passport expiry date",
+        "message2": "E-VOA can be applied for stay upto 15 days",
+        "message3": "Departure time should be after Arrival time",
+        "message4": "Please complete mandatory details for all applicants",
+        "message5": "OTP length must be 6 digits",
+        "message6": "OTP must be a number",
+        "message7": "Arrival datetime of all applicants must be equal or greater than current datetime",
+        "message8": "Arrival time must be equal or after current time",
+        "message9": "Passport Expiry Date should be One Month after Arrival Date",
+        "message10": "Date of Birth should be before current date",
+        "message11": "Passport Issue Date should be after Date of Birth and before the current date",
+        "message12": "Date of Birth should be before Passport Issue Date and the current date",
+        "message13": "Minor age cannot be more than 18",
+        "message14": "Passport Expiry Date should be after Passport Issue Date",
+        "message15": "Passport Expiry Date should be after current date",
+        "message16": "Passport Issue Date should be before current date",
+        "message17": "Date Of Birth should be before the current date",
+        "message18": "Please correct the information",
+        "message19": "Please enter a valid Date of Birth",
+        "message20": "Please enter a valid Date of Arrival",
+        "message21": "Please enter a valid Passport Expiry Date",
+        "message22": "Passport Expiry Date should be 6 months after the Date of Entry",
+        "message23": "Entry Date should be 3 days after the current date",
+        "message24": "Please enter a valid Passport Issue Date",
+        "message25": "Date should be before the current date and expiry date",
+        "message26": "Please enter a valid Date",
+        "message27": "Permit not allowed for more than 90 days",
+        "message28": "Date should be after the valid from date",
+        "message29": "Please enter valid date above 18 years"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "patternMessages": {
+        "message1": "Please enter a valid Email Id",
+        "message2": "Please enter a valid Home Address",
+        "message3": "Please enter a valid state or city",
+        "message4": "Please enter a valid Given Name & Middle Name",
+        "message5": "Please enter a valid name and address",
+        "message6": "Please enter a valid Place of birth",
+        "message7": "Please enter a valid Phone Number",
+        "message8": "Please enter a valid Given name",
+        "message9": "Please enter a valid Former given name",
+        "message10": "Please enter a valid middle name",
+        "message11": "Please enter a valid Former middle name",
+        "message12": "Please enter a valid Surname",
+        "message13": "Please enter a valid Former surname",
+        "message14": "Please enter a valid Place of Issue",
+        "message15": "Please enter or select valid Passport issue date",
+        "message16": "Please enter or select valid Passport expiry date",
+        "message17": "Please enter a valid Passport Number",
+        "message18": "Please enter a valid Conveyor Number",
+        "message19": "Please enter a valid next city",
+        "message20": "Please enter a valid data",
+        "message21": "Please enter a valid Pincode",
+        "message22": "Entered value can be max 30 characters long",
+        "message23": "Entered value should be more than 1 character long",
+        "message24": "Entered value can be max 50 characters long",
+        "message25": "Entered value can be max 12 numbers long",
+        "message26": "Entered value should be more than 4 character long",
+        "message27": "Entered value should be more than 7 character long",
+        "message28": "Only numeric values are allowed",
+        "message29": "Please enter a valid Passport Number",
+        "message30": "Entered value can be max 9 characters long",
+        "message31": "Entered value can be max 12 numbers long",
+        "message32": "Entered value should be more than 7 character long",
+        "message33": "Please enter valid Phone Number",
+        "message34": "Please enter a valid Name and Address of Employer",
+        "message35": "Please enter a valid Reference Number",
+        "message36": "Please enter a valid Address of Hosting Organization/Individual",
+        "message37": "Please enter a valid Name",
+        "message38": "Please enter a valid Name of Hosting Organization",
+        "message39": "Please enter a valid Relationship",
+        "message40": "Please enter a valid Length of Stay",
+        "message41": "Please enter a valid Current Occupation/Profession",
+        "message42": "Please enter a valid Country Code",
+        "message43": "Please enter a valid Country",
+        "message44": "Please enter a valid State",
+        "message45": "Please enter a valid City / Town",
+        "message46": "Please enter a valid OTP",
+        "message47": "Please enter a valid Address",
+        "message48": "Please enter a valid Accommodation Address",
+        "message49": "Please enter valid Mobile Number",
+        "message50": "Please enter a valid Entry Date",
+        "message51": "Please enter a valid Maiden Name",
+        "message52": "Please enter a valid Name",
+        "message53": "South Africa eVisa is valid for a maximum of 90 days.",
+        "message54": "Please enter valid Comments"
+      },
+      "requiredMessages": {
+        "message1": "Mandatory field cannot be left blank",
+        "message2": "Please select Nationality",
+        "message3": "Please select country of application",
+        "message4": "Please select country of residence",
+        "message5": "Please select Purpose of Visit to Azerbaijan",
+        "message6": "Please select occupation",
+        "message7": "Please select yearly income",
+        "message8": "Please select gender",
+        "message9": "Please select date of birth",
+        "message10": "Please select valid Passport issue date",
+        "message11": "Please select valid Passport expiry date",
+        "message12": "Please fill all the mandatory details to proceed"
+      },
+      "apiErrorMessages": {
+        "message1": "Oops! something went wrong, Please try again or contact Administrator.",
+        "message2": "Account has been locked. An email has been sent to your registered Email Id",
+        "message3": "Your account has been activated. Please login",
+        "message4": "Account Already Activated"
+      }
+    }
+  },
+  "passportDetails": {
+    "headerLabel": {
+      "label1": "Passport Details"
+    },
+    "formLabel": {
+      "label1": "Given Name(s) as in passport",
+      "label2": "Surname as in passport",
+      "label3": "Maiden Name",
+      "label4": "Gender",
+      "label5": "Date of Birth",
+      "label6": "Nationality at Birth",
+      "label7": "Nationality at Present",
+      "label8": "Passport Number",
+      "label9": "Passport Issue Date",
+      "label10": "Passport Expiry Date",
+      "label11": "Country of Issue",
+      "label12": "Country of Residence",
+      "label13": "Present Address",
+      "label14": "Marital Status",
+      "label15": "Profession",
+      "label16": "Name of Current Employer",
+      "label17": "Address of Employer",
+      "label18": "Phone Number of Employer"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "The Date of Entry can't be before the visa issuance date",
+        "message2": "The Passport Expiry Date should be 6 months after the Entry Date"
+      },
+      "infoMessages": {
+        "message1": "Valid passport which expires in no less than 30 days after expiry of the intended date of departure from the Republic in terms of regulation 9(1)(a)"
+      }
+    }
+  },
+  "travelDetails": {
+    "headerLabel": {
+      "label1": "Travel Details",
+      "label2": "Express Visa Service"
+    },
+    "formLabel": {
+      "label1": "Mode of Transport",
+      "label2": "Conveyor (Flight / Vehicle / Ship) Number",
+      "label3": "Booking Reference Number",
+      "label4": "Date of Arrival",
+      "label5": "Which countries have you visited in the last 6 months(comma separated) ? i.e. INDIA, UAE",
+      "label6": "What is your relationship with Primary applicant?"      
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Date of Arrival should be after the current date"        
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "eligibilityCriteria": {
+    "headerLabel": {
+      "label1": "Application Details"
+    },
+    "formLabel": {
+      "label1": "Nationality",
+      "label2": "Purpose Of Visit",
+      "label3": "Visa Type",
+      "label4": "Country of Residence",
+      "label5": "Country of Destination",
+      "label6": "Unique Reference Number",
+      "label7": "Current Nationality",
+      "label8": "Email",
+      "label9": "Mobile",
+      "label10": "Phone",
+      "label11": "How long do you plan to stay in South Africa(In Days) ?"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Maximum length of stay can be 30 days for 1 month single/multiple entry visa and 90 days for 3 month single/multiple entry visa"
+      },
+      "infoMessages": {
+        "message1": "Select length of stay and number of entries",
+        "message2": "a. Same Day Visa: The service is only available if you complete and submit your application by 12.15 Hrs (Azerbaijan Time) on a working day. This service avails you a decision on your application on the day of submission of your request",
+        "message3": "b. Next Day Visa: This service avails you a decision on your application at the end of next working day if the application is completed and submitted by 18.30 Hrs (Azerbaijan Time) on a working day",
+        "message4": "c. Regular Visa: This service avails you a decision on your application within two (2) working days if the application is completed and submitted by 18.30 Hrs (Azerbaijan Time) on a working day"
+      }
+    }
+  },
+  "additionalDetails": {
+    "headerLabel": {
+      "label1": "Additional Details"
+    },
+    "formLabel": {
+      "label1": "Have you at any time applied for a permit to settle permanently in South Africa?",
+      "label2": "Have you ever been to South Africa before?",
+      "label3": "Have you ever been restricted or refused entry into South Africa?",
+      "label4": "Have you ever been deported from or ordered to leave South Africa?",
+      "label5": "Have you ever been convicted of any crime in any country?",
+      "label6": "Is a criminal action pending against you in any country?",
+      "label7": "Are you an unrehabilitated insolvent?",
+      "label8": "Are you suffering from tuberculosis or any other infectious or contagious disease or any mental or physical deficiency?",
+      "label9": "Have you ever been judicially declared incompetent?",
+      "label10": "Are you a member of or adherent to an association or organization advocating the practice of social violence or racial hatred or are you or have you been a member of an organization or association utilizing crime or terrorism to pursue its ends?",
+      "label11": "Give particulars if reply to any of the questions above is in the affirmative"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": "Save and Add Applicant"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  }
+}

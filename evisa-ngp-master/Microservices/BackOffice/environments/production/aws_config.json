@@ -1,0 +1,23 @@
+{
+    "AWS" : {
+        "accessKey": "d2a37b6cb890de3e70c4687bbcefc260fb8f505f69c99f6f7516ce83d3bd3706",
+        "secretKey": "1437117923e99f1856a74c733649b2e5cccb8c9d0dcd01bc20533fc9d4f7645c20f7f0a0effbcfbabe664ddc417f697d",
+        "REGION": "eu-west-2"
+      }, 
+    "AWS_FILESTORAGE": {
+        "accessKey": "a44beba837230f6f5e2632f9654669dee68afd3a4407e6929c1b32a2714ee878",
+        "secretKey": "2e84fe9cf8d5ef7f28d78ad08fa21c00620ef24e0edda80711221f5e5ef6827de069b858ac06b22d3ca3d90b5d62bdf6",
+        "region": "af-south-1"
+    },
+    "FILE_UPLOAD_BUCKET": {
+      "thai": "extension-store-files",
+      "gnq": "extension-store-files",
+      "jpn": "extension-store-files",
+      "qat": "extension-store-files"
+    },
+    "TWILIO": {
+        "ACCOUNT_SID": "a9957e6b26c57138f005e9deb7619ac77d27190a56fc83b18f108f0bdfea3fa30b14e8ac90b4163e9e8c3b335258ab89",
+        "AUTH_TOKEN": "558103a249aaf88f8da6e41b7718114796598a0ade231055af78ef4a734f9e79043a175f9d7d866e6beb0c4968f3f5a3",
+        "FROM_CONTACT_NO": "+16789296536"
+    }
+}

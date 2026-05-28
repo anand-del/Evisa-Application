@@ -1,0 +1,22 @@
+<section class="container py-15 py-md-30">
+  <mat-card class="form-card">
+    <h1 class="fs-24 fs-sm-42 mb-20">{{'eligibilityCriteria.headerLabel.label1' | translate}}</h1>
+
+    <!-- ---------------------------------------- dynamic-form ---------------------------------- -->
+    <form [formGroup]="currentFormGroup" (keydown.enter)="$event.preventDefault();">
+      <app-dynamic-form [scope]="scope" [schema]="currentModule"
+        (formGroupCopy)="postPageLoadActivities($event, true)">
+      </app-dynamic-form>
+      <app-dynamic-form [scope]="scope" *ngIf= "showSaveAndContinue" [schema]="currentModuleButtons">
+      </app-dynamic-form>
+      
+      <div *ngFor="let item of labelArr; index as i; trackBy: trackByFn">
+        <span
+          class="c-brand-grey-para d-inline-block d-md-block mb-md-15 mr-10 mr-md-0"
+          [innerHTML]="'eligibilityCriteria.message.' + item | translate">
+          </span>
+      </div>
+    </form>
+    <!-- ---------------------------------------- end ---------------------------------- -->
+  </mat-card>
+</section>

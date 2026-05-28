@@ -1,0 +1,406 @@
+<!-- Review and Payment -->
+<section class="container py-15 py-md-30">
+  <form [formGroup]="form" (keydown.enter)="$event.preventDefault()">
+    <mat-card class="form-card">
+      <!-- All available services -->
+      <h1 class="fs-24 fs-sm-32 mb-20 d-lg-none">{{ 'reviewAndPayment.headerLabel.label1' | translate }}</h1>
+      <h2 class="fs-18 fs-sm-24 mb-20" *ngIf="showMasterServiceList">
+        {{ 'reviewAndPayment.headerLabel.label2' | translate }}
+      </h2>
+      <div class="service-card card mb-50" *ngIf="showMasterServiceList">
+        <div class="card-header">
+          <div class="row c-brand-grey-para">
+            <div class="col-12 col-md-5 col-lg-7">{{ 'reviewAndPayment.formLabel.label1' | translate }}</div>
+            <div class="col col-md col-lg pl-md-60 d-none d-md-block">
+              <span class="pl-md-40">{{ 'reviewAndPayment.formLabel.label2' | translate }}</span>
+            </div>
+          </div>
+        </div>
+        <ul class="list-group list-group-flush">
+          <li *ngFor="let service of optionalServiceList; let i = index; trackBy: trackByFn" class="list-group-item">
+            <div class="row">
+              <div class="col-12 col-md-5 col-lg-7 mb-15 mb-md-0">
+                <h3 class="fs-18 mb-15">{{ service?.serviceName }}<span *ngIf="service?.isMandatory" class="asterisk">*</span></h3>
+                <p class="fs-14 c-brand-grey-para mb-10">
+                  {{ 'reviewAndPayment.pageDetails.para3' | translate }}
+                </p>
+                <span class="fs-14 c-brand-orange text-decoration-underline cursor-pointer" (click)="openServiceModal(service)"
+                  >{{ 'reviewAndPayment.buttons.button5' | translate }} →</span
+                >
+              </div>
+              <div class="col col-md col-lg mb-md-0 text-right c-brand-green fs-18 fs-sm-20 pt-5 pt-md-0 order-2 order-md-1">
+                <span class="d-inline-block">{{ reviewData?.currencyCode }}</span>
+                <span class="d-inline-block pl-5 min-w-95 min-md-w-110">{{ utilityService.setComma(service?.adultfees) }}</span>
+              </div>
+              <div class="col-auto col-md-auto col-lg-auto pl-md-50 order-1 order-md-2">
+                <button
+                  *ngIf="!service?.isServiceAvailed"
+                  (click)="addService(service)"
+                  mat-raised-button
+                  class="btn btn-block btn-brand-orange lh-30 min-w-60 min-sm-w-70"
+                >
+                  {{ 'reviewAndPayment.buttons.button2' | translate }}
+                </button>
+                <button
+                  *ngIf="service?.isServiceAvailed"
+                  mat-raised-button
+                  matTooltip="{{ 'reviewAndPayment.pageDetails.para4' | translate }}"
+                  matTooltipPosition="above"
+                  #priorityTooltip="matTooltip"
+                  class="btn btn-block bg-brand-green text-white lh-32 min-w-60 min-sm-w-70 fs-18 ff-900"
+                >
+                  ✓
+                </button>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <!-- Application Summary -->
+      <h2 class="fs-18 fs-sm-24 mb-20">{{ 'reviewAndPayment.headerLabel.label3' | translate }}</h2>
+      <div
+        class="card application-summary-accordion"
+        *ngFor="let applicantDetails of reviewData?.applicants; let i = index; trackBy: trackByFn"
+      >
+        <mat-expansion-panel [expanded]="false" [hideToggle]="!reviewData?.isServiceAvailable">
+          <mat-expansion-panel-header [@.disabled]="true" class="card-header pl-50 pl-md-60 pr-lg-30">
+            <div class="row">
+              <div class="col mb-10 mb-md-0">
+                <div class="position-relative">
+                  <div class="bg-brand-green text-white text-center fs-18 max-w-25 w-100 position-absolute left-n35 rounded-circle">✓</div>
+                  <div class="fs-sm-18 c-brand-grey-para text-capitalize label-space">
+                    {{
+                      !!applicantDetails?.applicantName
+                        ? applicantDetails?.applicantName
+                        : ('reviewAndPayment.formLabel.label7' | translate)
+                    }}
+                    {{ !!applicantDetails?.applicantName ? ' ' : i + 1 }}
+                  </div>
+                </div>
+                <div class="fs-sm-18">
+                  {{
+                    (applicantDetails?.arrivalDate
+                      ? 'reviewAndPayment.formLabel.label20'
+                      : applicantDetails?.departureDate
+                      ? 'reviewAndPayment.formLabel.label14'
+                      : ''
+                    ) | translate
+                  }}
+                  {{
+                    (applicantDetails?.arrivalDate ? applicantDetails?.arrivalDate : applicantDetails?.departureDate) | date: 'dd/MM/yyyy'
+                  }}
+                </div>
+                <div class="c-brand-error my-3 fs-sm-18" id="paymentValidationError">
+                  <span *ngIf="applicantDetails?.apiResponse?.message == 'PAYMENT_VALIDATION_EXPECTED_DATE_ERROR'">
+                    {{ 'reviewAndPayment.messages.apiErrorMessages.message1' | translate }}
+                  </span>
+                  <span *ngIf="applicantDetails?.apiResponse?.message == 'PAYMENT_VALIDATION_ARRIVAL_DATE_ERROR'">
+                    {{ 'reviewAndPayment.messages.apiErrorMessages.message2' | translate }}
+                  </span>
+                  <span *ngIf="applicantDetails?.apiResponse?.displayMessage == true">
+                    {{ applicantDetails.apiResponse.message }}
+                  </span>
+                </div>
+              </div>
+              <div class="col-md-auto pl-md-0 text-md-right c-brand-orange text-decoration-underline cursor-pointer">
+                <div class="mb-5">
+                  <span
+                    class="fs-sm-18 cursor-pointer"
+                    *ngIf="applicantDetails?.allowForPayment"
+                    (click)="redirectToReview(applicantDetails)"
+                  >
+                    {{ 'reviewAndPayment.formLabel.label8' | translate }}
+                  </span>
+                </div>
+                <button
+                  *ngIf="showMasterServiceList"
+                  mat-raised-button
+                  (click)="editServices(applicantDetails?.applicationAlphId)"
+                  class="btn btn-brand-orange lh-30 min-w-125"
+                >
+                  {{ 'reviewAndPayment.buttons.button7' | translate }}
+                </button>
+              </div>
+            </div>
+          </mat-expansion-panel-header>
+          <ul class="list-group list-group-flush fs-md-18" *ngIf="reviewData?.isServiceAvailable">
+            <li *ngFor="let service of applicantDetails?.serviceArr; trackBy: trackByFn" class="list-group-item p-lg-30">
+              <div class="row">
+                <div class="col-5 col-sm col-md-5">
+                  {{ service?.serviceName }}
+                  <span *ngFor="let tax of service?.taxArr; let t = index; trackBy: trackByFn">
+                    <span *ngIf="tax?.taxPercent && tax?.taxPercent > 0">
+                      ({{ 'reviewAndPayment.formLabel.label21' | translate }} {{ tax?.taxPercent }}% {{ tax?.taxName }})
+                    </span>
+                  </span>
+                  <span *ngIf="service?.isMandatory" class="asterisk">*</span>
+                </div>
+                <div class="col-7 col-sm col-md-7 text-right pl-0 align-left2">
+                  <span class="d-inline-block">{{ reviewData?.currencyCode }}</span>
+                  <span class="d-inline-block pl-5 min-w-85 min-md-w-95">
+                    <span *ngFor="let tax of service?.taxArr; let t = index; trackBy: trackByFn">
+                      <span *ngIf="tax?.taxPercent && tax?.taxPercent > 0; else showNormalFees">
+                        {{ utilityService.setComma(utilityService.setDecimal((+service?.serviceFee + +((service?.serviceFee / 100) * tax?.taxPercent)))) }}
+                      </span>
+                      <ng-template #showNormalFees>
+                        {{ utilityService.setComma(utilityService.setDecimal(service?.serviceFee)) }}
+                      </ng-template>
+                    </span>
+                    <span *ngIf="!service?.taxArr || service?.taxArr?.length === 0">
+                      {{ utilityService.setComma(utilityService.setDecimal(service?.serviceFee)) }}
+                    </span>
+                  </span>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-8 col-sm col-md-8" *ngIf="sessionService.tenent == 'thai' && service?.serviceName == 'Visa Fee'">({{ applicantDetails?.visaCategoryName }})</div>
+                <div class="col-8 col-sm col-md-8" *ngIf="sessionService.tenent == 'thai' && service?.serviceName == 'Service Fee'">({{ applicantDetails?.visaCategoryName }} - {{ applicantDetails?.visaTypeName }} {{getServiceDescription(service?.serviceCode)}})</div>
+                <div class="col-5 col-sm col-md-5" *ngIf="sessionService.tenent != 'thai' && sessionService.tenent != 'ner' && sessionService.tenent != 'jpn'">({{ applicantDetails?.visaCategoryName }} - {{ applicantDetails?.visaTypeName }} {{getServiceDescription(service?.serviceCode)}})</div>
+                <div class="col-8 col-sm col-md-8" *ngIf="sessionService.tenent == 'ner' && service?.serviceName == 'Visa Fee'">({{ applicantDetails?.visaCategoryName }} - {{ applicantDetails?.visaTypeName }})</div>
+                <div class="col-5 col-sm col-md-5" *ngIf="sessionService.tenent == 'ner' && service?.serviceName == 'Service Fee'">({{ applicantDetails?.visaTypeName }})</div>
+                <div class="col-5 col-sm col-md-5" *ngIf="sessionService.tenent == 'ner' && service?.serviceName == 'Courier Fee'">({{ applicantDetails?.visaTypeName }})</div>
+                <div class="col-5 col-sm col-md-5" *ngIf="sessionService.tenent == 'jpn'">({{ applicantDetails?.visaCategoryName }} {{getServiceDescription(service?.serviceCode)}})</div>
+              </div>
+              <div *ngFor="let tax of service?.taxArr; let t = index; trackBy: trackByFn" class="row mt-15">
+                <div *ngIf="!tax?.taxPercent || tax?.taxPercent <= 0" class="col-5 col-sm col-md-5">{{ tax?.taxName }}</div>
+                <div *ngIf="!tax?.taxPercent || tax?.taxPercent <= 0" class="col-7 col-sm col-md-7 text-right pl-0 align-left2">
+                  <span class="d-inline-block">{{ reviewData?.currencyCode }}</span>
+                  <span class="d-inline-block pl-5 min-w-85 min-md-w-95">{{ utilityService.setComma(tax?.taxAmount) }}</span>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </mat-expansion-panel>
+        <div class="card-footer fs-md-18 p-lg-30" *ngIf="reviewData?.isServiceAvailable">
+          <div class="row">
+            <div class="col-5 col-sm col-md-5 c-brand-blue-light">
+              {{ 'reviewAndPayment.formLabel.label3' | translate }}
+            </div>
+            <div class="col-7 col-sm col-md-7 c-brand-green text-right pl-0 align-left">
+              <span class="d-inline-block">{{ reviewData?.currencyCode }}</span>
+              <span class="d-inline-block pl-5 min-w-85 min-md-w-95">
+                {{ utilityService.setComma(utilityService.setDecimal(+applicantDetails?.serviceTotal + +applicantDetails?.taxAmtCalc)) }}
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Grand Total -->
+      <div class="fs-md-18 p-15 p-md-20 p-lg-30 mb-15">
+        <div class="row" *ngIf="reviewData?.isServiceAvailable">
+          <div class="col-5 col-sm col-md-5">{{ 'reviewAndPayment.formLabel.label12' | translate }}</div>
+          <div class="col-7 col-sm col-md-7 text-right pl-0 align-left">
+            <div class="c-brand-green">
+              <span class="d-inline-block">{{ reviewData?.currencyCode }}</span>
+              <span class="d-inline-block pl-5 min-w-85 min-md-w-95">{{ utilityService.setComma(reviewData?.totalAmount) }}</span>
+            </div>
+          </div>
+        </div>
+        <div class="row" *ngIf="reviewData?.isServiceAvailable && sessionService.tenent == 'thai'">
+          <div class="col-8 col-sm col-md-8">({{ 'reviewAndPayment.formLabel.label23' | translate }})</div>
+        </div>
+      </div>
+
+
+        <!-- Appointment Details -->
+        <div class="fs-md-18 p-15 p-md-20 p-lg-30 mb-15" *ngIf="sessionService.tenent == 'thai'">
+          <div class="row">
+            <div class="col-5 col-sm col-md-5">{{ 'reviewAndPayment.formLabel.label22' | translate }}</div>
+            <div class="col-7 col-sm col-md-7 text-right pl-0 align-left2">
+              <div class="c-brand-green">
+                <span class="d-inline-block">{{selectedDate}}</span>
+                <span class="d-inline-block pl-5 min-w-85 min-md-w-95">{{selectedTime}}</span>
+              </div>
+              <div class="c-brand-error" *ngIf="showAppointmentError">
+                <span>
+                  {{ 'commonSections.messages.errorMessages.message23' | translate }}
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+         <!-- Visa Fee Message Details  if route id is caribian then below content should be shown-->
+         <div class="fs-md-18 p-15 p-md-20 p-lg-30 mb-15" *ngIf="sessionService.tenent == 'ner' && sessionService.getStorageValue('temp_route_id') == 3">
+          <div class="row">
+            <ul class="pl-15 pl-md-20 pl-lg-30" style="list-style-type:none;">
+              <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para20' | translate"></li><br>
+              <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para21' | translate"></li>
+              <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para22' | translate"></li>
+              <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para23' | translate"></li>
+              <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para24' | translate"></li>
+              <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para25' | translate"></li>
+              <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para26' | translate"></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Start Medical insurance -->
+          <!-- <div style="margin-left: -30px;" class="pl-35">
+            <mat-checkbox class="mat-checkbox-brand ml-n35 pl-30 checkbox-form" [(ngModel)]="isMedicalInsurance" (change)="isMedicalInsurance = !isMedicalInsurance;enableMedicalInsurance()"></mat-checkbox>
+            <span class="span-insurance" [innerHTML]="'reviewAndPayment.pageDetails.para20' | translate"></span>
+          </div> -->
+        <!-- End Medical insurance -->       
+
+
+      <!-- Terms and Conditions -->
+      <ng-container *ngIf="allowForPayment; then showPayment; else hidePayment"> </ng-container>
+      <ng-template #showPayment>
+        <div
+          class="form-group mb-30"
+          [ngClass]="formSubmitAttempt && form.get('isDisclaimerAccepted')?.errors?.required ? 'form-error' : ''"
+        >
+          <div class="c-brand-error">
+            <span *ngIf="formSubmitAttempt && form.get('isDisclaimerAccepted')?.errors?.required">
+              {{ 'commonSections.messages.requiredMessages.message14' | translate }}
+            </span>
+          </div>
+          <div class="mb-10" *ngIf="showTC">{{ 'reviewAndPayment.customerT&C.label1' | translate }}</div>
+          <div *ngIf="sessionService.tenent == 'mt'">
+            <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para19' | translate"></li><br>              
+            <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para20' | translate"></li><br>            
+            <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para21' | translate"></li><br>         
+            <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para22' | translate"></li><br>     
+            <li class="pl-10" [innerHTML]="'reviewAndPayment.pageDetails.para23' | translate"></li><br> 
+            
+            <mat-checkbox class="mat-checkbox-brand ml-n35 pl-30 checkbox-form" formControlName="isDisclaimerAccepted" id="isDisclaimerAccepted"></mat-checkbox>
+            <!-- Terms and condition: external link -->
+            <span *ngIf="getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism); else termsText"
+              > <span [innerHTML]="'reviewAndPayment.pageDetails.para14' | translate"></span>
+              <span [innerHTML]="'reviewAndPayment.headerLabel.label7' | translate"></span>              
+              <span class="asterisk">*</span>
+            </span>
+            <ng-template #termsText>
+              <!-- Terms and condition: text -->
+              <span
+              [innerHTML]="'reviewAndPayment.pageDetails.para14' | translate">
+                <span class="asterisk">*</span>
+              </span>
+            </ng-template>
+          </div>
+          <div class="pl-35" *ngIf="sessionService.tenent != 'mt'">
+            <mat-checkbox class="mat-checkbox-brand ml-n35 checkbox-form" formControlName="isDisclaimerAccepted" id="isDisclaimerAccepted"></mat-checkbox>
+            <!-- Terms and condition: external link -->
+            <span *ngIf="getProductConfigFlags(CONSTANTS.GET_PRODUCT_CONFIG_FLAG.internalLoginMechanism); else termsText"
+              > <span [innerHTML]="'reviewAndPayment.pageDetails.para14' | translate"></span>
+              <span (click)="openTermsAndConditions()" class="c-brand-orange text-decoration-underline cursor-pointer">
+                {{ 'reviewAndPayment.headerLabel.label6' | translate }}
+              </span>
+              <span *ngIf="sessionService.tenent == 'qat'">
+                {{ 'reviewAndPayment.headerLabel.label8' | translate }}
+              </span>
+              <span *ngIf="sessionService.tenent == 'qat'" (click)="openPrivacyPolicy()" class="c-brand-orange text-decoration-underline cursor-pointer">
+                {{ 'reviewAndPayment.headerLabel.label9' | translate }}
+              </span>
+              <span [innerHTML]="'reviewAndPayment.headerLabel.label7' | translate"></span>              
+              <span class="asterisk">*</span>
+            </span>
+            <ng-template #termsText>
+              <!-- Terms and condition: text -->
+              <span
+              [innerHTML]="'reviewAndPayment.pageDetails.para14' | translate">
+                <span class="asterisk">*</span>
+              </span>
+            </ng-template>
+          </div>
+        </div>
+        <span *ngIf="sessionService.tenent == 'thai'">
+          <div class="form-group mb-30" [ngClass]="formSubmitAttempt && form.get('isDisclaimerAccepted1')?.errors?.required ? 'form-error' : ''"
+          >
+          <div class="c-brand-error">
+            <span *ngIf="formSubmitAttempt && form.get('isDisclaimerAccepted1')?.errors?.required">
+              {{ 'commonSections.messages.requiredMessages.message13' | translate }}
+            </span>
+          </div>
+        <div class="mb-10"><mat-checkbox class="mat-checkbox-brand checkbox-form" formControlName="isDisclaimerAccepted1" id="isDisclaimerAccepted1"></mat-checkbox>
+          <!-- Terms and condition: external link -->
+          <span [innerHTML]="'reviewAndPayment.pageDetails.para18' | translate"></span><span class="asterisk">*</span></div></div>
+
+          <div
+          class="form-group mb-30"
+          [ngClass]="formSubmitAttempt && form.get('isDisclaimerAccepted2')?.errors?.required ? 'form-error' : ''"
+          >
+          <div class="c-brand-error">
+            <span *ngIf="formSubmitAttempt && form.get('isDisclaimerAccepted2')?.errors?.required">
+              {{ 'commonSections.messages.requiredMessages.message13' | translate }}
+            </span>
+          </div>
+          <div class="mb-10"><mat-checkbox class="mat-checkbox-brand checkbox-form" formControlName="isDisclaimerAccepted2" id="isDisclaimerAccepted2"></mat-checkbox>
+          <!-- Terms and condition: external link -->
+          <span [innerHTML]="'reviewAndPayment.pageDetails.para19' | translate"></span><span class="asterisk">*</span></div></div>
+
+          <div
+          class="form-group mb-30"
+          [ngClass]="formSubmitAttempt && form.get('isDisclaimerAccepted3')?.errors?.required ? 'form-error' : ''"
+          >
+          <div class="c-brand-error">
+            <span *ngIf="formSubmitAttempt && form.get('isDisclaimerAccepted3')?.errors?.required">
+              {{ 'commonSections.messages.requiredMessages.message13' | translate }}
+            </span>
+          </div>
+          <div class="mb-10"><mat-checkbox class="mat-checkbox-brand checkbox-form" formControlName="isDisclaimerAccepted3" id="isDisclaimerAccepted3"></mat-checkbox>
+          <!-- Terms and condition: external link -->
+          <span [innerHTML]="'reviewAndPayment.pageDetails.para20' | translate"></span><span class="asterisk">*</span></div></div>
+
+          <div
+          class="form-group mb-30"
+          [ngClass]="formSubmitAttempt && form.get('isDisclaimerAccepted4')?.errors?.required ? 'form-error' : ''"
+          >
+          <div class="c-brand-error">
+            <span *ngIf="formSubmitAttempt && form.get('isDisclaimerAccepted4')?.errors?.required">
+              {{ 'commonSections.messages.requiredMessages.message13' | translate }}
+            </span>
+          </div>
+          <div class="mb-10"><mat-checkbox class="mat-checkbox-brand checkbox-form" formControlName="isDisclaimerAccepted4" id="isDisclaimerAccepted4"></mat-checkbox>
+          <!-- Terms and condition: external link -->
+          <span [innerHTML]="'reviewAndPayment.pageDetails.para21' | translate"></span><span class="asterisk">*</span></div></div>
+        </span>
+        <div class="mb-10">{{ 'reviewAndPayment.pageDetails.para15' | translate }}</div>
+        <div class="mb-10" *ngIf="sessionService.tenent == 'gnq' || sessionService.tenent == 'se' || sessionService.tenent == 'qat' ">
+          {{ 'reviewAndPayment.pageDetails.para19' | translate }} 
+         </div>
+        <div class="form-group" *ngIf="isPrivacyCheckBoxVisible">
+          <div
+          class="form-group mb-30"
+          [ngClass]="formSubmitAttempt && form.get('isPrivacyAccepted')?.errors?.required ? 'form-error' : ''"
+        >
+          <div class="c-brand-error">
+            <span *ngIf="formSubmitAttempt && form.get('isPrivacyAccepted')?.errors?.required">
+              {{ 'commonSections.messages.requiredMessages.message13' | translate }}
+            </span>
+          </div>
+          <mat-checkbox class="mat-checkbox-brand checkbox-form" formControlName="isPrivacyAccepted" #check>
+            <span class="span-iagree">{{ 'reviewAndPayment.pageDetails.para16' | translate }}</span>
+            <span *ngIf="sessionService.tenent == 'gnq' || sessionService.tenent == 'ner' || sessionService.tenent == 'se'  || sessionService.tenent == 'qat'" class="asterisk">*</span>
+          </mat-checkbox>
+        </div>
+        </div>
+      </ng-template>
+      <ng-template #hidePayment>
+        <div class="pl-15 pl-md-20 pl-lg-30 c-brand-error">{{ 'reviewAndPayment.pageDetails.para17' | translate }}</div>
+      </ng-template>
+    </mat-card>
+    <mat-card class="form-card p-0 border-0 shadow-none">
+      <div class="row">
+        <div class="col-12 col-sm-6 mt-20">
+          <button mat-stroked-button class="btn mat-btn-lg btn-block btn-outline-brand-orange" (click)="routePrevious()">
+            {{ 'commonSections.buttons.button8' | translate }}
+          </button>
+        </div>
+        <div class="col-12 col-sm-6 mt-20" *ngIf="allowForPayment">
+          <button
+            class="btn btn-lg btn-block btn-brand-orange cursor-pointer"
+            tabindex=""
+            (click)="openAddDisclaimerModal()"
+          >
+            {{ 'reviewAndPayment.buttons.button6' | translate }}
+          </button>
+        </div>
+        <div class="col-12 col-sm-6 mt-20" *ngIf="!allowForPayment">
+          <button class="btn btn-lg btn-block btn-brand-orange cursor-pointer" tabindex="" (click)="navigateToModule()">
+            {{ 'reviewAndPayment.buttons.button3' | translate }}
+          </button>
+        </div>
+      </div>
+    </mat-card>
+  </form>
+</section>

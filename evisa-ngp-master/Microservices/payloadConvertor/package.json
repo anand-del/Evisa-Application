@@ -1,0 +1,21 @@
+{
+  "name": "payloadconvertor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-xml-bodyparser": "^0.3.0",
+    "fs": "0.0.1-security",
+    "request": "^2.88.2",
+    "stream": "0.0.2",
+    "timers": "^0.1.1",
+    "xml": "^1.0.1",
+    "xml2js": "^0.6.2"
+  }
+}

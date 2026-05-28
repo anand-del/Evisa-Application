@@ -1,0 +1,968 @@
+{
+  "header": {
+    "headerLabel": {
+      "label1": "Dashboard",
+      "label2": "Dashboard",
+      "label3": "Logout",
+      "label4": "Document Details",
+      "label5": "Passport Details",
+      "label6": "Travel Details",
+      "label7": "Employment Details",
+      "label8": "Review and Payment",
+      "label9": "Eligibility Criteria",
+      "label10": "Additional Details"
+    },
+    "pageDetails": {
+      "pageTitle1": "Qatar | Jusour | Official partner of the Government"
+    }
+  },
+  "footer": {
+    "pageDetails": {
+      "para2": "Local Time in",
+      "para1": "AR-",
+      "para3": "Jusour Group. All Rights Reserved. ISO 23026 compliant information"
+    }
+  },
+  "login": {
+    "headerLabel": {
+      "label1": "Login"
+    },
+    "formLabel": {
+      "label1": "Email",
+      "label2": "OTP"
+    },
+    "pageDetails": {
+      "para1": "Login with your registered Email ID by generating an one-time password (OTP) on your registered Email Id",
+      "para2": "Haven’t signed up yet?",
+      "para3": ""
+    },
+    "buttons": {
+      "button1": "Send OTP",
+      "button2": "Resend OTP",
+      "button3": "Generate OTP",
+      "button4": "Regenerate OTP",
+      "button5": "Forgot Password",
+      "button6": "Track Status"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Please check your internet connection"
+      },
+      "infoMessages": {
+        "message1": "You can login back into your application using your email address and OTP, which will be sent to your registered email address",
+        "message2": "You have exceeded the maximum attempts of OTP. Please wait for next 30 mins and try again."
+      },
+      "apiErrorMessages": {
+        "message1": "You are not registered. Please click ",
+        "message2": "Sign Up",
+        "message3": " to register this email address",
+        "message4": "Please enter an OTP sent on your registered Email Id",
+        "message5": "You are not registered. Please click Sign Up to register this email address",
+        "message6": "Invalid OTP/Password"
+      }
+    }
+  },
+  "onBoarding": {
+    "headerLabel": {
+      "label1": "Sign-up and Start Application",
+      "label2": "Secondary applicant details",
+      "label3": "Additional Applicant Details"
+    },
+    "formLabel": {
+      "label1": "Email address",
+      "label2": "Mobile number",
+      "label3": "Primary Applicant",
+      "label4": "Secondary Applicant",
+      "label5": "First Name",
+      "label6": "Last Name",
+      "label7": "OTP",
+      "label8": "Date Of Birth"
+    },
+    "pageDetails": {
+      "para1": "Help us guide you through the visa application process that’s right for you!",
+      "para2": "By clicking sign-up, you agree to Jusour’s <a class='c-brand-orange text-decoration-underline' href='{{href}}/terms-and-conditions?language={{langCode}}' target='_blank'>Terms & Conditions</a>, <a class='c-brand-orange text-decoration-underline' href='{{href}}/privacy-policy?language={{langCode}}' target='_blank'>Privacy Policy</a> and <a class='c-brand-orange text-decoration-underline' href='{{href}}/cookie-policy?language={{langCode}}' target='_blank'>Cookie Policy</a>",
+      "para3": "Already have an account?"
+    },
+    "buttons": {
+      "button1": "Send OTP",
+      "button2": "Resend OTP",
+      "button3": "Generate OTP",
+      "button4": "Regenerate OTP",
+      "button5": "Forgot Password",
+      "button6": "Track Status"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Email already exists",
+        "message2": "User already exists"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "User already exists. Please log in through your registered email Id",
+        "message2": "You can login into your application at anytime in future through an OTP which will be sent on your registered Email Id"
+      }
+    }
+  },
+  "trackApplication": {
+    "headerLabel": {
+      "label1": "Track Application",
+      "label2": "Application Details",
+      "label3": "Qatar EVisa Tracking System"
+    },
+    "formLabel": {
+      "label1": "Reference Number",
+      "label2": "Order ID",
+      "label3": "Group Id",
+      "label4": "Visa Category",
+      "label5": "Visa Type",
+      "label6": "Status",
+      "label7": "Passport Number",
+      "label8": "Date Of Birth",
+      "label9": "Applicant Name",
+      "label10": "Date of Visa Issuance",
+      "label11": "Visa Number",
+      "label12": "Date of Visa Expiry",
+      "label13": "Number Of Entries",
+      "label14": "Entry Date",
+      "label15": "Exit Date"
+    },
+    "pageDetails": {
+      "para1": "Please enter below details to track your application.",
+      "para2": "To view your Application"
+    },
+    "buttons": {
+      "button1": "Submit",
+      "button2": "Track Another Application"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "patternMessages": {
+        "webrefno": "Please enter a valid Order Reference No"
+      }
+    }
+  },
+  "eligibilityCriteria": {
+    "headerLabel": {
+      "label1": "Eligibility Criteria"
+    },
+    "formLabel": {
+      "label1": "Nationality",
+      "label2": "Visa Category",
+      "label3": "Are you a resident in Qatar?",
+      "label4": "Talent Visa Type",
+      "label5": "Enterprenuer Visa Type",
+      "label6": "Is the applicant under individual Sponsorship or Company Sponsorship",
+      "label7": "Is your latest job contract valid or expired?",
+      "label8": "Do you have an Authenticated Educational Degree or Sectoral Endorsement Letter?",
+      "label9": "Is the applicant under Individual Sponsorship or Company Sponsorship",
+      "label10": "Is your latest job contract valid or expired?",
+      "label11": "Name of the Business",
+      "label12": "The activity Sector",
+      "label13": "Estimated Budget for the Business plan (in USD)",
+      "label18": "The Name of the Business Incubator",
+      "label14": "Business Plan Description",
+      "label15": "Funding Entity Name",
+      "label16": "Funding Entity Country ",
+      "label17": "Interest Rate (in %)",
+      "label19": "Please enter your Qatar ID number",
+      "label20": "Enter the Unique Incubator's Approval Code",
+      "label21": "Enter Unique Talent Endorsement Code"
+    },
+    "pageDetails": {
+      "para1": "",
+      "para2": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "It is the code generated by Jusour’s portal once you receive an approval from a Qatar-Based business Incubator",
+        "message2": "It is the code generated by Jusour’s portal once you receive an endorsement of your talent"
+      }
+    }
+  },
+  "documentUpload": {
+    "headerLabel": {
+      "label1": "Upload Document",
+      "label2": "Delete Document",
+      "label3": "Replace Document",
+      "label4": "Preview",
+      "label5": "Preview Document"
+    },
+    "formLabel": {
+      "label1": "Passport Bio Page",
+      "label2": "Passport Cover",
+      "label3": "Photo",
+      "label4": "Arrival Flight",
+      "label5": "Departure Flight",
+      "label6": "Accommodation",
+      "label7": "Copy information from"
+    },
+    "pageDetails": {
+      "para1": "Please upload the required documents",
+      "para2": "{{fileTypes}} files upto {{allowedMaxFileSize}} MB",
+      "para3": "PDF files upto {{filesize}} MB",
+      "para4": "If your arrival and departure tickets are in the same PDF file, please tick the checkbox.",
+      "para5": "Click to see the sample file",
+      "para6": "Are you sure you want to delete document?",
+      "para7": "Are you sure you want to replace document?",
+      "para8": "Are you sure you want to upload a different departure document",
+      "para9": "Are you sure you want to upload a different arrival document",
+      "para10": "<span>I have read the </span><span class=''c-brand-orange text-decoration-underline cursor-pointer''>instructions</span> specific to each\n        application type."
+    },
+    "buttons": {
+      "button1": "Choose file",
+      "button2": "Replace file",
+      "button3": "Add More Files"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Document Uploaded Successfully."
+      },
+      "errorMessages": {
+        "message1": "Please select document of {{fileTypes}} type and of size upto {{allowedMaxFileSize}} MB",
+        "message2": "Please choose only 1 file.",
+        "message3": "Document already uploaded. Please delete existing document first.",
+        "message4": "Invalid file name",
+        "message5": "Please upload the document before proceeding",
+        "message6": "Please select only one document to upload"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+        "message1": "Unable to process document"
+      }
+    }
+  },
+  "passportDetails": {
+    "headerLabel": {
+      "label1": "Passport Details"
+    },
+    "formLabel": {
+      "label1": "Passport Type",
+      "label2": "Passport Number",
+      "label3": "Passport Issue Date",
+      "label4": "Passport Expiry Date",
+      "label5": "Passport Place of Issue",
+      "label6": "Given Name",
+      "label7": "Middle Name",
+      "label8": "Third Name",
+      "label9": "Fourth Name",
+      "label10": "Last Name/ Father name",
+      "label11": "Date Of Birth",
+      "label12": "Birth Country",
+      "label13": "Gender",
+      "label14": "Marital Status"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Please enter valid passport expiry date"
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "travelDetails": {
+    "headerLabel": {
+      "label1": "Travel Details"
+    },
+    "formLabel": {
+      "label1": "Date of Arrival in Qatar",
+      "label2": "Date of Departure from Qatar",
+      "label3": "Border of first entry",
+      "label4": "Port Of Entry"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Departure Date cannot be more than 15 days from Arrival Date",
+        "message2": "Departure Date should be after the Arrival date & cannot be more than 90 days from Arrival Date",
+        "message3": "Departure Date should be current date or after the current date",
+        "message4": "Arrival date should be 30 days before the Passport Expiry Date  ",
+        "message5": "The Date of Entry can't be before the visa issuance date",
+        "message6": "You can apply for visa if you are travelling within 30 Days",
+        "message7": "Length Of Stay cannot be Zero",
+        "message8": "Please select valid date",
+        "message9": "Arrival Date should be same or before departure date",
+        "message10": "The Date of Entry should be 6 months before the Passport Expiry Date and up to 1 year from the current date",
+        "message11": "Maximum length of stay can be greater than 30 days"
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "reviewAndPayment": {
+    "headerLabel": {
+      "label1": "Review and Payment",
+      "label2": "All available services",
+      "label3": "Application Summary",
+      "label4": "Add-on Services",
+      "label5": "Your services",
+      "label6": "Terms and Conditions",
+      "label7": "",
+      "label8": "And",
+      "label9": "Privacy policy"
+    },
+    "formLabel": {
+      "label1": "Services",
+      "label2": "Unit Cost",
+      "label3": "Total",
+      "label4": "Total Cost",
+      "label5": "Express Visa Service",
+      "label6": "SMS Service",
+      "label7": "Applicant-",
+      "label8": "Review my application",
+      "label10": "VFS Service Fee",
+      "label11": "Add-on Services",
+      "label12": "Grand Total",
+      "label13": "Passport No:",
+      "label14": "Departure Date",
+      "label15": "Express Visa Service",
+      "label16": "VAS Details",
+      "label17": "per person",
+      "label18": "SMS Service",
+      "label19": "THB",
+      "label20": "Arrival Date",
+      "label21": "Inclusive of"
+    },
+    "pageDetails": {
+      "para1": "The service provides swifter visa decision - Visa approval within 24 hours",
+      "para2": "The service will update the users on the status of their visa application",
+      "para3": "The details of the services..",
+      "para4": "It has been already added for you; If you want to remove it, please edit it in the Application Summary section",
+      "para5": "Please note you need to add this for all applicants in your group",
+      "para14": "I accept the",
+      "para15": "\"I am aware of and consent to the following: any personal data concerning me which appear on this visa application form will be supplied to the relevant authorities in Qatar and processed by those authorities, if necessary, for the purposes of a decision on my visa application. I declare that to the best of my knowledge all particulars supplied by me are correct and complete. I am aware that any false statements will lead to my application being rejected or to the annulment of a visa already granted and may also render me liable to prosecution under the law of the Qatar State which deals with the application. I undertake to leave the territory of Qatar upon the expiry of the visa, if granted. I have been informed that possession of a visa is only one of the prerequisites for entry into the territory of Qatar. The mere fact that a visa has been granted to me does not mean that I will be entitled to compensation if I fail to comply with the relevant provisions of the laws of Qatar. The prerequisites for entry will be checked again on entry into the territory of Qatar\"",
+      "para19": "\"In accordance with Law 1/2016 on the Protection of Personal Data, and Law 2/2016 on the Conservation of Data in Electronic Communications and Communication Networks, the rights and freedoms of people in especially with regard to the treatment of the personal data provided.\"",
+      "para16": "I agree",
+      "para17": "Please complete mandatory details for all applicants",
+      "para18": "I confirm that all the information provided on visa application has been checked by me and is correct.",
+      "para20": "I want to include individual medical insurance in Qatar for 3 months from the date of entry."
+    },
+    "buttons": {
+      "button1": "Remove",
+      "button2": "Add",
+      "button3": "Next",
+      "button4": "Accept",
+      "button5": "Read more",
+      "button6": "Continue to Payment",
+      "button7": "Edit services"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Please upload all document and click on 'Save and continue' button"
+      },
+      "infoMessages": {
+        "message1": "This includes",
+        "message2": "Express Visa",
+        "message3": "&",
+        "message4": "SMS Services",
+        "message5": "This includes taxes of",
+        "message6": "Includes Express Visa Service",
+        "message7": "Includes SMS Service",
+        "message8": "Includes Express Visa & SMS Service"
+      },
+      "apiErrorMessages": {
+        "message1": "Cut off time for Same Day Visa is over. Please select Next Day Visa or Regular Visa",
+        "message2": "The date of entry can't be before the visa issuance date"
+      }
+    }
+  },
+  "additionalDetails": {
+    "headerLabel": {
+      "label1": "Additional Details"
+    },
+    "formLabel": {
+      "label1": "Email Address",
+      "label2": "Contact Number",
+      "label3": "Current Residential Address 1",
+      "label4": "Current Residential Address 2",
+      "label5": "Country of Residence",
+      "label6": "Address in Qatar Line 1",
+      "label7": "Address in Qatar Line 2",
+      "label8": "Name of Contact in Qatar",
+      "label9": "Address of Contact in Qatar",
+      "label10": "Telephone number of Contact in Qatar",
+      "label11":"Language"
+    },
+    "pageDetails": {
+    },
+    "buttons": {
+      "button1": "Add Applicant",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": "Valid from must be before valid to date",
+        "message2": "Valid to must be after valid from date"
+      },
+      "infoMessages": {
+        "message1": ""
+      },
+      "apiErrorMessages": {
+      }
+    }
+  },
+  "reviewDetails": {
+    "headerLabel": {
+      "label1": "Applicant Summary",
+      "label2": "Contact Details"
+    },
+    "formLabel": {
+      "label1": ""
+    },
+    "pageDetails": {
+      "para1": "",
+      "para2": ""
+    },
+    "buttons": {
+      "button1": "Edit",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "dashboard": {
+    "headerLabel": {
+      "label1": "Apply for Mustaqel VISA to Qatar",
+      "label2": "In Progress Application(s)",
+      "label3": "Active application(s)",
+      "label4": "Previous application(s)",
+      "label5": "Delete Applicant"
+    },
+    "formLabel": {
+      "label1": "In Progress",
+      "label2": "Reference number",
+      "label3": "Applicants",
+      "label5": "{{findStatusIndex}} of {{totalModules}} steps complete",
+      "label6": "Applicant-",
+      "label7": "Booking No",
+      "label8": "Applicant GroupId",
+      "label9": "Ref No"
+    },
+    "pageDetails": {
+      "para1": "Complete",
+      "para2": "EVOA Approved",
+      "para3": "Document Pending",
+      "para5": "Payment Pending",
+      "para6": "Are you sure you want to delete this applicant?",
+      "para7": "Download Payment Reciept",
+      "para8": "Download Visa",
+      "para9": "Do you want to start a new Visa Application?",
+      "para10": "Download Documents",
+      "para11": "Download VAF",
+      "para12": "Please confirm all the details are as per the information shared by you",
+      "para13": "Are you sure you want to delete "
+    },
+    "buttons": {
+      "button1": "Delete",
+      "button2": "Apply for Visa"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "No Application(s) Found."
+      }
+    }
+  },
+  "paymentConfirmation": {
+    "headerLabel": {
+      "label1": ""
+    },
+    "formLabel": {
+      "label1": "Payment Details",
+      "label2": "Visa Application Number:",
+      "label3": "Transaction Id:",
+      "label4": "Total Transaction Amount : "
+    },
+    "pageDetails": {
+      "para1": "Your Payment has been successful",
+      "para2": "Thank you for completing the Visa application process.You will receive a confirmation email shortly",
+      "para3": "We will email you with the results of your application within the next few days. You can also check the status of application at any time ",
+      "para4": "here",
+      "para5": "If you have any queries or concerns, please",
+      "para6": " Contact Us.",
+      "para7": "Please to",
+      "para8": "Close",
+      "para9": "Click here",
+      "para19": " give us your feedback",
+      "para20": "If you have any queries or concerns, please <a class='c-brand-orange text-decoration-underline' href='{{href}}/contact-us' target='_self'>Contact Us</a>"
+    },
+    "buttons": {
+      "button1": "Please retry",
+      "button2": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": "We regret to inform you that your online payment transaction could not be completed successfully."
+      }
+    }
+  },
+  "paymentGateway": {
+    "headerLabel": {
+      "label1": "Billing Address",
+      "label2": "Payment"
+    },
+    "formLabel": {
+      "label1": "Contact Number",
+      "label2": "Email Address",
+      "label3": "Street Address",
+      "label4": "Country",
+      "label5": "Postal / Pin Code",
+      "label6": "State",
+      "label7": "City / Town"
+    },
+    "tabLabel": {
+      "label1": "Credit/Debit Card",
+      "label2": "Debit Card",
+      "label3": "Internet Banking",
+      "label4": "Wallets"
+    },
+    "tabFormLabel": {
+      "label1": "Card Number",
+      "label2": "Enter card number",
+      "label3": "Card Expiry",
+      "label4": "MM",
+      "label5": "YY",
+      "label6": "CVV Number",
+      "label7": "Last three digits behind the card",
+      "label8": "Card Holder's Name",
+      "label9": "Enter the name on the card"
+    },
+    "messages": {
+      "errorMessages": {
+        "message1": "Please enter a valid card number",
+        "message2": "Please enter a valid expiry date",
+        "message3": "Please enter a valid cvv code"
+      }
+    }
+  },
+  "commonSections": {
+    "headerLabel": {
+      "label1": "Your Session is About to Expire!",
+      "label2": "Confirmation"
+    },
+    "formLabel": {
+      "label1": "Select",
+      "label2": "Enter value",
+      "label3": "DD/MM/YYYY",
+      "label4": "Select Country-Code"
+    },
+    "placeHolder": {
+      "label1": "Enter first name",
+      "label2": "Enter last name",
+      "label3": "Enter email id",
+      "label4": "+91",
+      "label5": "Mobile number",
+      "label6": "Nationality",
+      "label7": "Residency country",
+      "label8": "Country of application",
+      "label9": "Visa category",
+      "label10": "Visa type",
+      "label11": "Passport sample",
+      "label12": "Enter given name",
+      "label13": "Enter surname",
+      "label14": "Gender",
+      "label15": "Date of birth",
+      "label16": "Country of birth",
+      "label17": "Nationality at Birth",
+      "label18": "Nationality",
+      "label19": "Passport type",
+      "label20": "Enter passport number",
+      "label21": "Expiry date of Passport",
+      "label22": "Issuing Authority",
+      "label23": "Enter permanent address",
+      "label24": "Proposed date of entry",
+      "label25": "Enter proposed Length of Stay (in days)",
+      "label26": "Enter proposed temporary address",
+      "label27": "Enter Hosting organization or individual in Dubai",
+      "label28": "Enter name of hosting organization",
+      "label29": "Enter address of hosting organization/individual",
+      "label30": "Enter hosting individual (Full Name)",
+      "label31": "Enter relationship to the applicant",
+      "label32": "Purpose of entry",
+      "label33": "Have you ever visited",
+      "label34": "Enter name and address of employer",
+      "label35": "Religion",
+      "label38": "Enter current occupation/profession",
+      "label39": "Enter OTP",
+      "label40": "Enter reference number",
+      "label41": "Country Code",
+      "label42": "Number"
+    },
+    "pageDetails": {
+      "para1": "Your session is expiring soon.",
+      "para2": "Are you sure you want to delete?",
+      "para3": "oops! page not found",
+      "para4": "Copy information from {{applicantName}}",
+      "para5": ""
+    },
+    "buttons": {
+      "button1": "Stay Connected",
+      "button2": "Logout",
+      "button3": "Cancel",
+      "button4": "Confirm",
+      "button5": "Login",
+      "button6": "Sign In",
+      "button7": "Sign Up",
+      "button8": "Go Back",
+      "button9": "Save and Continue",
+      "button10": "Save and continue later",
+      "button11": "Save and Add Applicant",
+      "button12": "Save as Draft",
+      "button13": "Save Application as Draft",
+      "button14": "Yes",
+      "button15": "No",
+      "button16": "Save",
+      "button17": "View",
+      "button18": "Replace",
+      "button19": "Continue",
+      "button20": "Preview",
+      "button21": "Apply Now",
+      "button22": "Proceed to pay",
+      "button23": "Please retry",
+      "button24": "Ok",
+      "button25": "Click here to upload pending documents",
+      "button27": "Let's get started",
+      "button28": "Submit",
+      "button29": "Validate Code"
+    },
+    "messages": {
+      "successMessages": {
+        "message1": "Application saved as Draft successfully"
+      },
+      "errorMessages": {
+        "message1": "Passport issue date should be less than Passport expiry date",
+        "message2": "Visa can be applied for stay upto 15 days",
+        "message3": "Departure time should be after Arrival time",
+        "message4": "Please complete mandatory details for all applicants",
+        "message5": "OTP length must be 6 digits",
+        "message6": "OTP must be a number",
+        "message7": "Arrival datetime of all applicants must be equal or greater than current datetime",
+        "message8": "Arrival time must be equal or after current time",
+        "message9": "Passport Expiry Date should be One Month after Arrival Date",
+        "message10": "Date of Birth should be before current date",
+        "message11": "Passport issue date should be after Date Of Birth and before Current Date",
+        "message12": "Date of birth should be before Passport issue date",
+        "message13": "Minor age cannot be more than 18",
+        "message14": "Passport Expiry Date should be after Passport Issue Date",
+        "message15": "Passport Expiry Date should be at least 6 months after the current date",
+        "message16": "Passport Issue Date should be before current date",
+        "message17": "Date Of Birth should be before the current date",
+        "message18": "Please correct the information",
+        "message19": "Please enter a valid Date of Birth",
+        "message20": "Please enter a valid Proposed Date of Entry",
+        "message21": "Please enter a valid Expiry Date of Passport",
+        "message22": "Passport Expiry Date should be 6 months after the Possible Exit Date",
+        "message23": "Please enter valid date above 18 years",
+        "message24": "Please enter a valid Last Name/ Father name",
+        "message25": "Please enter a valid place of birth",
+        "message26": "Please enter a valid father's name",
+        "message27": "Please enter a valid mother's name",
+        "message28": "Please enter a valid spouse's name",
+        "message29": "Please enter a valid spouse maiden name",
+        "message30": "Please enter a valid spouse's First name",
+        "message31": "Please enter a valid spouse's Date of birth",
+        "message32": "Please enter a valid spouse's place of birth",
+        "message33": "Please enter a valid address",
+        "message34": "Please enter a valid issued by",
+        "message35": "Please enter a valid occupation",
+        "message36": "Please enter a valid Employer Name",
+        "message37": "Please enter a valid Employer Address",
+        "message38": "Please enter a valid Permit Number",
+        "message39": "Please enter a valid reason",
+        "message40": "Please enter a valid Emergency contact name - 1",
+        "message41": "Please enter a valid Emergency contact number 1",
+        "message42": "Please enter a valid Emergency contact name - 2",
+        "message43": "Please enter a valid Emergency contact number 2",
+        "message44": "Kindly enter valid Nationality",
+        "message45": "Kindly enter valid Visa Category",
+        "message46": "Kindly enter valid Are you a resident in Qatar?",
+        "message47": "Kindly enter valid Talent Visa Type",
+        "message48": "Kindly enter valid Entreprenuer Visa Type",
+        "message49": "Kindly enter valid Is the applicant under Individual Sponsorship or Company Sponsorship",
+        "message50": "Kindly enter valid Do you have an Authenticated Educational Degree or Sectoral Endorsement Letter?",
+        "message51": "Kindly enter valid Is your latest job contract valid or expired?",
+        "message52": "Kindly enter valid Business plan name",
+        "message53": "Kindly enter valid Business plan sector",
+        "message54": "Kindly enter valid Estimated budet for the Business sector",
+        "message55": "Kindly enter valid Business Plan Description",
+        "message56": "Kindly enter valid Funding entity Name",
+        "message57": "Kindly enter valid Funding Entity Country",
+        "message58": "Kindly enter valid Interest Rate",
+        "message59": "Kindly enter valid Profession/Occupation",
+        "message60": "Kindly enter valid Name of Previous Organisation",
+        "message61": "Kindly enter valid address of previous organisation",
+        "message62": "Kindly enter valid Contact Number of Previous Organisation",
+        "message63": "Kindly enter valid Name of Sponsor in Qatar",
+        "message64": "Kindly enter valid Address of Sponsor in Qatar",
+        "message65": "Kindly enter valid Contact Number of Sponsor in Qatar",
+        "message66": "Kindly enter valid Brief about the company and products/services offers",
+        "message67": "Kindly enter valid added value that the project offers",
+        "message68": "Kindly enter valid Business investments",
+        "message69": "Kindly enter valid Establishment & Operation cost",
+        "message70": "Kindly enter valid Funding sources for the project",
+        "message71": "Kindly enter valid Current Residential Address 1",
+        "message72": "Kindly enter valid Current Residential Address 2",
+        "message73": "Kindly enter valid Address in Qatar Line 1",
+        "message74": "Kindly enter valid Address in Qatar Line 2",
+        "message75": "Kindly enter valid Name of contact in Qatar",
+        "message76": "Kindly enter valid Address of contact in Qatar",
+        "message77": "Kindly enter valid Telephone number of contact in Qatar",
+        "message78": "Kindly enter valid Language",
+        "message79": "Kindly enter valid email",
+        "message80": "Kindly enter valid country of residence",
+        "message81": "Kindly enter valid Issue date",
+        "message82": "Kindly enter valid The Name of the Business Incubator"
+      },
+      "infoMessages": {
+        "message1": "",
+        "message2": "Please click on Save and Continue to save the information"
+      },
+      "patternMessages": {
+        "message1": "Please enter a valid Email Id",
+        "message2": "Please enter a valid Home Address",
+        "message3": "Please enter a valid state or city",
+        "message4": "Please enter a valid Given Name",
+        "message5": "Please enter a valid name and address",
+        "message6": "Please enter a valid Place of birth",
+        "message7": "Please enter a valid Mobile Number",
+        "message8": "Please enter a valid Mother Name",
+        "message9": "Please enter a valid Former first name",
+        "message10": "Please enter a valid Middle Name",
+        "message11": "Please enter a valid Birth Place",
+        "message12": "Please enter a valid Last Name/ Father Name",
+        "message13": "Please enter a valid Former surname",
+        "message14": "Please enter a valid Place of Issue",
+        "message15": "Please enter or select valid Passport Issue Date",
+        "message16": "Please enter or select valid Passport Expiry date",
+        "message17": "Please enter a valid Passport Number",
+        "message18": "Please enter a valid Education",
+        "message19": "Please enter a valid next city",
+        "message20": "Please enter a valid data",
+        "message21": "Please enter a valid Pincode",
+        "message22": "Entered value can be max 30 characters long",
+        "message23": "Entered value should be more than 1 character long",
+        "message24": "Entered value can be max 50 characters long",
+        "message25": "Entered value can be max 12 numbers long",
+        "message26": "Entered value should be more than 4 character long",
+        "message27": "Entered value should be more than 7 character long",
+        "message28": "Only numeric values are allowed",
+        "message29": "Please enter a valid Passport Place of Issue",
+        "message30": "Entered value can be max 9 characters long",
+        "message31": "Entered value can be max 12 numbers long",
+        "message32": "Entered value should be more than 7 character long",
+        "message33": "Please enter valid Phone Number",
+        "message34": "Please enter a valid Address Details",
+        "message35": "Please enter a valid Proposed temporary address in Dubai",
+        "message36": "Please enter a valid Address of Hosting Organization/Individual",
+        "message37": "Please enter a valid Name",
+        "message38": "Please enter a valid Name of Hosting Organization",
+        "message39": "Please enter a valid Relationship",
+        "message40": "Please enter a valid Length of Stay",
+        "message41": "Please enter a valid Current Occupation/Profession",
+        "message42": "Please enter a valid Country Code",
+        "message43": "Please enter a valid Country",
+        "message44": "Please enter a valid State",
+        "message45": "Please enter a valid City / Town",
+        "message46": "Please enter a valid OTP",
+        "message47": "Please enter a valid Father Name",
+        "message48": "Please enter a valid Husband Name",
+        "message49": "Please enter a valid Marital Status",
+        "message50": "Please enter a valid Travel Document",
+        "message51": "Please enter a valid Flat / Villa No.",
+        "message52": "Please enter a valid Floor",
+        "message53": "Please enter a valid Building / Villa",
+        "message54": "Please enter a valid Street Address",
+        "message55": "Please enter a valid City",
+        "message56": "Entered value can be max 20 characters long",
+        "message57": "Please enter a valid First Name",
+        "message58": "Please enter a valid Middle Name",
+        "message59": "Please enter a valid spouse date of birth",
+        "message60": "Please enter a valid Employer Name",
+        "message61": "Please enter a valid Employer Address",
+        "message62": "Please enter valid means of support",
+        "message63": "Please select country code",
+        "message64": "Please enter valid telephone Number",
+        "message65": "Please enter valid details",
+        "message66": "Entered value can be max 25 characters long",
+        "message67": "Entered value can be max 11 numbers long",
+        "message68": "Entered value can be max 100 characters long",
+        "message69": "Please enter a valid Qatar Id"
+      },
+      "requiredMessages": {
+        "message1": "Mandatory field cannot be left blank",
+        "message2": "Please select Nationality",
+        "message3": "Please select country of application",
+        "message4": "Please select country of residence",
+        "message5": "Please select purpose of visit",
+        "message6": "Please select occupation",
+        "message7": "Please select yearly income",
+        "message8": "Please select gender",
+        "message9": "Please select date of birth",
+        "message10": "Please select valid Passport issue date",
+        "message11": "Please select valid Passport expiry date",
+        "message12": "Please fill all the mandatory details to proceed",
+        "message13": "Cannot continue without tick the box!",
+        "message14": "Accept Terms and Conditions and Privacy Policy to proceed for payment."
+      },
+      "apiErrorMessages": {
+        "message1": "Oops! something went wrong, Please try again or contact Administrator.",
+        "message2": "Account has been locked. An email has been sent to your registered Email Id",
+        "message3": "Your account has been activated. Please login",
+        "message4": "Account Already Activated"
+      }
+    }
+  },
+  "accommodationDetails": {
+    "headerLabel": {
+      "label1": "Employment Details"
+    },
+    "formLabel": {
+      "label1": "Current occupation",
+      "label2": "Employers Name",
+      "label3": "Employers address OR for students name and address of educational establishment",
+      "label4": "Employers Telephone number",
+      "label5": "Country code",
+      "label6": "Employers Email"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "employerDetails": {
+    "headerLabel": {
+      "label1": "Employment Details"
+    },
+    "formLabel": {
+      "label1": "What is your Profession/Occupation",
+      "label2": "Do you have previous working experience",
+      "label3": "Name of Previous Organisation",
+      "label4": "Address of Previous Organisation",
+      "label5": "Contact Number of Previous Organisation",
+      "label6": "Name of Organisation from which job offer is provided?",
+      "label7": "Address of Organisation",
+      "label8": "Contact Number of Organisation",
+      "label9": "What is the name of the organization that you will establish/associated to in Qatar",
+      "label10": "Address of Organisation in Qatar",
+      "label11": "Contact Number of Organisation",
+      "label12": "Name of Sponsor in Qatar (If applicable)",
+      "label13": "Address of Sponsor in Qatar (If applicable)",
+      "label14": "Contact number of Sponsor in Qatar (If applicable)",
+      "label15": "Language",
+      "label16": "Brief about the company and products/services offers",
+      "label17": "What added value does your project offer?",
+      "label18": "Do you have investments in countries other than the country of origin?",
+      "label19": "In what business are these investments in?",
+      "label20": "Establishment & Operation cost",
+      "label21": "Who is Funding the project sources"
+    },
+    "pageDetails": {
+      "para1": ""
+    },
+    "buttons": {
+      "button1": ""
+    },
+    "messages": {
+      "successMessages": {
+        "message1": ""
+      },
+      "errorMessages": {
+        "message1": ""
+      },
+      "infoMessages": {
+        "message1": ""
+      }
+    }
+  },
+  "additionalDocument": {
+    "messages": {
+      "errorMessages": {
+        "message1": "Kindly upload the Pending documents requested as mentioned on the email sent to you"
+      }
+    }
+  }
+}
